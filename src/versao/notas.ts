@@ -46,3 +46,11 @@ export const HISTORICO_NOTAS_VERSAO: NotaVersao[] = [
     ],
   },
 ]
+
+/**
+ * Nota da versão pedida, ou da atual quando não se informa a versão.
+ */
+export function obterNotasVersaoAtual(versao?: string): NotaVersao | undefined {
+  const alvo = (versao || VERSAO_ATUAL).replace(/^v/i, '').trim()
+  return HISTORICO_NOTAS_VERSAO.find((n) => n.versao.replace(/^v/i, '').trim() === alvo)
+}
