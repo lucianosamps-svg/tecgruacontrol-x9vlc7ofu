@@ -85,9 +85,7 @@ export default function AdminPainel() {
               <p className="text-sm font-black tracking-tight truncate">
                 TecGrua Control <span className="text-white/60 font-semibold">· Admin</span>
               </p>
-              <p className="text-[10px] text-white/60 leading-tight">
-                Área administrativa interna
-              </p>
+              <p className="text-[10px] text-white/60 leading-tight">Área administrativa interna</p>
             </div>
           </div>
 

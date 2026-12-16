@@ -63,6 +63,8 @@ import AjudaFaq from '@/pages/AjudaFaq'
 import Suporte from '@/pages/Suporte'
 import Gestores from '@/pages/Gestores'
 import MinhaGestao from '@/pages/MinhaGestao'
+import AdminLogin from '@/pages/AdminLogin'
+import AdminPainel from '@/pages/AdminPainel'
 
 import { OnboardingProvider } from '@/context/OnboardingContext'
 import { ShieldCheck, Loader2, RefreshCw } from 'lucide-react'
@@ -88,6 +90,33 @@ function InternoRoute({ children, modulo }: { children: React.ReactElement; modu
     const estado = estadoDoModulo(modulo, perfilEfetivoId)
     if (estado === 'upgrade') return <AvisoUpgrade moduloNome={modulo} />
     if (estado === 'sem_acesso') return <AcessoNegado moduloNome={modulo} />
+  }
+
+  return children
+}
+
+// Guard das rotas da ÁREA ADMINISTRATIVA interna (/admin).
+// Páginas separadas do app principal (Layout). A sessão é a MESMA conta do app
+// (Supabase auth); o AdminLogin já redireciona para cá quando perfilReal é
+// 'admin' — aqui apenas revalidamos, cobrindo o acesso direto por URL e o
+// retorno de quem veio de dentro do app.
+function AdminAreaRoute({ children }: { children: React.ReactElement }) {
+  const { loading, session, hasProfile, perfilReal, isLadoCliente } = useAuth()
+
+  if (loading) {
+    return (
+      <div className="min-h-dvh bg-[#0B162F] flex items-center justify-center p-4">
+        <Loader2 className="w-8 h-8 animate-spin text-[#FF9742]" aria-hidden="true" />
+      </div>
+    )
+  }
+
+  if (!session) {
+    return <Navigate to="/admin/login" replace />
+  }
+
+  if (hasProfile && perfilReal !== 'admin') {
+    return isLadoCliente ? <Navigate to="/portal" replace /> : <AdminAcessoNegado />
   }
 
   return children
@@ -518,6 +547,20 @@ const App = () => (
           <Route path="/orcamento" element={<Navigate to="/solicitar-acesso" replace />} />
 
           {/* Rota pública da ferramenta nativa de orçamento (sem login obrigatório, gerador de leads) */}
+
+          {/* ÁREA ADMINISTRATIVA interna (fora do Layout do app): login dedicado
+              + painel mínimo do administrador. As telas já existiam (AdminLogin /
+              AdminPainel) mas não tinham rota registrada — qualquer acesso a
+              /admin caía em NotFound. */}
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route
+            path="/admin"
+            element={
+              <AdminAreaRoute>
+                <AdminPainel />
+              </AdminAreaRoute>
+            }
+          />
 
           {/* Rota pública de leitura de tag QR afixada na máquina: https://app.tecgruas.com.br/e/:codigo */}
           <Route path="/e/:codigo" element={<EquipamentoTagPublica />} />
