@@ -178,7 +178,7 @@ export function ModalInventarioSimples({
         <DialogHeader>
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Boxes className="w-5 h-5 text-[#004A99]" />
+              <Boxes className="w-5 h-5 text-[#1D3A7C]" />
               <DialogTitle className="text-base font-black text-slate-900 uppercase tracking-tight">
                 Inventário de Materiais (Saldo Simples)
               </DialogTitle>
@@ -187,7 +187,7 @@ export function ModalInventarioSimples({
               <Button
                 size="sm"
                 onClick={abrirNovo}
-                className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-8 px-3 rounded-lg gap-1"
+                className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-8 px-3 rounded-lg gap-1"
               >
                 <Plus className="w-3.5 h-3.5" />
                 Novo Item
@@ -359,7 +359,7 @@ export function ModalInventarioSimples({
                   type="checkbox"
                   checked={ativo}
                   onChange={(e) => setAtivo(e.target.checked)}
-                  className="rounded border-slate-300 text-[#004A99]"
+                  className="rounded border-slate-300 text-[#1D3A7C]"
                 />
                 Item ativo no inventário
               </label>
@@ -379,7 +379,7 @@ export function ModalInventarioSimples({
                 type="submit"
                 disabled={salvando}
                 size="sm"
-                className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-8 px-4"
+                className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-8 px-4"
               >
                 {salvando ? (
                   <Loader2 className="w-3.5 h-3.5 animate-spin mr-1" />
@@ -436,7 +436,7 @@ export function ModalInventarioSimples({
                           <div
                             className={`p-2 rounded-lg mt-0.5 ${
                               it.categoria === 'ferramenta'
-                                ? 'bg-blue-50 text-[#004A99]'
+                                ? 'bg-blue-50 text-[#1D3A7C]'
                                 : 'bg-emerald-50 text-emerald-700'
                             }`}
                           >

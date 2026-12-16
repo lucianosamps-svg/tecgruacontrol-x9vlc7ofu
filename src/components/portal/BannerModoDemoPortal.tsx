@@ -74,7 +74,7 @@ export function BannerModoDemoPortal({
             onClick={() => setModalPoliticaOpen(true)}
             className="text-[11px] font-bold border-emerald-300 text-emerald-800 hover:bg-emerald-100 shrink-0 h-7 px-2.5"
           >
-            <FileText className="w-3.5 h-3.5 mr-1 text-[#EA6A1E]" />
+            <FileText className="w-3.5 h-3.5 mr-1 text-[#EA7A1E]" />
             Política de Uso
           </Button>
         </div>
@@ -139,7 +139,7 @@ export function BannerModoDemoPortal({
         className={`relative overflow-hidden border-2 ${
           isConsultaPermanente
             ? 'border-amber-400/90 bg-gradient-to-r from-amber-50/90 via-orange-50/50 to-white'
-            : 'border-[#002B49]/30 bg-gradient-to-r from-slate-50 via-amber-50/40 to-white'
+            : 'border-[#0E1B3B]/30 bg-gradient-to-r from-slate-50 via-amber-50/40 to-white'
         } shadow-sm ${className}`}
       >
         <CardContent className="p-4 sm:p-5 relative z-10">
@@ -151,7 +151,7 @@ export function BannerModoDemoPortal({
                   className={`${
                     isConsultaPermanente
                       ? 'bg-amber-100 text-amber-950 border-amber-400'
-                      : 'bg-[#002B49]/10 text-[#002B49] border-[#002B49]/30'
+                      : 'bg-[#0E1B3B]/10 text-[#0E1B3B] border-[#0E1B3B]/30'
                   } font-extrabold text-xs px-2.5 py-0.5 flex items-center gap-1.5`}
                 >
                   <Clock className="w-3.5 h-3.5" />
@@ -167,15 +167,15 @@ export function BannerModoDemoPortal({
                 <button
                   type="button"
                   onClick={() => setModalPoliticaOpen(true)}
-                  className="text-[11px] font-bold text-[#002B49] hover:underline flex items-center gap-1 ml-auto sm:ml-0"
+                  className="text-[11px] font-bold text-[#0E1B3B] hover:underline flex items-center gap-1 ml-auto sm:ml-0"
                 >
-                  <FileText className="w-3 h-3 text-[#EA6A1E]" />
+                  <FileText className="w-3 h-3 text-[#EA7A1E]" />
                   Ver Política v1.1
                 </button>
               </div>
 
               <div>
-                <h3 className="text-base font-extrabold text-[#002B49] tracking-tight">
+                <h3 className="text-base font-extrabold text-[#0E1B3B] tracking-tight">
                   {isConsultaPermanente
                     ? 'Período de Demonstração Concluído — Consulta e Exportação Permanentes'
                     : 'Conta em Período de Demonstração Gratuita (30 dias)'}
@@ -210,13 +210,13 @@ export function BannerModoDemoPortal({
               />
 
               <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-slate-600">
-                <span className="inline-flex items-center gap-1 font-semibold text-[#002B49]">
-                  <Phone className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                <span className="inline-flex items-center gap-1 font-semibold text-[#0E1B3B]">
+                  <Phone className="w-3.5 h-3.5 text-[#EA7A1E]" />
                   {CONTATO_PLANTAO_ALTGRUAS.telefone}
                 </span>
                 <span className="text-slate-300">•</span>
                 <span className="inline-flex items-center gap-1">
-                  <Mail className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                  <Mail className="w-3.5 h-3.5 text-[#EA7A1E]" />
                   {CONTATO_PLANTAO_ALTGRUAS.email}
                 </span>
                 <span className="text-slate-300">•</span>
@@ -231,7 +231,7 @@ export function BannerModoDemoPortal({
               <Button
                 type="button"
                 onClick={() => setModalCotacaoOpen(true)}
-                className="bg-[#EA6A1E] hover:bg-[#D55C15] text-white font-extrabold text-xs shadow-md h-9 px-4 flex items-center justify-center gap-1.5"
+                className="bg-[#EA7A1E] hover:bg-[#D56B15] text-white font-extrabold text-xs shadow-md h-9 px-4 flex items-center justify-center gap-1.5"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>

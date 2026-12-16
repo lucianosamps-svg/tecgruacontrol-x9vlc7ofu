@@ -107,8 +107,8 @@ export function EquipamentoTagPublica() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-4">
-        <div className="w-12 h-12 rounded-2xl bg-[#002B49] text-white flex items-center justify-center font-black text-xl animate-pulse shadow-lg">
+      <div className="min-h-screen bg-[#ABBCE3] flex flex-col items-center justify-center p-4">
+        <div className="w-12 h-12 rounded-2xl bg-[#0E1B3B] text-white flex items-center justify-center font-black text-xl animate-pulse shadow-lg">
           ▲
         </div>
         <p className="mt-3 text-xs font-bold text-slate-700">Carregando Ficha Técnica...</p>
@@ -118,7 +118,7 @@ export function EquipamentoTagPublica() {
 
   if (naoEncontrado || !equipamento) {
     return (
-      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-6 text-center">
+      <div className="min-h-screen bg-[#ABBCE3] flex flex-col items-center justify-center p-6 text-center">
         <div className="w-16 h-16 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mb-4 shadow">
           <ShieldAlert className="w-8 h-8" />
         </div>
@@ -128,7 +128,7 @@ export function EquipamentoTagPublica() {
           dados ou ainda não foi cadastrada.
         </p>
         <Link to="/login">
-          <Button className="bg-[#002B49] hover:bg-[#001E33] text-white font-bold text-xs">
+          <Button className="bg-[#0E1B3B] hover:bg-[#0A1329] text-white font-bold text-xs">
             Acessar AltGruas Control
           </Button>
         </Link>
@@ -139,17 +139,17 @@ export function EquipamentoTagPublica() {
   const urlTag = `https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.codigo)}`
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] text-slate-900 font-sans pb-12">
+    <div className="min-h-screen bg-[#ABBCE3] text-slate-900 font-sans pb-12">
       {/* Topo Oficial AltGruas Control */}
-      <header className="bg-[#002B49] text-white py-3.5 px-4 shadow-md sticky top-0 z-30 border-b-2 border-[#EA6A1E]">
+      <header className="bg-[#0E1B3B] text-white py-3.5 px-4 shadow-md sticky top-0 z-30 border-b-2 border-[#EA7A1E]">
         <div className="max-w-3xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="w-7 h-7 rounded-lg bg-white text-[#002B49] flex items-center justify-center font-black text-sm">
+            <span className="w-7 h-7 rounded-lg bg-white text-[#0E1B3B] flex items-center justify-center font-black text-sm">
               ▲
             </span>
             <div>
               <h1 className="font-black text-sm tracking-tight leading-none uppercase">
-                ALTGRUAS <span className="text-[#EA6A1E]">CONTROL</span>
+                ALTGRUAS <span className="text-[#EA7A1E]">CONTROL</span>
               </h1>
               <span className="text-[10px] text-slate-300 font-medium">
                 Ficha Técnica do Equipamento • Rastreabilidade QR
@@ -178,7 +178,7 @@ export function EquipamentoTagPublica() {
               <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
                 Identificação do Equipamento
               </div>
-              <div className="font-mono text-2xl md:text-3xl font-black text-[#002B49] tracking-tight truncate">
+              <div className="font-mono text-2xl md:text-3xl font-black text-[#0E1B3B] tracking-tight truncate">
                 {equipamento.codigo}
               </div>
             </div>
@@ -215,7 +215,7 @@ export function EquipamentoTagPublica() {
           </div>
 
           <div className="bg-white p-3 rounded-2xl border border-slate-200 shrink-0 shadow-sm self-center sm:self-auto flex flex-col items-center">
-            <QRCodeSVG value={urlTag} size={110} fgColor="#002B49" bgColor="#FFFFFF" />
+            <QRCodeSVG value={urlTag} size={110} fgColor="#0E1B3B" bgColor="#FFFFFF" />
             <span className="text-[10px] font-mono text-slate-400 mt-1 font-semibold">
               app.altgruas.com.br
             </span>
@@ -226,8 +226,8 @@ export function EquipamentoTagPublica() {
         <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <div className="flex items-center gap-2">
-              <Wrench className="w-4 h-4 text-[#EA6A1E]" />
-              <h3 className="text-sm font-black uppercase text-[#002B49] tracking-wider">
+              <Wrench className="w-4 h-4 text-[#EA7A1E]" />
+              <h3 className="text-sm font-black uppercase text-[#0E1B3B] tracking-wider">
                 Status de Manutenção
               </h3>
             </div>
@@ -271,7 +271,7 @@ export function EquipamentoTagPublica() {
               <Button
                 variant="ghost"
                 size="sm"
-                className="text-xs font-bold text-[#002B49] hover:bg-slate-200/70 h-7 px-2"
+                className="text-xs font-bold text-[#0E1B3B] hover:bg-slate-200/70 h-7 px-2"
               >
                 Acessar <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Button>

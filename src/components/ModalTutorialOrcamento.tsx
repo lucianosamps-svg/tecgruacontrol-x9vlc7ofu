@@ -73,9 +73,9 @@ export function ModalTutorialOrcamento({
         }
       }}
     >
-      <DialogContent className="max-w-xl p-0 overflow-hidden rounded-2xl border-2 border-[#0F4C5C]/20 shadow-2xl bg-white max-h-[92vh] flex flex-col">
+      <DialogContent className="max-w-xl p-0 overflow-hidden rounded-2xl border-2 border-[#142857]/20 shadow-2xl bg-white max-h-[92vh] flex flex-col">
         {/* Topo com gradiente corporativo AltGruas */}
-        <div className="bg-gradient-to-r from-[#0F4C5C] via-[#0D3B47] to-[#FF8C42] text-white p-5 sm:p-6 relative">
+        <div className="bg-gradient-to-r from-[#142857] via-[#102044] to-[#FF9742] text-white p-5 sm:p-6 relative">
           <button
             type="button"
             onClick={handleFechar}
@@ -107,7 +107,7 @@ export function ModalTutorialOrcamento({
               onClick={() => setPassoAtivo(1)}
               className={`text-left p-2 rounded-lg transition-all ${
                 passoAtivo === 1
-                  ? 'bg-white text-[#0F4C5C] font-bold shadow-sm'
+                  ? 'bg-white text-[#142857] font-bold shadow-sm'
                   : 'bg-white/10 text-white/90 hover:bg-white/20'
               }`}
             >
@@ -119,7 +119,7 @@ export function ModalTutorialOrcamento({
               onClick={() => setPassoAtivo(2)}
               className={`text-left p-2 rounded-lg transition-all ${
                 passoAtivo === 2
-                  ? 'bg-white text-[#0F4C5C] font-bold shadow-sm'
+                  ? 'bg-white text-[#142857] font-bold shadow-sm'
                   : 'bg-white/10 text-white/90 hover:bg-white/20'
               }`}
             >
@@ -131,7 +131,7 @@ export function ModalTutorialOrcamento({
               onClick={() => setPassoAtivo(3)}
               className={`text-left p-2 rounded-lg transition-all ${
                 passoAtivo === 3
-                  ? 'bg-white text-[#0F4C5C] font-bold shadow-sm'
+                  ? 'bg-white text-[#142857] font-bold shadow-sm'
                   : 'bg-white/10 text-white/90 hover:bg-white/20'
               }`}
             >
@@ -146,7 +146,7 @@ export function ModalTutorialOrcamento({
           {passoAtivo === 1 && (
             <div className="space-y-3 animate-in fade-in duration-200">
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#0F4C5C]/10 text-[#0F4C5C] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#142857]/10 text-[#142857] flex items-center justify-center shrink-0">
                   <FileText className="w-5 h-5" />
                 </div>
                 <div>
@@ -177,7 +177,7 @@ export function ModalTutorialOrcamento({
           {passoAtivo === 2 && (
             <div className="space-y-3 animate-in fade-in duration-200">
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#EA6A1E]/10 text-[#EA6A1E] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#EA7A1E]/10 text-[#EA7A1E] flex items-center justify-center shrink-0">
                   <Calculator className="w-5 h-5" />
                 </div>
                 <div>
@@ -194,7 +194,7 @@ export function ModalTutorialOrcamento({
 
               <div className="bg-amber-50/70 border border-amber-200/70 rounded-xl p-3.5 space-y-2 text-xs text-slate-700">
                 <div className="flex items-center gap-2 font-semibold text-amber-900">
-                  <CheckCircle2 className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#EA7A1E] shrink-0" />
                   <span>Análise prévia de engenharia e viabilidade</span>
                 </div>
                 <p className="text-slate-700 pl-6">
@@ -258,7 +258,7 @@ export function ModalTutorialOrcamento({
 
           {/* Disclaimer NeRo Obrigatório */}
           <div className="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-[11px] text-amber-950 flex items-start gap-2">
-            <ShieldAlert className="w-4 h-4 text-[#EA6A1E] shrink-0 mt-0.5" />
+            <ShieldAlert className="w-4 h-4 text-[#EA7A1E] shrink-0 mt-0.5" />
             <p className="leading-snug">
               <strong>Aviso de Engenharia NeRo:</strong> Apoio à rastreabilidade e organização de
               controles conforme NR-18 e NR-35. O app não aprova operações — liberação técnica
@@ -285,7 +285,7 @@ export function ModalTutorialOrcamento({
                 type="button"
                 size="sm"
                 onClick={() => setPassoAtivo((p) => p + 1)}
-                className="bg-[#0F4C5C] hover:bg-[#0D3B47] text-white text-xs font-bold gap-1"
+                className="bg-[#142857] hover:bg-[#102044] text-white text-xs font-bold gap-1"
               >
                 <span>Próximo passo</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -295,7 +295,7 @@ export function ModalTutorialOrcamento({
                 type="button"
                 size="sm"
                 onClick={handleIrSolicitacao}
-                className="bg-[#EA6A1E] hover:bg-[#d45d17] text-white text-xs font-bold gap-1.5 shadow-sm"
+                className="bg-[#EA7A1E] hover:bg-[#D46C17] text-white text-xs font-bold gap-1.5 shadow-sm"
               >
                 <span>Abrir Wizard de Orçamento</span>
                 <ArrowRight className="w-3.5 h-3.5" />

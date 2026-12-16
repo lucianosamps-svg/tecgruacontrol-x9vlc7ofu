@@ -28,11 +28,11 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-xl max-h-[88vh] flex flex-col p-0 gap-0 overflow-hidden border-[#002B49]/20">
-        <DialogHeader className="p-5 bg-[#002B49] text-white flex flex-row items-center justify-between shrink-0">
+      <DialogContent className="max-w-xl max-h-[88vh] flex flex-col p-0 gap-0 overflow-hidden border-[#0E1B3B]/20">
+        <DialogHeader className="p-5 bg-[#0E1B3B] text-white flex flex-row items-center justify-between shrink-0">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-[#EA6A1E] text-white flex items-center justify-center shadow-sm">
+              <div className="w-8 h-8 rounded-lg bg-[#EA7A1E] text-white flex items-center justify-center shadow-sm">
                 <History className="w-4 h-4" />
               </div>
               <DialogTitle className="text-base font-extrabold text-white">
@@ -64,13 +64,13 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
                 onClick={() => setVersaoAtiva(item.version)}
                 className={`px-2.5 py-1 rounded-lg text-xs font-mono font-bold transition-all shrink-0 flex items-center gap-1.5 ${
                   isSelecionada
-                    ? 'bg-[#002B49] text-white shadow-sm'
+                    ? 'bg-[#0E1B3B] text-white shadow-sm'
                     : 'bg-white text-slate-700 hover:bg-slate-200 border border-slate-300'
                 }`}
               >
                 <span>v{item.version}</span>
                 {isAtual && (
-                  <Badge className="bg-[#EA6A1E] text-white text-[9px] px-1 py-0 h-3.5 uppercase font-sans">
+                  <Badge className="bg-[#EA7A1E] text-white text-[9px] px-1 py-0 h-3.5 uppercase font-sans">
                     Atual
                   </Badge>
                 )}
@@ -85,7 +85,7 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
             <div className="space-y-3">
               <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-2.5">
                 <div>
-                  <h4 className="font-extrabold text-sm text-[#002B49] flex items-center gap-2">
+                  <h4 className="font-extrabold text-sm text-[#0E1B3B] flex items-center gap-2">
                     <span>{versaoSelecionada.title || `Versão ${versaoSelecionada.version}`}</span>
                   </h4>
                   {versaoSelecionada.date && (
@@ -94,7 +94,7 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
                     </span>
                   )}
                 </div>
-                <span className="font-mono text-xs font-bold text-[#EA6A1E] bg-[#EA6A1E]/10 border border-[#EA6A1E]/20 px-2 py-0.5 rounded-md">
+                <span className="font-mono text-xs font-bold text-[#EA7A1E] bg-[#EA7A1E]/10 border border-[#EA7A1E]/20 px-2 py-0.5 rounded-md">
                   v{versaoSelecionada.version}
                 </span>
               </div>
@@ -116,7 +116,7 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
                         key={idx}
                         className="flex items-start gap-2 text-xs text-slate-700 leading-snug"
                       >
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#EA6A1E] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#EA7A1E] shrink-0 mt-0.5" />
                         <span>{destaque}</span>
                       </li>
                     ))}

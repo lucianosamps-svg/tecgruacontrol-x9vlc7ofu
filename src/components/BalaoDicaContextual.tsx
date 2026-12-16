@@ -3,7 +3,7 @@ import { useOnboarding } from '@/context/OnboardingContext'
 import { Sparkles, X, Check, Info } from 'lucide-react'
 
 /**
- * Toast/Balão global flutuante destacado em laranja #F48024.
+ * Toast/Balão global flutuante destacado em laranja #F48224.
  * Aparece uma única vez, na primeira execução da ação correspondente pelo perfil ativo.
  */
 export function BalaoDicaContextualGlobal() {
@@ -22,7 +22,7 @@ export function BalaoDicaContextualGlobal() {
 
   return (
     <div className="fixed bottom-6 right-6 left-6 sm:left-auto sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-300">
-      <div className="bg-[#F48024] text-white p-4 rounded-2xl shadow-2xl border-2 border-white/40 ring-4 ring-[#F48024]/30 relative flex items-start gap-3">
+      <div className="bg-[#F48224] text-white p-4 rounded-2xl shadow-2xl border-2 border-white/40 ring-4 ring-[#F48224]/30 relative flex items-start gap-3">
         <div className="w-8 h-8 rounded-xl bg-white/20 flex items-center justify-center shrink-0 shadow-inner">
           <Sparkles className="w-4 h-4 text-white" />
         </div>
@@ -66,7 +66,7 @@ export function BalaoDicaInline({ titulo, texto, visivel, onDispensar }: BalaoDi
   if (!visivel) return null
 
   return (
-    <div className="rounded-2xl bg-[#F48024] text-white p-3.5 shadow-md border border-amber-300/40 relative flex items-start gap-2.5 animate-in fade-in">
+    <div className="rounded-2xl bg-[#F48224] text-white p-3.5 shadow-md border border-amber-300/40 relative flex items-start gap-2.5 animate-in fade-in">
       <div className="w-7 h-7 rounded-lg bg-white/20 flex items-center justify-center shrink-0">
         <Sparkles className="w-4 h-4 text-white" />
       </div>

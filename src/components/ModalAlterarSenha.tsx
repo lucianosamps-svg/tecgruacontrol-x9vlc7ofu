@@ -113,10 +113,10 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
   return (
     <Dialog open={open} onOpenChange={handleClose}>
       <DialogContent className="max-w-md w-[calc(100vw-2rem)] sm:w-full p-0 overflow-hidden border border-slate-200/90 rounded-2xl shadow-2xl bg-white">
-        {/* Topo Azul #002B49 / #004A99 com destaque Laranja #EA6A1E */}
-        <div className="bg-[#002B49] text-white p-5 sm:p-6 relative overflow-hidden border-b-2 border-[#EA6A1E]">
+        {/* Topo Azul #0E1B3B / #1D3A7C com destaque Laranja #EA7A1E */}
+        <div className="bg-[#0E1B3B] text-white p-5 sm:p-6 relative overflow-hidden border-b-2 border-[#EA7A1E]">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#EA6A1E] flex items-center justify-center text-white shadow-md shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#EA7A1E] flex items-center justify-center text-white shadow-md shrink-0">
               <KeyRound className="w-5 h-5" />
             </div>
             <div className="min-w-0">
@@ -145,7 +145,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
             <Button
               type="button"
               onClick={() => handleClose(false)}
-              className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 rounded-xl shadow-md"
+              className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 rounded-xl shadow-md"
             >
               Concluir
             </Button>
@@ -154,7 +154,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
           <form onSubmit={handleSubmit} className="p-5 sm:p-6 space-y-4">
             {/* Aviso informativo de segurança */}
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-[11px] text-slate-600 flex items-start gap-2.5">
-              <ShieldCheck className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+              <ShieldCheck className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
               <span>
                 Esta alteração vale para sua <strong>conta real</strong> ({emailUsuario}). A senha
                 atual é confirmada antes de salvar para proteger seu acesso.
@@ -179,7 +179,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
                   value={senhaAtual}
                   onChange={(e) => setSenhaAtual(e.target.value)}
                   placeholder="Digite sua senha atual"
-                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#004A99]"
+                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#1D3A7C]"
                   autoComplete="current-password"
                 />
                 <button
@@ -207,7 +207,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
                   value={novaSenha}
                   onChange={(e) => setNovaSenha(e.target.value)}
                   placeholder="Nova senha (mínimo 6 caracteres)"
-                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#004A99]"
+                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#1D3A7C]"
                   autoComplete="new-password"
                 />
                 <button
@@ -232,7 +232,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
                   value={confirmarSenha}
                   onChange={(e) => setConfirmarSenha(e.target.value)}
                   placeholder="Repita a nova senha"
-                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#004A99]"
+                  className="pl-9 pr-10 h-10 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#1D3A7C]"
                   autoComplete="new-password"
                 />
                 <button
@@ -263,7 +263,7 @@ export function ModalAlterarSenha({ open, onOpenChange }: ModalAlterarSenhaProps
               <Button
                 type="submit"
                 disabled={salvando}
-                className="w-full sm:w-auto min-w-[130px] h-10 bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs rounded-xl shadow-md flex items-center justify-center gap-1.5"
+                className="w-full sm:w-auto min-w-[130px] h-10 bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs rounded-xl shadow-md flex items-center justify-center gap-1.5"
               >
                 {salvando ? (
                   <>

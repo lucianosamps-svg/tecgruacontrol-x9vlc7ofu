@@ -90,7 +90,7 @@ export default function PortalObraDetalhe() {
           asChild
           variant="ghost"
           size="sm"
-          className="text-xs font-semibold text-slate-600 hover:text-[#0F4C5C] self-start"
+          className="text-xs font-semibold text-slate-600 hover:text-[#142857] self-start"
         >
           <Link to="/portal">
             <ChevronLeft className="w-4 h-4 mr-1" /> Voltar ao Painel
@@ -104,7 +104,7 @@ export default function PortalObraDetalhe() {
           <Button
             asChild
             size="sm"
-            className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs h-8 shadow-sm"
+            className="bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs h-8 shadow-sm"
           >
             <Link to="/portal/relatorios">
               <FileText className="w-3.5 h-3.5 mr-1.5" /> Laudos & Relatórios
@@ -117,12 +117,12 @@ export default function PortalObraDetalhe() {
       <div className="bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm space-y-4">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
-            <span className="text-xs font-bold text-[#FF8C42] uppercase tracking-wider block">
+            <span className="text-xs font-bold text-[#FF9742] uppercase tracking-wider block">
               Construtora: {obra.cliente || profile?.construtoraNome || 'Sua Construtora'}
             </span>
-            <h2 className="text-2xl md:text-3xl font-extrabold text-[#0F4C5C] mt-1">{obra.nome}</h2>
+            <h2 className="text-2xl md:text-3xl font-extrabold text-[#142857] mt-1">{obra.nome}</h2>
             <p className="text-xs text-slate-500 mt-1 flex items-center gap-1.5">
-              <MapPin className="w-4 h-4 text-[#FF8C42] shrink-0" />
+              <MapPin className="w-4 h-4 text-[#FF9742] shrink-0" />
               {obra.endereco || '—'}
             </p>
           </div>
@@ -137,7 +137,7 @@ export default function PortalObraDetalhe() {
             </p>
             {obra.dataInicio && (
               <p className="text-slate-500 text-[11px] flex items-center md:justify-end gap-1">
-                <Calendar className="w-3.5 h-3.5 text-[#0F4C5C]" />
+                <Calendar className="w-3.5 h-3.5 text-[#142857]" />
                 Início da Mobilização: {new Date(obra.dataInicio).toLocaleDateString('pt-BR')}
               </p>
             )}
@@ -150,7 +150,7 @@ export default function PortalObraDetalhe() {
             <span className="text-[11px] font-semibold text-slate-500 uppercase block">
               Equipamentos no Canteiro
             </span>
-            <div className="text-2xl font-black text-[#0F4C5C] mt-1">
+            <div className="text-2xl font-black text-[#142857] mt-1">
               {equipamentosDaObra.length} unidades
             </div>
             <p className="text-[11px] text-slate-400 mt-0.5">Alocados nesta obra</p>
@@ -172,7 +172,7 @@ export default function PortalObraDetalhe() {
             </span>
             <div
               className={`text-2xl font-black mt-1 ${
-                alertasObra.length > 0 ? 'text-[#E76F51]' : 'text-emerald-700'
+                alertasObra.length > 0 ? 'text-[#E79451]' : 'text-emerald-700'
               }`}
             >
               {alertasObra.length} pendências
@@ -186,8 +186,8 @@ export default function PortalObraDetalhe() {
 
       {/* MÓDULO OBRA — PRAZO DA OBRA */}
       <div className="space-y-3">
-        <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-          <Layers className="w-5 h-5 text-[#FF8C42]" />
+        <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+          <Layers className="w-5 h-5 text-[#FF9742]" />
           Prazo da Obra
         </h3>
         <ModuloObraPainel obraId={obra.id} escopo="portal" podeConfigurar={podeConfigurarPrazo} />
@@ -196,8 +196,8 @@ export default function PortalObraDetalhe() {
       {/* SEÇÃO 1: EQUIPAMENTOS ALOCADOS NA OBRA */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-            <Wrench className="w-5 h-5 text-[#FF8C42]" />
+          <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+            <Wrench className="w-5 h-5 text-[#FF9742]" />
             Equipamentos Alocados nesta Obra
           </h3>
           <span className="text-xs text-slate-500">{equipamentosDaObra.length} equipamento(s)</span>
@@ -221,10 +221,10 @@ export default function PortalObraDetalhe() {
                   <CardContent className="p-5 space-y-3">
                     <div className="flex items-start justify-between">
                       <div>
-                        <span className="font-mono text-xs font-bold text-[#0F4C5C] bg-[#0F4C5C]/10 px-2 py-0.5 rounded">
+                        <span className="font-mono text-xs font-bold text-[#142857] bg-[#142857]/10 px-2 py-0.5 rounded">
                           SÉRIE: {eq.numeroSerie}
                         </span>
-                        <h4 className="font-bold text-slate-900 group-hover:text-[#0F4C5C] text-base mt-1.5 transition-colors">
+                        <h4 className="font-bold text-slate-900 group-hover:text-[#142857] text-base mt-1.5 transition-colors">
                           {eq.fabricante} {eq.modelo}
                         </h4>
                         <p className="text-xs text-slate-500 capitalize">
@@ -259,7 +259,7 @@ export default function PortalObraDetalhe() {
 
                     {alertasDeste.length > 0 ? (
                       <div className="p-2 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex items-center gap-2">
-                        <AlertTriangle className="w-4 h-4 text-[#FF8C42] shrink-0" />
+                        <AlertTriangle className="w-4 h-4 text-[#FF9742] shrink-0" />
                         <span className="truncate font-medium">{alertasDeste[0].titulo}</span>
                       </div>
                     ) : (
@@ -269,11 +269,11 @@ export default function PortalObraDetalhe() {
                     )}
                   </CardContent>
 
-                  <div className="px-5 py-2.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#0F4C5C] group-hover:bg-slate-100 transition-colors">
+                  <div className="px-5 py-2.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#142857] group-hover:bg-slate-100 transition-colors">
                     <span className="flex items-center gap-1.5">
-                      <Eye className="w-3.5 h-3.5 text-[#FF8C42]" /> Ver Ficha Técnica
+                      <Eye className="w-3.5 h-3.5 text-[#FF9742]" /> Ver Ficha Técnica
                     </span>
-                    <ChevronRight className="w-4 h-4 text-[#FF8C42] group-hover:translate-x-1 transition-transform" />
+                    <ChevronRight className="w-4 h-4 text-[#FF9742] group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Card>
               )
@@ -284,8 +284,8 @@ export default function PortalObraDetalhe() {
 
       {/* SEÇÃO 2: HISTÓRICO DE SERVIÇOS NO CANTEIRO (SOMENTE LEITURA) */}
       <div className="space-y-3 pt-2">
-        <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-          <History className="w-5 h-5 text-[#0F4C5C]" />
+        <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+          <History className="w-5 h-5 text-[#142857]" />
           Histórico de Serviços e Manutenções no Canteiro
         </h3>
 
@@ -328,7 +328,7 @@ export default function PortalObraDetalhe() {
                       asChild
                       variant="ghost"
                       size="sm"
-                      className="text-[#0F4C5C] hover:text-[#FF8C42] font-semibold text-xs h-7 px-2"
+                      className="text-[#142857] hover:text-[#FF9742] font-semibold text-xs h-7 px-2"
                     >
                       <Link to={`/portal/equipamentos/${evt.equipamentoId}`}>
                         Ficha do Equipamento <ChevronRight className="w-3.5 h-3.5 ml-1" />

@@ -174,7 +174,7 @@ export default function EquipamentoDetalhe() {
         <p className="text-sm text-slate-500">
           O equipamento solicitado não consta na base de dados da sessão.
         </p>
-        <Button asChild className="bg-[#0F4C5C] text-white">
+        <Button asChild className="bg-[#142857] text-white">
           <Link to="/equipamentos">Voltar para a Lista</Link>
         </Button>
       </div>
@@ -204,20 +204,20 @@ export default function EquipamentoDetalhe() {
 
     if (diffDias < 0) {
       return (
-        <Badge className="bg-[#E76F51] hover:bg-[#E76F51] text-white text-[11px] font-bold">
+        <Badge className="bg-[#E79451] hover:bg-[#E79451] text-white text-[11px] font-bold">
           Vencido ({Math.abs(diffDias)} dias)
         </Badge>
       )
     }
     if (diffDias <= 15) {
       return (
-        <Badge className="bg-[#F4A261] hover:bg-[#F4A261] text-slate-950 text-[11px] font-bold">
+        <Badge className="bg-[#F4A361] hover:bg-[#F4A361] text-slate-950 text-[11px] font-bold">
           Vence em {diffDias} dias
         </Badge>
       )
     }
     return (
-      <Badge className="bg-[#2A9D8F] hover:bg-[#2A9D8F] text-white text-[11px] font-semibold">
+      <Badge className="bg-[#2A4C9D] hover:bg-[#2A4C9D] text-white text-[11px] font-semibold">
         Válido
       </Badge>
     )
@@ -290,7 +290,7 @@ export default function EquipamentoDetalhe() {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Link
           to="/equipamentos"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#0F4C5C] transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#142857] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" /> Voltar para Frota
         </Link>
@@ -299,10 +299,10 @@ export default function EquipamentoDetalhe() {
           <Button
             onClick={() => setModalEtiquetaOpen(true)}
             variant="outline"
-            className="border-[#002B49] text-[#002B49] hover:bg-[#002B49] hover:text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
+            className="border-[#0E1B3B] text-[#0E1B3B] hover:bg-[#0E1B3B] hover:text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
             title="Abrir etiqueta de rastreabilidade com QR Code real, download em PNG 460x560 e impressão"
           >
-            <QrCode className="w-4 h-4 text-[#EA6A1E]" />
+            <QrCode className="w-4 h-4 text-[#EA7A1E]" />
             <span>Gerar QR Code</span>
           </Button>
 
@@ -310,7 +310,7 @@ export default function EquipamentoDetalhe() {
             onClick={() =>
               downloadEtiquetaPNG(equipamento, obra?.nome || 'Pátio Central de Equipamentos')
             }
-            className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5"
+            className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5"
             title="Baixar diretamente a etiqueta oficial PNG 460x560"
           >
             <Download className="w-4 h-4" />
@@ -322,10 +322,10 @@ export default function EquipamentoDetalhe() {
             <Button
               onClick={() => navigate(`/equipamentos?editar=${equipamento.id}`)}
               variant="outline"
-              className="border-slate-300 text-slate-700 hover:bg-slate-100 hover:text-[#0F4C5C] font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
+              className="border-slate-300 text-slate-700 hover:bg-slate-100 hover:text-[#142857] font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
               title="Editar dados técnicos, série, fabricante, modelo, capacidade e horímetro deste equipamento"
             >
-              <Pencil className="w-4 h-4 text-[#0F4C5C]" />
+              <Pencil className="w-4 h-4 text-[#142857]" />
               <span>Editar Equipamento</span>
             </Button>
           )}
@@ -334,10 +334,10 @@ export default function EquipamentoDetalhe() {
             <Button
               onClick={() => setModalAuvoOpen(true)}
               variant="outline"
-              className="border-[#0F4C5C] text-[#0F4C5C] hover:bg-[#0F4C5C] hover:text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
+              className="border-[#142857] text-[#142857] hover:bg-[#142857] hover:text-white font-bold text-xs h-9 shadow-sm flex items-center gap-1.5 transition-colors"
               title="Importar Relatório de Ordem de Serviço do Auvo em PDF e integrar ao histórico e documentos"
             >
-              <FileText className="w-4 h-4 text-[#FF8C42]" />
+              <FileText className="w-4 h-4 text-[#FF9742]" />
               <span>Importar Relatório (Auvo)</span>
             </Button>
           )}
@@ -345,7 +345,7 @@ export default function EquipamentoDetalhe() {
           {podeRegistrarQualquerEvento && (
             <Button
               onClick={() => setModalEventoOpen(true)}
-              className="bg-[#FF8C42] hover:bg-[#E6782E] text-white font-bold text-xs h-9 shadow-md"
+              className="bg-[#FF9742] hover:bg-[#E6812E] text-white font-bold text-xs h-9 shadow-md"
             >
               <Plus className="w-4 h-4 mr-1.5" /> Novo Evento Técnico
             </Button>
@@ -373,7 +373,7 @@ export default function EquipamentoDetalhe() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="font-mono text-xs font-extrabold px-2.5 py-1 bg-[#0F4C5C]/10 text-[#0F4C5C] rounded-lg">
+              <span className="font-mono text-xs font-extrabold px-2.5 py-1 bg-[#142857]/10 text-[#142857] rounded-lg">
                 SÉRIE: {equipamento.numeroSerie}
               </span>
               <span className="text-xs px-2.5 py-1 rounded-lg font-bold bg-slate-100 text-slate-700">
@@ -398,12 +398,12 @@ export default function EquipamentoDetalhe() {
                 tamanho="md"
               />
             </div>
-            <h2 className="text-2xl md:text-3xl font-extrabold text-[#0F4C5C] mt-2 tracking-tight">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-[#142857] mt-2 tracking-tight">
               {equipamento.fabricante} {equipamento.modelo}
             </h2>
             <div className="text-xs text-slate-500 mt-1 flex items-center gap-2 flex-wrap">
               <span className="flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-[#FF8C42]" />
+                <MapPin className="w-3.5 h-3.5 text-[#FF9742]" />
                 {obra ? (
                   <Link
                     to={`/obras/${obra.id}`}
@@ -423,7 +423,7 @@ export default function EquipamentoDetalhe() {
                     setObraEdicaoId(equipamento.obraId || '')
                     setModalEditarObraOpen(true)
                   }}
-                  className="text-xs text-[#0F4C5C] hover:text-[#0C3E4B] font-bold underline ml-1"
+                  className="text-xs text-[#142857] hover:text-[#112146] font-bold underline ml-1"
                 >
                   [Alterar Obra / Destino]
                 </button>
@@ -434,7 +434,7 @@ export default function EquipamentoDetalhe() {
           <div className="text-right text-xs space-y-1">
             <div className="inline-flex items-center gap-1.5 bg-slate-50 px-2 py-1 rounded-md border border-slate-200/80">
               <span className="text-slate-700 font-semibold">Proprietário:</span>
-              <strong className="text-[#004A99]">
+              <strong className="text-[#1D3A7C]">
                 {equipamento.proprietarioNome ||
                   (equipamento.proprietarioTipo
                     ? formatarTipoProprietario(equipamento.proprietarioTipo)
@@ -479,7 +479,7 @@ export default function EquipamentoDetalhe() {
             <span className="text-[11px] font-semibold text-slate-500 block uppercase">
               Horas de Uso Totais
             </span>
-            <div className="text-2xl font-black text-[#0F4C5C] mt-1 flex items-baseline gap-1">
+            <div className="text-2xl font-black text-[#142857] mt-1 flex items-baseline gap-1">
               {equipamento.horasUso}
               <span className="text-xs font-medium text-slate-500">horas acumuladas</span>
             </div>
@@ -498,7 +498,7 @@ export default function EquipamentoDetalhe() {
             <span className="text-[11px] font-semibold text-slate-500 block uppercase">
               Última Intervenção
             </span>
-            <div className="text-2xl font-black text-[#FF8C42] mt-1 flex items-baseline gap-1">
+            <div className="text-2xl font-black text-[#FF9742] mt-1 flex items-baseline gap-1">
               {diasDesdeUltimaManutencao}
             </div>
           </div>
@@ -510,19 +510,19 @@ export default function EquipamentoDetalhe() {
         <TabsList className="bg-white border border-slate-200 p-1 rounded-xl">
           <TabsTrigger
             value="historico"
-            className="data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
+            className="data-[state=active]:bg-[#142857] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
           >
             <History className="w-4 h-4 mr-1.5" /> Histórico Técnico ({listaEventos.length})
           </TabsTrigger>
           <TabsTrigger
             value="documentos"
-            className="data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
+            className="data-[state=active]:bg-[#142857] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
           >
             <FileText className="w-4 h-4 mr-1.5" /> Documentos & ARTs ({listaDocumentos.length})
           </TabsTrigger>
           <TabsTrigger
             value="fotos"
-            className="data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
+            className="data-[state=active]:bg-[#142857] data-[state=active]:text-white text-xs font-bold px-4 py-2 rounded-lg"
           >
             <Camera className="w-4 h-4 mr-1.5" /> Galeria de Fotos ({listaFotos.length})
           </TabsTrigger>
@@ -539,7 +539,7 @@ export default function EquipamentoDetalhe() {
               <Button
                 size="sm"
                 onClick={() => setModalEventoOpen(true)}
-                className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white text-xs font-bold"
+                className="bg-[#142857] hover:bg-[#112146] text-white text-xs font-bold"
               >
                 + Registrar Evento
               </Button>
@@ -557,7 +557,7 @@ export default function EquipamentoDetalhe() {
                 return (
                   <div key={evt.id} className="relative group">
                     {/* Marcador na linha */}
-                    <div className="absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-[#0F4C5C] shadow group-hover:scale-125 transition-transform" />
+                    <div className="absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-[#142857] shadow group-hover:scale-125 transition-transform" />
 
                     <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-sm hover:shadow-md transition-all space-y-3">
                       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
@@ -565,11 +565,11 @@ export default function EquipamentoDetalhe() {
                           <Badge
                             className={`text-[10px] font-bold ${
                               evt.tipo === 'preventiva'
-                                ? 'bg-[#2A9D8F] text-white'
+                                ? 'bg-[#2A4C9D] text-white'
                                 : evt.tipo === 'corretiva'
                                   ? 'bg-amber-500 text-white'
                                   : evt.tipo === 'avaria'
-                                    ? 'bg-[#E76F51] text-white'
+                                    ? 'bg-[#E79451] text-white'
                                     : evt.tipo === 'inspecao'
                                       ? 'bg-blue-600 text-white'
                                       : evt.tipo === 'montagem'
@@ -604,7 +604,7 @@ export default function EquipamentoDetalhe() {
                         {/* Badges de POPs NeRo vinculados com identificação de versão */}
                         {evt.popsAssociados && evt.popsAssociados.length > 0 && (
                           <div className="flex flex-wrap items-center gap-1.5 mt-2">
-                            <span className="text-[10px] font-bold text-[#0F4C5C] uppercase tracking-wider">
+                            <span className="text-[10px] font-bold text-[#142857] uppercase tracking-wider">
                               POPs NeRo:
                             </span>
                             {evt.popsAssociados.map((pop, i) => {
@@ -614,7 +614,7 @@ export default function EquipamentoDetalhe() {
                               return (
                                 <span
                                   key={i}
-                                  className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2 py-0.5 rounded-md bg-[#0F4C5C]/10 text-[#0F4C5C] border border-[#0F4C5C]/20"
+                                  className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2 py-0.5 rounded-md bg-[#142857]/10 text-[#142857] border border-[#142857]/20"
                                   title={`${pop.codigo} — ${versaoTexto}: ${pop.titulo}`}
                                 >
                                   <span className="font-mono">{pop.codigo}</span>
@@ -639,7 +639,7 @@ export default function EquipamentoDetalhe() {
                         <button
                           type="button"
                           onClick={() => setItemExpandidoId(isExpanded ? null : evt.id)}
-                          className="text-[#FF8C42] hover:text-[#E6782E] font-bold flex items-center gap-1"
+                          className="text-[#FF9742] hover:text-[#E6812E] font-bold flex items-center gap-1"
                         >
                           {isExpanded ? (
                             <>
@@ -664,7 +664,7 @@ export default function EquipamentoDetalhe() {
                             evt.tipoRegistroNeRo ||
                             evt.operacaoInterrompida) && (
                             <div className="p-2.5 bg-white rounded-lg border border-slate-200 space-y-2">
-                              <span className="font-bold text-[#0F4C5C] block text-[11px] uppercase tracking-wider">
+                              <span className="font-bold text-[#142857] block text-[11px] uppercase tracking-wider">
                                 Governança Documental NeRo:
                               </span>
                               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] text-slate-600">
@@ -904,7 +904,7 @@ export default function EquipamentoDetalhe() {
               <Button
                 size="sm"
                 onClick={() => setModalDocOpen(true)}
-                className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white text-xs font-bold"
+                className="bg-[#142857] hover:bg-[#112146] text-white text-xs font-bold"
               >
                 + Adicionar Documento
               </Button>
@@ -946,7 +946,7 @@ export default function EquipamentoDetalhe() {
                         </td>
                         <td className="py-3.5 px-6">
                           <div className="flex items-center gap-2">
-                            <FileText className="w-4 h-4 text-[#0F4C5C] shrink-0" />
+                            <FileText className="w-4 h-4 text-[#142857] shrink-0" />
                             <span className="font-semibold text-slate-900">{doc.nomeArquivo}</span>
                           </div>
                           {doc.tamanho && (
@@ -973,7 +973,7 @@ export default function EquipamentoDetalhe() {
                               onClick={() => {
                                 toast.info(`Download de ${doc.nomeArquivo} iniciado (simulado)`)
                               }}
-                              className="text-slate-600 hover:text-[#0F4C5C] p-1.5 h-8"
+                              className="text-slate-600 hover:text-[#142857] p-1.5 h-8"
                               title="Baixar arquivo"
                             >
                               <Download className="w-4 h-4" />
@@ -1030,7 +1030,7 @@ export default function EquipamentoDetalhe() {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform opacity-95 group-hover:opacity-100"
                     />
                     <div className="absolute top-2 right-2 bg-black/60 backdrop-blur-sm text-white px-2 py-0.5 rounded text-[10px] font-semibold flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-[#FF8C42]" /> {f.dataHora}
+                      <Clock className="w-3 h-3 text-[#FF9742]" /> {f.dataHora}
                     </div>
                   </div>
 
@@ -1040,14 +1040,14 @@ export default function EquipamentoDetalhe() {
                         {f.legenda || 'Evidência fotográfica'}
                       </p>
                       <p className="text-[11px] text-slate-500 mt-1 flex items-start gap-1">
-                        <MapPin className="w-3.5 h-3.5 text-[#FF8C42] shrink-0 mt-0.5" />
+                        <MapPin className="w-3.5 h-3.5 text-[#FF9742] shrink-0 mt-0.5" />
                         <span className="line-clamp-1">{f.local}</span>
                       </p>
                     </div>
 
-                    <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-[#0F4C5C] font-semibold">
+                    <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-[#142857] font-semibold">
                       <span className="truncate max-w-[190px]">{f.eventoTitulo}</span>
-                      <span className="flex items-center gap-0.5 text-[#FF8C42]">
+                      <span className="flex items-center gap-0.5 text-[#FF9742]">
                         Ampliar <ZoomIn className="w-3.5 h-3.5" />
                       </span>
                     </div>
@@ -1084,11 +1084,11 @@ export default function EquipamentoDetalhe() {
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-300">
                 <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-[#FF8C42]" />
+                  <Clock className="w-4 h-4 text-[#FF9742]" />
                   <span>{fotoLightbox.dataHora}</span>
                 </div>
                 <div className="flex items-center gap-2 sm:col-span-2">
-                  <MapPin className="w-4 h-4 text-[#FF8C42] shrink-0" />
+                  <MapPin className="w-4 h-4 text-[#FF9742] shrink-0" />
                   <span>
                     {fotoLightbox.local} (GPS: {fotoLightbox.latitude}, {fotoLightbox.longitude})
                   </span>
@@ -1107,7 +1107,7 @@ export default function EquipamentoDetalhe() {
       <Dialog open={modalDocOpen} onOpenChange={setModalDocOpen}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="text-lg font-bold text-[#0F4C5C]">
+            <DialogTitle className="text-lg font-bold text-[#142857]">
               Adicionar Documento / ART / Laudo
             </DialogTitle>
             <DialogDescription>
@@ -1209,7 +1209,7 @@ export default function EquipamentoDetalhe() {
               type="button"
               size="sm"
               onClick={handleSalvarDocumento}
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold"
             >
               Anexar Documento
             </Button>
@@ -1243,8 +1243,8 @@ export default function EquipamentoDetalhe() {
       <Dialog open={modalEditarObraOpen} onOpenChange={setModalEditarObraOpen}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="text-base font-bold text-[#0F4C5C] flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-[#FF8C42]" />
+            <DialogTitle className="text-base font-bold text-[#142857] flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-[#FF9742]" />
               Alterar Alocação de Obra
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-500">
@@ -1260,7 +1260,7 @@ export default function EquipamentoDetalhe() {
             <select
               value={obraEdicaoId}
               onChange={(e) => setObraEdicaoId(e.target.value)}
-              className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#0F4C5C] focus:ring-1 focus:ring-[#0F4C5C] focus:outline-none"
+              className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#142857] focus:ring-1 focus:ring-[#142857] focus:outline-none"
             >
               <option value="">Sem obra vinculada (Pátio AltGruas / Desalocado)</option>
               {obras.map((ob) => (
@@ -1321,7 +1321,7 @@ export default function EquipamentoDetalhe() {
                   setSalvandoObraEdicao(false)
                 }
               }}
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold"
             >
               {salvandoObraEdicao ? 'Salvando...' : 'Salvar Alocação'}
             </Button>
@@ -1360,7 +1360,7 @@ export default function EquipamentoDetalhe() {
             {/* CARD DE IDENTIFICAÇÃO DO EQUIPAMENTO */}
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-2">
               <div className="flex items-center justify-between">
-                <span className="font-extrabold text-[#002B49] text-sm">
+                <span className="font-extrabold text-[#0E1B3B] text-sm">
                   {equipamento.fabricante} {equipamento.modelo}
                 </span>
                 <Badge variant="outline" className="font-mono text-[11px] font-bold">
@@ -1368,7 +1368,7 @@ export default function EquipamentoDetalhe() {
                 </Badge>
               </div>
               <p className="text-slate-600 flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                <MapPin className="w-3.5 h-3.5 text-[#EA7A1E]" />
                 {obra ? `${obra.nome} (${obra.cliente})` : 'Pátio Central de Equipamentos'}
               </p>
             </div>

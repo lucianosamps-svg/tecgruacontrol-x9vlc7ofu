@@ -396,11 +396,11 @@ export function DocumentosContratosAdmin() {
   return (
     <div className="space-y-6 pb-12">
       {/* Header Central de Documentos */}
-      <div className="bg-[#002B49] text-white p-5 sm:p-6 rounded-2xl shadow-lg border border-[#001D33] relative overflow-hidden">
+      <div className="bg-[#0E1B3B] text-white p-5 sm:p-6 rounded-2xl shadow-lg border border-[#0A1329] relative overflow-hidden">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 relative z-10">
           <div>
             <div className="flex items-center gap-2">
-              <span className="bg-[#EA6A1E] text-white text-[10px] font-bold px-2 py-0.5 rounded tracking-wide uppercase shadow-sm">
+              <span className="bg-[#EA7A1E] text-white text-[10px] font-bold px-2 py-0.5 rounded tracking-wide uppercase shadow-sm">
                 Módulo Integrado
               </span>
               <span className="text-blue-200 text-xs font-mono font-medium">v0.0.83</span>
@@ -430,7 +430,7 @@ export function DocumentosContratosAdmin() {
             {podeGerenciar && (
               <Button
                 onClick={handleNovoPacote}
-                className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs shadow-md"
+                className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs shadow-md"
               >
                 <Package className="w-4 h-4 mr-2" />
                 Montar Pacote de Fechamento
@@ -504,14 +504,14 @@ export function DocumentosContratosAdmin() {
             value="pacotes"
             className="data-[state=active]:bg-white data-[state=active]:text-slate-900 text-slate-700 text-xs font-semibold rounded-lg"
           >
-            <Package className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+            <Package className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
             Pacotes de Fechamento ({pacotesFiltrados.length})
           </TabsTrigger>
           <TabsTrigger
             value="empresa"
             className="data-[state=active]:bg-white data-[state=active]:text-slate-900 text-slate-700 text-xs font-semibold rounded-lg"
           >
-            <FileText className="w-3.5 h-3.5 mr-1.5 text-[#002B49]" />
+            <FileText className="w-3.5 h-3.5 mr-1.5 text-[#0E1B3B]" />
             Biblioteca da Empresa ({documentosFiltrados.length})
           </TabsTrigger>
           <TabsTrigger
@@ -571,9 +571,9 @@ export function DocumentosContratosAdmin() {
               <Button
                 onClick={handleNovoPacote}
                 size="sm"
-                className="bg-[#002B49] hover:bg-[#072433] text-white text-xs font-bold shadow-sm"
+                className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white text-xs font-bold shadow-sm"
               >
-                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
                 Criar Novo Pacote
               </Button>
             )}
@@ -596,7 +596,7 @@ export function DocumentosContratosAdmin() {
                   <Button
                     onClick={handleNovoPacote}
                     size="sm"
-                    className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold"
+                    className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold"
                   >
                     Montar Primeiro Pacote
                   </Button>
@@ -623,7 +623,7 @@ export function DocumentosContratosAdmin() {
                       <div className="flex items-center justify-between gap-2">
                         <Badge
                           variant="outline"
-                          className="font-mono text-xs text-[#002B49] border-[#002B49]/40 bg-blue-50/60 font-bold"
+                          className="font-mono text-xs text-[#0E1B3B] border-[#0E1B3B]/40 bg-blue-50/60 font-bold"
                         >
                           {pacote.codigo}
                         </Badge>
@@ -644,7 +644,7 @@ export function DocumentosContratosAdmin() {
                         {pacote.titulo}
                       </CardTitle>
                       <CardDescription className="text-xs text-slate-600 flex items-center gap-1.5 mt-0.5">
-                        <Building2 className="w-3.5 h-3.5 text-[#EA6A1E] shrink-0" />
+                        <Building2 className="w-3.5 h-3.5 text-[#EA7A1E] shrink-0" />
                         <span className="font-medium truncate">{pacote.construtoraNome}</span>
                       </CardDescription>
                     </CardHeader>
@@ -667,7 +667,7 @@ export function DocumentosContratosAdmin() {
                           <span className="text-slate-500 block text-[10px] font-medium">
                             Docs da Empresa
                           </span>
-                          <span className="font-bold text-[#002B49]">{totalDocsEmpresa} docs</span>
+                          <span className="font-bold text-[#0E1B3B]">{totalDocsEmpresa} docs</span>
                         </div>
                         <div>
                           <span className="text-slate-500 block text-[10px] font-medium">
@@ -682,10 +682,10 @@ export function DocumentosContratosAdmin() {
                         <Button
                           size="sm"
                           variant="outline"
-                          className="h-8 text-[11px] font-bold text-[#002B49] hover:bg-blue-50 border-[#002B49]/30"
+                          className="h-8 text-[11px] font-bold text-[#0E1B3B] hover:bg-blue-50 border-[#0E1B3B]/30"
                           onClick={() => imprimirOuSalvarDossiePacote(pacote)}
                         >
-                          <Printer className="w-3 h-3 mr-1 text-[#002B49]" />
+                          <Printer className="w-3 h-3 mr-1 text-[#0E1B3B]" />
                           Gerar Dossiê PDF
                         </Button>
 
@@ -702,7 +702,7 @@ export function DocumentosContratosAdmin() {
                         {podeGerenciar && (
                           <Button
                             size="sm"
-                            className="h-8 text-[11px] bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold shadow-sm"
+                            className="h-8 text-[11px] bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold shadow-sm"
                             onClick={() => handleAbrirEnvio(pacote)}
                           >
                             <Send className="w-3 h-3 mr-1" />
@@ -762,9 +762,9 @@ export function DocumentosContratosAdmin() {
               <Button
                 onClick={handleNovoDoc}
                 size="sm"
-                className="bg-[#002B49] hover:bg-[#072433] text-white text-xs font-bold shadow-sm"
+                className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white text-xs font-bold shadow-sm"
               >
-                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
                 Adicionar Documento
               </Button>
             )}
@@ -798,7 +798,7 @@ export function DocumentosContratosAdmin() {
                     <CardHeader className="p-3.5 pb-2">
                       <div className="flex items-start justify-between gap-2">
                         <div className="space-y-0.5 min-w-0">
-                          <span className="text-[10px] uppercase font-bold tracking-wider text-[#EA6A1E] block">
+                          <span className="text-[10px] uppercase font-bold tracking-wider text-[#EA7A1E] block">
                             {doc.categoria}
                           </span>
                           <CardTitle className="text-sm font-bold text-slate-900 truncate">
@@ -809,7 +809,7 @@ export function DocumentosContratosAdmin() {
                         <div className="flex items-center gap-1">
                           <Badge
                             variant="outline"
-                            className="font-mono text-[10px] text-[#002B49] border-[#002B49]/30 bg-blue-50/50 font-bold"
+                            className="font-mono text-[10px] text-[#0E1B3B] border-[#0E1B3B]/30 bg-blue-50/50 font-bold"
                           >
                             v{doc.versao || 1}
                           </Badge>
@@ -859,10 +859,10 @@ export function DocumentosContratosAdmin() {
                         <Button
                           variant="ghost"
                           size="sm"
-                          className="h-7 text-xs text-[#002B49] hover:text-[#002B49] hover:bg-blue-50 px-2 font-bold"
+                          className="h-7 text-xs text-[#0E1B3B] hover:text-[#0E1B3B] hover:bg-blue-50 px-2 font-bold"
                           onClick={() => handleDownloadDoc(doc)}
                         >
-                          <Download className="w-3 h-3 mr-1 text-[#002B49]" />
+                          <Download className="w-3 h-3 mr-1 text-[#0E1B3B]" />
                           Baixar PDF
                         </Button>
 
@@ -871,7 +871,7 @@ export function DocumentosContratosAdmin() {
                             <Button
                               variant="outline"
                               size="sm"
-                              className="h-7 text-[11px] text-[#EA6A1E] border-[#EA6A1E]/40 hover:bg-orange-50 px-2 font-semibold"
+                              className="h-7 text-[11px] text-[#EA7A1E] border-[#EA7A1E]/40 hover:bg-orange-50 px-2 font-semibold"
                               onClick={() => handleSubstituirDoc(doc)}
                             >
                               <History className="w-3 h-3 mr-1" />
@@ -931,9 +931,9 @@ export function DocumentosContratosAdmin() {
               <Button
                 onClick={handleNovoTecnico}
                 size="sm"
-                className="bg-[#002B49] hover:bg-[#072433] text-white text-xs font-bold shadow-sm"
+                className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white text-xs font-bold shadow-sm"
               >
-                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
                 Novo Profissional
               </Button>
             )}
@@ -961,7 +961,7 @@ export function DocumentosContratosAdmin() {
                       <div className="flex items-start gap-3">
                         <Avatar className="w-12 h-12 border border-slate-200">
                           <AvatarImage src={tec.fotoUrl} alt={tec.nomeCompleto} />
-                          <AvatarFallback className="bg-[#002B49] text-white font-bold text-xs">
+                          <AvatarFallback className="bg-[#0E1B3B] text-white font-bold text-xs">
                             {tec.nomeCompleto.substring(0, 2).toUpperCase()}
                           </AvatarFallback>
                         </Avatar>
@@ -1045,10 +1045,10 @@ export function DocumentosContratosAdmin() {
                         <Button
                           variant="outline"
                           size="sm"
-                          className="h-7 text-xs text-[#002B49] border-[#002B49]/30 hover:bg-blue-50 font-bold"
+                          className="h-7 text-xs text-[#0E1B3B] border-[#0E1B3B]/30 hover:bg-blue-50 font-bold"
                           onClick={() => handleEditarTecnico(tec)}
                         >
-                          <FolderOpen className="w-3 h-3 mr-1 text-[#002B49]" />
+                          <FolderOpen className="w-3 h-3 mr-1 text-[#0E1B3B]" />
                           Abrir Pasta Completa
                         </Button>
 
@@ -1090,9 +1090,9 @@ export function DocumentosContratosAdmin() {
               <Button
                 size="sm"
                 onClick={() => setModalVincularTecAberto(true)}
-                className="bg-[#002B49] hover:bg-[#072433] text-white text-xs font-bold shadow-sm"
+                className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white text-xs font-bold shadow-sm"
               >
-                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+                <Plus className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
                 Escalar Técnico
               </Button>
             )}
@@ -1140,7 +1140,7 @@ export function DocumentosContratosAdmin() {
                             <div className="flex items-center gap-2">
                               <Avatar className="w-7 h-7">
                                 <AvatarImage src={tec?.fotoUrl} />
-                                <AvatarFallback className="text-[10px] bg-[#002B49] text-white font-bold">
+                                <AvatarFallback className="text-[10px] bg-[#0E1B3B] text-white font-bold">
                                   {tec ? tec.nomeCompleto.substring(0, 2).toUpperCase() : 'TC'}
                                 </AvatarFallback>
                               </Avatar>
@@ -1295,7 +1295,7 @@ export function DocumentosContratosAdmin() {
                           </Badge>
                         </td>
 
-                        <td className="p-3 font-mono font-bold text-[#002B49]">
+                        <td className="p-3 font-mono font-bold text-[#0E1B3B]">
                           v{env.versaoEnviada}
                         </td>
 
@@ -1386,7 +1386,7 @@ export function DocumentosContratosAdmin() {
                         </div>
 
                         <div className="text-[11px] text-slate-600 mt-0.5 flex flex-wrap items-center gap-2">
-                          <span className="font-bold text-[#002B49]">{alerta.referenciaNome}</span>
+                          <span className="font-bold text-[#0E1B3B]">{alerta.referenciaNome}</span>
                           <span>•</span>
                           <span>{alerta.categoriaOuCurso}</span>
                           <span>•</span>
@@ -1410,7 +1410,7 @@ export function DocumentosContratosAdmin() {
                       {podeGerenciar && alerta.origem === 'documento_empresa' && (
                         <Button
                           size="sm"
-                          className="h-7 text-xs bg-[#002B49] hover:bg-[#072433] text-white font-bold"
+                          className="h-7 text-xs bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold"
                           onClick={() => {
                             const doc = documentos.find((d) => `doc-${d.id}` === alerta.id)
                             if (doc) handleSubstituirDoc(doc)
@@ -1438,7 +1438,7 @@ export function DocumentosContratosAdmin() {
                 <span className="text-xs text-slate-600 font-medium block">
                   Total Acessos (7 dias)
                 </span>
-                <span className="text-2xl font-black text-[#002B49]">
+                <span className="text-2xl font-black text-[#0E1B3B]">
                   {resumoSemanal.totalAcessos}
                 </span>
                 <span className="text-[10px] text-slate-500 block mt-1">
@@ -1462,7 +1462,7 @@ export function DocumentosContratosAdmin() {
                 <span className="text-xs text-slate-600 font-medium block">
                   Downloads Realizados
                 </span>
-                <span className="text-2xl font-black text-[#EA6A1E]">
+                <span className="text-2xl font-black text-[#EA7A1E]">
                   {resumoSemanal.totalDownloads}
                 </span>
                 <span className="text-[10px] text-slate-500 block mt-1">

@@ -101,7 +101,7 @@ export default function RelatorioLocacoes() {
 
   const ativas = lista.filter((l) => l.status === 'ativa').length
 
-  const corPrimaria = brand?.cor || '#0F4C5C'
+  const corPrimaria = brand?.cor || '#142857'
   const tituloMarca = brand?.nome || 'Relatório de Locações'
 
   const imprimir = () => window.print()
@@ -109,13 +109,13 @@ export default function RelatorioLocacoes() {
   const hoje = new Date().toLocaleDateString('pt-BR')
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6 print:bg-white">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6 print:bg-white">
       <div className="mx-auto max-w-5xl space-y-4">
         {/* Barra de filtros (não imprime) */}
         <Card className="print:hidden">
           <CardHeader className="pb-2">
-            <CardTitle className="text-base text-[#0F4C5C] flex items-center gap-2">
-              <FileText className="w-4 h-4 text-[#FF8C42]" /> Relatório de Locações
+            <CardTitle className="text-base text-[#142857] flex items-center gap-2">
+              <FileText className="w-4 h-4 text-[#FF9742]" /> Relatório de Locações
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
@@ -159,7 +159,7 @@ export default function RelatorioLocacoes() {
                 <Input type="date" value={ate} onChange={(e) => setAte(e.target.value)} />
               </div>
             </div>
-            <Button className="bg-[#FF8C42] hover:bg-[#e67d36] text-white" onClick={imprimir}>
+            <Button className="bg-[#FF9742] hover:bg-[#E68536] text-white" onClick={imprimir}>
               <Printer className="w-4 h-4 mr-2" /> Gerar PDF (imprimir)
             </Button>
             <p className="text-xs text-slate-400">
@@ -218,7 +218,7 @@ export default function RelatorioLocacoes() {
                   <tbody>
                     {lista.map((l) => (
                       <tr key={l.id} className="border-b last:border-0 align-top">
-                        <td className="py-2 pr-3 font-medium text-[#0F4C5C]">
+                        <td className="py-2 pr-3 font-medium text-[#142857]">
                           {nomeEquipamento(l.equipamentoId)}
                         </td>
                         <td className="py-2 pr-3">{nomeLocatario(l.clienteLocatarioId)}</td>

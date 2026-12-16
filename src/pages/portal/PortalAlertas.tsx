@@ -75,8 +75,8 @@ export default function PortalAlertas() {
       {/* CABEÇALHO */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-extrabold text-[#0F4C5C] tracking-tight flex items-center gap-2">
-            <Bell className="w-7 h-7 text-[#FF8C42]" />
+          <h2 className="text-2xl font-extrabold text-[#142857] tracking-tight flex items-center gap-2">
+            <Bell className="w-7 h-7 text-[#FF9742]" />
             Central de Alertas & Vencimentos
           </h2>
           <p className="text-xs md:text-sm text-slate-500">
@@ -92,7 +92,7 @@ export default function PortalAlertas() {
 
       {/* AVISO EXPLICATIVO */}
       <div className="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-sm flex items-start gap-3 text-xs text-slate-600">
-        <ShieldCheck className="w-5 h-5 text-[#0F4C5C] shrink-0 mt-0.5" />
+        <ShieldCheck className="w-5 h-5 text-[#142857] shrink-0 mt-0.5" />
         <p>
           Os prazos e alertas exibidos aqui são monitorados pela equipe técnica da{' '}
           <strong>AltGruas</strong> como apoio à rastreabilidade e organização de controles conforme
@@ -175,7 +175,7 @@ export default function PortalAlertas() {
                   <p className="text-slate-600 leading-relaxed">{alerta.descricao}</p>
 
                   <div className="flex items-center gap-3 text-slate-500 text-[11px] pt-1">
-                    <span className="font-semibold text-[#0F4C5C]">
+                    <span className="font-semibold text-[#142857]">
                       Equipamento: {alerta.equipamentoNome} ({alerta.equipamentoSerie})
                     </span>
                     <span>·</span>
@@ -207,7 +207,7 @@ export default function PortalAlertas() {
                     asChild
                     variant="outline"
                     size="sm"
-                    className="text-xs text-[#0F4C5C] hover:bg-slate-100 font-semibold"
+                    className="text-xs text-[#142857] hover:bg-slate-100 font-semibold"
                   >
                     <Link to={`/portal/equipamentos/${alerta.equipamentoId}`}>
                       Ver Ficha <ChevronRight className="w-3.5 h-3.5 ml-1" />

@@ -972,7 +972,7 @@ export default function Usuarios() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Users className="w-6 h-6 text-[#004A99]" />
+            <Users className="w-6 h-6 text-[#1D3A7C]" />
             <h2 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               USUÁRIOS
             </h2>
@@ -990,11 +990,11 @@ export default function Usuarios() {
                 asChild
                 variant="outline"
                 size="sm"
-                className="text-xs border-[#004A99]/30 text-[#004A99] hover:bg-[#004A99]/10 font-bold"
+                className="text-xs border-[#1D3A7C]/30 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 font-bold"
                 title="Acessar página de Apresentação Comercial do AltGruas Control para reuniões e exportação em PDF"
               >
                 <a href="/apresentacao-comercial" target="_blank" rel="noopener noreferrer">
-                  <ExternalLink className="w-3.5 h-3.5 mr-1.5 text-[#F48024]" />
+                  <ExternalLink className="w-3.5 h-3.5 mr-1.5 text-[#F48224]" />
                   Apresentação Comercial
                 </a>
               </Button>
@@ -1003,10 +1003,10 @@ export default function Usuarios() {
                 variant="outline"
                 size="sm"
                 onClick={() => setModalTemplatesOpen(true)}
-                className="text-xs border-[#0F4C5C]/30 text-[#0F4C5C] hover:bg-[#0F4C5C]/10 font-bold"
+                className="text-xs border-[#142857]/30 text-[#142857] hover:bg-[#142857]/10 font-bold"
                 title="Visualizar e copiar modelos de e-mail personalizados"
               >
-                <Mail className="w-3.5 h-3.5 mr-1.5 text-[#FF8C42]" />
+                <Mail className="w-3.5 h-3.5 mr-1.5 text-[#FF9742]" />
                 Modelos de E-mail
               </Button>
             </>
@@ -1032,7 +1032,7 @@ export default function Usuarios() {
             onClick={() => setAbaAtiva('usuarios')}
             className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all ${
               abaAtiva === 'usuarios'
-                ? 'bg-[#0F4C5C] text-white shadow-sm'
+                ? 'bg-[#142857] text-white shadow-sm'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
@@ -1044,7 +1044,7 @@ export default function Usuarios() {
             onClick={() => setAbaAtiva('construtoras')}
             className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all ${
               abaAtiva === 'construtoras'
-                ? 'bg-[#0F4C5C] text-white shadow-sm'
+                ? 'bg-[#142857] text-white shadow-sm'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
@@ -1054,7 +1054,7 @@ export default function Usuarios() {
         </div>
       ) : (
         <div className="flex items-center gap-2 border-b border-slate-200 pb-2">
-          <div className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-[#0F4C5C] text-white shadow-sm">
+          <div className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-[#142857] text-white shadow-sm">
             <Users className="w-4 h-4" />
             <span>Usuários da Empresa ({usuariosPorEscopo.length})</span>
           </div>
@@ -1064,12 +1064,12 @@ export default function Usuarios() {
       {/* AVISO DE PERMISSÃO / PERFIL ATUAL */}
       <div className="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-3 text-xs">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-[#004A99]/10 text-[#004A99] flex items-center justify-center font-bold">
+          <div className="w-10 h-10 rounded-xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center font-bold">
             {profile?.nome ? profile.nome.substring(0, 2).toUpperCase() : 'AG'}
           </div>
           <div>
             <p className="font-bold text-slate-900">
-              Você está logado como: <span className="text-[#004A99]">{profile?.nome}</span>
+              Você está logado como: <span className="text-[#1D3A7C]">{profile?.nome}</span>
             </p>
             <p className="text-slate-500 text-[11px] flex items-center gap-2 flex-wrap">
               <span>
@@ -1080,10 +1080,10 @@ export default function Usuarios() {
               <button
                 type="button"
                 onClick={() => setModalVerPerfilAtualOpen(true)}
-                className="text-[11px] font-bold text-[#004A99] hover:text-[#F48024] hover:underline inline-flex items-center gap-1 cursor-pointer"
+                className="text-[11px] font-bold text-[#1D3A7C] hover:text-[#F48224] hover:underline inline-flex items-center gap-1 cursor-pointer"
                 title="Ver perfil atual em modo somente leitura"
               >
-                <Eye className="w-3 h-3 text-[#F48024]" />
+                <Eye className="w-3 h-3 text-[#F48224]" />
                 Ver perfil atual
               </button>
             </p>
@@ -1207,7 +1207,7 @@ export default function Usuarios() {
                         <tr key={u.id} className="hover:bg-slate-50/80 transition-colors">
                           <td className="py-3.5 px-6">
                             <div className="flex items-center gap-2.5">
-                              <div className="w-8 h-8 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] font-bold flex items-center justify-center shrink-0 text-xs">
+                              <div className="w-8 h-8 rounded-full bg-[#142857]/10 text-[#142857] font-bold flex items-center justify-center shrink-0 text-xs">
                                 {u.nome ? u.nome.substring(0, 2).toUpperCase() : 'U'}
                               </div>
                               <div className="min-w-0">
@@ -1215,7 +1215,7 @@ export default function Usuarios() {
                                   <button
                                     type="button"
                                     onClick={() => handleAbrirDetalhesUsuario(u)}
-                                    className="font-bold text-slate-900 hover:text-[#0F4C5C] hover:underline text-left block leading-tight focus:outline-none focus:ring-2 focus:ring-[#0F4C5C] rounded"
+                                    className="font-bold text-slate-900 hover:text-[#142857] hover:underline text-left block leading-tight focus:outline-none focus:ring-2 focus:ring-[#142857] rounded"
                                     title="Clique para ver os dados completos do usuário"
                                   >
                                     {u.nome}
@@ -1227,7 +1227,7 @@ export default function Usuarios() {
                                 )}
                                 <div className="flex items-center gap-1.5 mt-0.5">
                                   {isCurrent && (
-                                    <span className="text-[10px] text-[#FF8C42] font-semibold">
+                                    <span className="text-[10px] text-[#FF9742] font-semibold">
                                       (Você)
                                     </span>
                                   )}
@@ -1303,14 +1303,14 @@ export default function Usuarios() {
                                       u.construtoraId &&
                                       handleClicarConstrutoraDoUsuario(u.construtoraId)
                                     }
-                                    className="font-bold text-[#0F4C5C] hover:text-[#FF8C42] hover:underline flex items-center gap-1.5 group text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0F4C5C] rounded px-1 -ml-1 transition-colors"
+                                    className="font-bold text-[#142857] hover:text-[#FF9742] hover:underline flex items-center gap-1.5 group text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#142857] rounded px-1 -ml-1 transition-colors"
                                     title={`Abrir detalhes da construtora "${u.construtoraNome || 'vinculada'}"`}
                                   >
-                                    <Building className="w-3.5 h-3.5 text-[#FF8C42] shrink-0 group-hover:scale-110 transition-transform" />
-                                    <span className="underline decoration-slate-300 group-hover:decoration-[#FF8C42] underline-offset-2">
+                                    <Building className="w-3.5 h-3.5 text-[#FF9742] shrink-0 group-hover:scale-110 transition-transform" />
+                                    <span className="underline decoration-slate-300 group-hover:decoration-[#FF9742] underline-offset-2">
                                       {u.construtoraNome || 'Construtora vinculada'}
                                     </span>
-                                    <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-[#FF8C42] shrink-0 opacity-70 group-hover:opacity-100" />
+                                    <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-[#FF9742] shrink-0 opacity-70 group-hover:opacity-100" />
                                   </button>
                                 ) : (
                                   <span className="text-amber-600 italic">Não vinculada</span>
@@ -1366,7 +1366,7 @@ export default function Usuarios() {
                                   className="h-8 px-2.5 text-[11px] font-bold border-slate-300 text-slate-700 hover:bg-slate-100 gap-1"
                                   title="Ver ficha e dados completos do usuário"
                                 >
-                                  <User className="w-3 h-3 text-[#0F4C5C]" />
+                                  <User className="w-3 h-3 text-[#142857]" />
                                   <span className="hidden md:inline">Ver dados</span>
                                 </Button>
 
@@ -1394,10 +1394,10 @@ export default function Usuarios() {
                                   type="button"
                                   size="sm"
                                   onClick={() => handleAbrirConvite(u)}
-                                  className="h-8 px-2.5 text-[11px] font-bold bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white gap-1 shadow-sm"
+                                  className="h-8 px-2.5 text-[11px] font-bold bg-[#142857] hover:bg-[#112146] text-white gap-1 shadow-sm"
                                   title="Gerar convite personalizado para WhatsApp, PDF ou cópia de texto"
                                 >
-                                  <Send className="w-3 h-3 text-[#FF8C42]" />
+                                  <Send className="w-3 h-3 text-[#FF9742]" />
                                   <span>Convidar</span>
                                 </Button>
 
@@ -1407,7 +1407,7 @@ export default function Usuarios() {
                                     variant="outline"
                                     size="sm"
                                     onClick={() => handleAbrirRedefinirSenha(u)}
-                                    className="h-8 px-2.5 text-[11px] font-bold border-[#004A99]/30 text-[#004A99] hover:bg-[#004A99]/10 gap-1"
+                                    className="h-8 px-2.5 text-[11px] font-bold border-[#1D3A7C]/30 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 gap-1"
                                     title="Definir uma nova senha para este usuário (a senha atual nunca é exibida)"
                                   >
                                     <KeyRound className="w-3 h-3" />
@@ -1545,7 +1545,7 @@ export default function Usuarios() {
                 onClick={() => setFiltroPerfilConstrutora('todos')}
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
                   filtroPerfilConstrutora === 'todos'
-                    ? 'bg-[#0F4C5C] text-white'
+                    ? 'bg-[#142857] text-white'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
@@ -1556,7 +1556,7 @@ export default function Usuarios() {
                 onClick={() => setFiltroPerfilConstrutora('clientes')}
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
                   filtroPerfilConstrutora === 'clientes'
-                    ? 'bg-[#0F4C5C] text-white'
+                    ? 'bg-[#142857] text-white'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
@@ -1567,7 +1567,7 @@ export default function Usuarios() {
                 onClick={() => setFiltroPerfilConstrutora('demonstracao')}
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
                   filtroPerfilConstrutora === 'demonstracao'
-                    ? 'bg-[#0F4C5C] text-white'
+                    ? 'bg-[#142857] text-white'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
@@ -1585,7 +1585,7 @@ export default function Usuarios() {
                   Cadastre as construtoras para vincular às obras e liberar o Portal da Construtora.
                 </p>
                 {canManageFleet && (
-                  <p className="text-xs text-[#0F4C5C] font-semibold mt-4">
+                  <p className="text-xs text-[#142857] font-semibold mt-4">
                     Para cadastrar novas construtoras, utilize a aba{' '}
                     <strong>Central de Cadastros</strong>.
                   </p>
@@ -1659,11 +1659,11 @@ export default function Usuarios() {
 
                           {/* Resumo de Obras e Equipamentos */}
                           <div className="flex items-center justify-between text-xs bg-slate-50 p-2 rounded-xl border border-slate-200/60">
-                            <span className="font-bold text-[#004A99]">
+                            <span className="font-bold text-[#1D3A7C]">
                               {obrasDesta.length} {obrasDesta.length === 1 ? 'obra' : 'obras'}
                             </span>
                             <span className="text-slate-300">·</span>
-                            <span className="font-bold text-[#F48024]">
+                            <span className="font-bold text-[#F48224]">
                               {equipamentosDesta.length}{' '}
                               {equipamentosDesta.length === 1 ? 'equipamento' : 'equipamentos'}
                             </span>
@@ -1718,7 +1718,7 @@ export default function Usuarios() {
                                 e.stopPropagation()
                                 handleAbrirEditarConstrutora(c)
                               }}
-                              className="p-1.5 text-slate-400 hover:text-[#004A99] hover:bg-slate-100 rounded-lg transition-colors"
+                              className="p-1.5 text-slate-400 hover:text-[#1D3A7C] hover:bg-slate-100 rounded-lg transition-colors"
                               title={`Editar ${c.nome}`}
                             >
                               <Pencil className="w-3.5 h-3.5" />
@@ -1790,7 +1790,7 @@ export default function Usuarios() {
               return (
                 <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-2">
                   <div className="flex items-center gap-2 font-bold text-amber-950">
-                    <AlertCircle className="w-4 h-4 text-[#FF8C42] shrink-0" />
+                    <AlertCircle className="w-4 h-4 text-[#FF9742] shrink-0" />
                     <span>O que acontecerá com os vínculos:</span>
                   </div>
                   <ul className="list-disc list-inside space-y-1.5 text-[11px] text-amber-900 pl-1">
@@ -1860,15 +1860,15 @@ export default function Usuarios() {
       >
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
+            <DialogTitle className="text-lg font-bold text-[#142857] flex items-center gap-2">
               {construtoraEmEdicao ? (
                 <>
-                  <Pencil className="w-5 h-5 text-[#FF8C42]" />
+                  <Pencil className="w-5 h-5 text-[#FF9742]" />
                   Editar Construtora
                 </>
               ) : (
                 <>
-                  <Building className="w-5 h-5 text-[#FF8C42]" />
+                  <Building className="w-5 h-5 text-[#FF9742]" />
                   Cadastrar Construtora
                 </>
               )}
@@ -1953,8 +1953,8 @@ export default function Usuarios() {
 
             {/* SEÇÃO GESTORES DA CARTEIRA — a gestão segue o LUGAR DA OBRA */}
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-              <div className="flex items-center gap-1.5 font-bold text-xs text-[#0F4C5C]">
-                <Users className="w-4 h-4 text-[#FF8C42]" />
+              <div className="flex items-center gap-1.5 font-bold text-xs text-[#142857]">
+                <Users className="w-4 h-4 text-[#FF9742]" />
                 <span>Gestores Responsáveis pela Carteira</span>
               </div>
               <p className="text-[11px] text-slate-500 leading-snug">
@@ -1988,7 +1988,7 @@ export default function Usuarios() {
                                 : prev.filter((id) => id !== g.profileId),
                             )
                           }}
-                          className="mt-0.5 rounded border-slate-300 text-[#0F4C5C] focus:ring-[#0F4C5C]"
+                          className="mt-0.5 rounded border-slate-300 text-[#142857] focus:ring-[#142857]"
                         />
                         <div className="text-[11px]">
                           <span className="font-bold text-slate-900 block">{g.nome}</span>
@@ -2005,8 +2005,8 @@ export default function Usuarios() {
 
             {/* SEÇÃO QUALIFICAÇÃO DO CLIENTE & POLÍTICA DE USO (RESTRITA A ADMIN/GESTOR) */}
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
-              <div className="flex items-center gap-1.5 font-bold text-xs text-[#0F4C5C]">
-                <ShieldCheck className="w-4 h-4 text-[#FF8C42]" />
+              <div className="flex items-center gap-1.5 font-bold text-xs text-[#142857]">
+                <ShieldCheck className="w-4 h-4 text-[#FF9742]" />
                 <span>Qualificação Comercial & Perfil de Acesso</span>
               </div>
               <p className="text-[11px] text-slate-500 leading-snug">
@@ -2020,7 +2020,7 @@ export default function Usuarios() {
                     type="checkbox"
                     checked={formClienteBase}
                     onChange={(e) => setFormClienteBase(e.target.checked)}
-                    className="mt-0.5 rounded border-slate-300 text-[#0F4C5C] focus:ring-[#0F4C5C]"
+                    className="mt-0.5 rounded border-slate-300 text-[#142857] focus:ring-[#142857]"
                   />
                   <div className="text-[11px]">
                     <span className="font-bold text-slate-900 block">Cliente da base</span>
@@ -2035,7 +2035,7 @@ export default function Usuarios() {
                     type="checkbox"
                     checked={formClienteNero}
                     onChange={(e) => setFormClienteNero(e.target.checked)}
-                    className="mt-0.5 rounded border-slate-300 text-[#0F4C5C] focus:ring-[#0F4C5C]"
+                    className="mt-0.5 rounded border-slate-300 text-[#142857] focus:ring-[#142857]"
                   />
                   <div className="text-[11px]">
                     <span className="font-bold text-slate-900 block">Cliente NeRo</span>
@@ -2118,7 +2118,7 @@ export default function Usuarios() {
                   type="submit"
                   disabled={salvandoConstrutora}
                   size="sm"
-                  className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold"
+                  className="bg-[#142857] hover:bg-[#112146] text-white font-bold"
                 >
                   {salvandoConstrutora
                     ? construtoraEmEdicao
@@ -2238,7 +2238,7 @@ export default function Usuarios() {
           {usuarioParaExcluir && (
             <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-2">
               <div className="flex items-center gap-2 font-bold text-amber-950">
-                <AlertCircle className="w-4 h-4 text-[#FF8C42] shrink-0" />
+                <AlertCircle className="w-4 h-4 text-[#FF9742] shrink-0" />
                 <span>Preservação de Histórico & Rastreabilidade NeRo:</span>
               </div>
               <ul className="list-disc list-inside space-y-1.5 text-[11px] text-amber-900 pl-1">

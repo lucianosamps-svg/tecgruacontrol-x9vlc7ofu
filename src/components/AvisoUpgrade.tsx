@@ -47,9 +47,9 @@ export function AvisoUpgrade({
 
   if (compacto) {
     return (
-      <div className="rounded-2xl border border-[#EA6A1E]/30 bg-gradient-to-br from-[#EA6A1E]/10 to-[#002B49]/5 p-4 space-y-2">
-        <div className="flex items-center gap-2 text-[#002B49]">
-          <Sparkles className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+      <div className="rounded-2xl border border-[#EA7A1E]/30 bg-gradient-to-br from-[#EA7A1E]/10 to-[#0E1B3B]/5 p-4 space-y-2">
+        <div className="flex items-center gap-2 text-[#0E1B3B]">
+          <Sparkles className="w-4 h-4 text-[#EA7A1E] shrink-0" />
           <p className="text-xs font-bold">{tituloFinal}</p>
         </div>
         <p className="text-[11px] text-slate-600 leading-relaxed">{descricaoFinal}</p>
@@ -78,16 +78,16 @@ export function AvisoUpgrade({
 
   return (
     <div className="min-h-[60vh] flex items-center justify-center p-4">
-      <div className="max-w-md w-full bg-white rounded-3xl shadow-lg border border-[#EA6A1E]/25 p-6 sm:p-8 text-center space-y-5">
-        <div className="mx-auto w-16 h-16 rounded-2xl bg-gradient-to-br from-[#EA6A1E] to-[#002B49] flex items-center justify-center text-white shadow-md">
+      <div className="max-w-md w-full bg-white rounded-3xl shadow-lg border border-[#EA7A1E]/25 p-6 sm:p-8 text-center space-y-5">
+        <div className="mx-auto w-16 h-16 rounded-2xl bg-gradient-to-br from-[#EA7A1E] to-[#0E1B3B] flex items-center justify-center text-white shadow-md">
           <Sparkles className="w-8 h-8" />
         </div>
 
         <div className="space-y-2">
-          <span className="inline-block px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider rounded-full bg-[#EA6A1E]/10 text-[#EA6A1E] border border-[#EA6A1E]/30">
+          <span className="inline-block px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider rounded-full bg-[#EA7A1E]/10 text-[#EA7A1E] border border-[#EA7A1E]/30">
             Recurso não liberado no seu plano
           </span>
-          <h2 className="text-xl font-black text-[#002B49] tracking-tight">{tituloFinal}</h2>
+          <h2 className="text-xl font-black text-[#0E1B3B] tracking-tight">{tituloFinal}</h2>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{descricaoFinal}</p>
         </div>
 
@@ -116,7 +116,7 @@ export function AvisoUpgrade({
               href={telUrl}
               className="flex items-center gap-2 rounded-xl bg-white border border-slate-200 px-3 py-2 hover:bg-slate-100 transition-colors"
             >
-              <Phone className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+              <Phone className="w-4 h-4 text-[#EA7A1E] shrink-0" />
               <span className="text-xs font-bold text-slate-800">
                 Telefone {contato.telefoneFormatado}
               </span>

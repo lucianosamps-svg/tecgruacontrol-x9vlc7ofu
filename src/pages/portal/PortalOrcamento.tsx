@@ -298,7 +298,7 @@ export default function PortalOrcamento() {
             <div className="w-14 h-14 rounded-2xl bg-slate-100 text-slate-500 mx-auto flex items-center justify-center">
               <ShieldCheck className="w-7 h-7" />
             </div>
-            <h2 className="text-lg font-black text-[#0D3B45]">Solicitação de orçamento restrita</h2>
+            <h2 className="text-lg font-black text-[#101F42]">Solicitação de orçamento restrita</h2>
             <p className="text-sm text-slate-600 max-w-md mx-auto">
               A abertura de cotação comercial é feita pelo representante legal da construtora. Fale
               com o responsável da sua empresa para solicitar o orçamento.
@@ -322,7 +322,7 @@ export default function PortalOrcamento() {
               <CheckCircle2 className="w-9 h-9" />
             </div>
             <div>
-              <h2 className="text-xl font-black text-[#0D3B45]">
+              <h2 className="text-xl font-black text-[#101F42]">
                 Solicitação de orçamento enviada
               </h2>
               <p className="text-sm text-slate-600 max-w-lg mx-auto mt-2 leading-relaxed">
@@ -343,7 +343,7 @@ export default function PortalOrcamento() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2 pt-2">
               <Button
                 onClick={() => navigate('/portal/solicitacoes')}
-                className="bg-[#0D3B45] hover:bg-[#0D3B45]/90 text-white"
+                className="bg-[#101F42] hover:bg-[#101F42]/90 text-white"
               >
                 Ver minhas solicitações
               </Button>
@@ -363,11 +363,11 @@ export default function PortalOrcamento() {
       {/* Cabeçalho */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] text-xs font-bold tracking-wide uppercase mb-1">
-            <Sparkles className="w-3.5 h-3.5 text-[#FF8C42]" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#142857]/10 text-[#142857] text-xs font-bold tracking-wide uppercase mb-1">
+            <Sparkles className="w-3.5 h-3.5 text-[#FF9742]" />
             Área Comercial · Portal da Construtora
           </div>
-          <h2 className="text-2xl md:text-3xl font-black text-[#0F4C5C] tracking-tight">
+          <h2 className="text-2xl md:text-3xl font-black text-[#142857] tracking-tight">
             Solicitar orçamento de equipamentos
           </h2>
           <p className="text-xs md:text-sm text-slate-500">
@@ -382,7 +382,7 @@ export default function PortalOrcamento() {
             onClick={() => setTutorialAberto(true)}
             className="text-xs font-bold border-slate-300 text-slate-700 hover:bg-slate-100 gap-1.5"
           >
-            <HelpCircle className="w-3.5 h-3.5 text-[#FF8C42]" />
+            <HelpCircle className="w-3.5 h-3.5 text-[#FF9742]" />
             <span>Como Funciona o Orçamento</span>
           </Button>
 
@@ -402,7 +402,7 @@ export default function PortalOrcamento() {
               key={p.numero}
               className={`rounded-2xl border p-3 transition-all ${
                 ativo
-                  ? 'border-[#FF8C42] bg-orange-50/70 ring-1 ring-[#FF8C42]/30'
+                  ? 'border-[#FF9742] bg-orange-50/70 ring-1 ring-[#FF9742]/30'
                   : concluido
                     ? 'border-emerald-200 bg-emerald-50/50'
                     : 'border-slate-200 bg-white'
@@ -414,7 +414,7 @@ export default function PortalOrcamento() {
                     concluido
                       ? 'bg-emerald-500 text-white'
                       : ativo
-                        ? 'bg-[#FF8C42] text-white'
+                        ? 'bg-[#FF9742] text-white'
                         : 'bg-slate-200 text-slate-600'
                   }`}
                 >
@@ -423,7 +423,7 @@ export default function PortalOrcamento() {
                 <div className="min-w-0">
                   <p
                     className={`text-xs font-bold truncate ${
-                      ativo ? 'text-[#0D3B45]' : 'text-slate-700'
+                      ativo ? 'text-[#101F42]' : 'text-slate-700'
                     }`}
                   >
                     {p.titulo}
@@ -449,8 +449,8 @@ export default function PortalOrcamento() {
       {passo === 1 && (
         <Card className="border-2 border-slate-200 rounded-3xl overflow-hidden">
           <CardHeader className="bg-gradient-to-r from-slate-50 to-white border-b border-slate-100 p-5">
-            <CardTitle className="text-base font-black text-[#0D3B45] flex items-center gap-2">
-              <Truck className="w-4 h-4 text-[#FF8C42]" /> Tipo de equipamento e especificação
+            <CardTitle className="text-base font-black text-[#101F42] flex items-center gap-2">
+              <Truck className="w-4 h-4 text-[#FF9742]" /> Tipo de equipamento e especificação
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
               Escolha o equipamento e informe as características da sua obra.
@@ -479,11 +479,11 @@ export default function PortalOrcamento() {
                   onClick={() => setEquipamento(op.id)}
                   className={`text-left p-4 rounded-2xl border transition-all ${
                     equipamento === op.id
-                      ? 'border-[#FF8C42] bg-orange-50/70 ring-1 ring-[#FF8C42]'
+                      ? 'border-[#FF9742] bg-orange-50/70 ring-1 ring-[#FF9742]'
                       : 'border-slate-200 bg-white hover:border-slate-300'
                   }`}
                 >
-                  <p className="text-sm font-bold text-[#0D3B45]">{op.titulo}</p>
+                  <p className="text-sm font-bold text-[#101F42]">{op.titulo}</p>
                   <p className="text-[11px] text-slate-500 mt-0.5">{op.desc}</p>
                 </button>
               ))}
@@ -515,7 +515,7 @@ export default function PortalOrcamento() {
                         onClick={() => setModeloEstrutural(op.id)}
                         className={`text-left p-3 rounded-xl border text-xs transition-all ${
                           modeloEstrutural === op.id
-                            ? 'border-[#FF8C42] bg-white ring-1 ring-[#FF8C42]'
+                            ? 'border-[#FF9742] bg-white ring-1 ring-[#FF9742]'
                             : 'border-slate-200 bg-white hover:border-slate-300'
                         }`}
                       >
@@ -537,7 +537,7 @@ export default function PortalOrcamento() {
                         onClick={() => alterarLanca(m)}
                         className={`px-3 py-1.5 rounded-lg border text-xs font-bold transition-all ${
                           lancaM === m
-                            ? 'border-[#FF8C42] bg-[#FF8C42] text-white'
+                            ? 'border-[#FF9742] bg-[#FF9742] text-white'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -569,7 +569,7 @@ export default function PortalOrcamento() {
                         onClick={() => alterarPonta(t)}
                         className={`px-3 py-1.5 rounded-lg border text-xs font-bold transition-all ${
                           pontaT === t
-                            ? 'border-[#FF8C42] bg-[#FF8C42] text-white'
+                            ? 'border-[#FF9742] bg-[#FF9742] text-white'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         } ${regraAtiva.fixedPonta ? 'opacity-70 cursor-not-allowed' : ''}`}
                       >
@@ -607,7 +607,7 @@ export default function PortalOrcamento() {
                         onClick={() => setAlturaElevacaoM(m)}
                         className={`px-3 py-1.5 rounded-lg border text-xs font-bold transition-all ${
                           alturaElevacaoM === m
-                            ? 'border-[#FF8C42] bg-[#FF8C42] text-white'
+                            ? 'border-[#FF9742] bg-[#FF9742] text-white'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -635,7 +635,7 @@ export default function PortalOrcamento() {
                         onClick={() => setCabine(op.id)}
                         className={`p-3 rounded-xl border text-xs font-bold transition-all ${
                           cabine === op.id
-                            ? 'border-[#FF8C42] bg-white ring-1 ring-[#FF8C42] text-[#0D3B45]'
+                            ? 'border-[#FF9742] bg-white ring-1 ring-[#FF9742] text-[#101F42]'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -656,7 +656,7 @@ export default function PortalOrcamento() {
                         onClick={() => setCapacidadeKg(c)}
                         className={`p-3 rounded-xl border text-xs font-bold transition-all ${
                           capacidadeKg === c
-                            ? 'border-[#FF8C42] bg-white ring-1 ring-[#FF8C42] text-[#0D3B45]'
+                            ? 'border-[#FF9742] bg-white ring-1 ring-[#FF9742] text-[#101F42]'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -709,7 +709,7 @@ export default function PortalOrcamento() {
                         onClick={() => setCategoriaSeguranca(c)}
                         className={`p-3 rounded-xl border text-xs font-bold transition-all ${
                           categoriaSeguranca === c
-                            ? 'border-[#FF8C42] bg-white ring-1 ring-[#FF8C42] text-[#0D3B45]'
+                            ? 'border-[#FF9742] bg-white ring-1 ring-[#FF9742] text-[#101F42]'
                             : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -760,8 +760,8 @@ export default function PortalOrcamento() {
       {passo === 2 && (
         <Card className="border-2 border-slate-200 rounded-3xl overflow-hidden">
           <CardHeader className="bg-gradient-to-r from-slate-50 to-white border-b border-slate-100 p-5">
-            <CardTitle className="text-base font-black text-[#0D3B45] flex items-center gap-2">
-              <Building2 className="w-4 h-4 text-[#FF8C42]" /> Dados do solicitante e da obra
+            <CardTitle className="text-base font-black text-[#101F42] flex items-center gap-2">
+              <Building2 className="w-4 h-4 text-[#FF9742]" /> Dados do solicitante e da obra
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
               Identificação validada no AltGruas Control.
@@ -859,7 +859,7 @@ export default function PortalOrcamento() {
                     onClick={() => setFinanciamento(op.valor)}
                     className={`p-3 rounded-xl border text-xs font-bold transition-all ${
                       financiamento === op.valor
-                        ? 'border-[#FF8C42] bg-orange-50/70 ring-1 ring-[#FF8C42] text-[#0D3B45]'
+                        ? 'border-[#FF9742] bg-orange-50/70 ring-1 ring-[#FF9742] text-[#101F42]'
                         : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                     }`}
                   >
@@ -876,8 +876,8 @@ export default function PortalOrcamento() {
       {passo === 3 && (
         <Card className="border-2 border-slate-200 rounded-3xl overflow-hidden">
           <CardHeader className="bg-gradient-to-r from-slate-50 to-white border-b border-slate-100 p-5">
-            <CardTitle className="text-base font-black text-[#0D3B45] flex items-center gap-2">
-              <Wrench className="w-4 h-4 text-[#FF8C42]" /> Serviços e opcionais
+            <CardTitle className="text-base font-black text-[#101F42] flex items-center gap-2">
+              <Wrench className="w-4 h-4 text-[#FF9742]" /> Serviços e opcionais
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
               Marque o que deve entrar na proposta junto do equipamento.
@@ -917,13 +917,13 @@ export default function PortalOrcamento() {
                       }
                       className={`flex items-center gap-2.5 p-3 rounded-xl border text-xs text-left transition-all ${
                         marcado
-                          ? 'border-[#FF8C42] bg-orange-50/70 text-[#0D3B45] ring-1 ring-[#FF8C42]/30'
+                          ? 'border-[#FF9742] bg-orange-50/70 text-[#101F42] ring-1 ring-[#FF9742]/30'
                           : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                       }`}
                     >
                       <span
                         className={`w-4 h-4 rounded flex items-center justify-center shrink-0 ${
-                          marcado ? 'bg-[#FF8C42] text-white' : 'bg-slate-200 text-transparent'
+                          marcado ? 'bg-[#FF9742] text-white' : 'bg-slate-200 text-transparent'
                         }`}
                       >
                         <Check className="w-3 h-3" />
@@ -967,13 +967,13 @@ export default function PortalOrcamento() {
                       }
                       className={`flex items-center gap-2.5 p-3 rounded-xl border text-xs text-left transition-all ${
                         marcado
-                          ? 'border-[#FF8C42] bg-orange-50/70 text-[#0D3B45] ring-1 ring-[#FF8C42]/30'
+                          ? 'border-[#FF9742] bg-orange-50/70 text-[#101F42] ring-1 ring-[#FF9742]/30'
                           : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                       }`}
                     >
                       <span
                         className={`w-4 h-4 rounded flex items-center justify-center shrink-0 ${
-                          marcado ? 'bg-[#FF8C42] text-white' : 'bg-slate-200 text-transparent'
+                          marcado ? 'bg-[#FF9742] text-white' : 'bg-slate-200 text-transparent'
                         }`}
                       >
                         <Check className="w-3 h-3" />
@@ -1005,10 +1005,10 @@ export default function PortalOrcamento() {
 
       {/* PASSO 4 — Revisão */}
       {passo === 4 && (
-        <Card className="border-2 border-[#FF8C42]/40 rounded-3xl overflow-hidden">
+        <Card className="border-2 border-[#FF9742]/40 rounded-3xl overflow-hidden">
           <CardHeader className="bg-gradient-to-r from-orange-50 to-amber-50 border-b border-orange-100 p-5">
-            <CardTitle className="text-base font-black text-[#0D3B45] flex items-center gap-2">
-              <FileText className="w-4 h-4 text-[#FF8C42]" /> Confira antes de enviar
+            <CardTitle className="text-base font-black text-[#101F42] flex items-center gap-2">
+              <FileText className="w-4 h-4 text-[#FF9742]" /> Confira antes de enviar
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
               O pedido vai direto para o time comercial da AltGruas.
@@ -1078,7 +1078,7 @@ export default function PortalOrcamento() {
         {passo < 4 ? (
           <Button
             onClick={avancar}
-            className="bg-[#0D3B45] hover:bg-[#0D3B45]/90 text-white w-full sm:w-auto"
+            className="bg-[#101F42] hover:bg-[#101F42]/90 text-white w-full sm:w-auto"
           >
             Continuar <ArrowRight className="w-4 h-4 ml-1.5" />
           </Button>
@@ -1086,7 +1086,7 @@ export default function PortalOrcamento() {
           <Button
             onClick={enviar}
             disabled={enviando}
-            className="bg-[#FF8C42] hover:bg-[#E6782E] text-white font-bold w-full sm:w-auto min-h-[44px]"
+            className="bg-[#FF9742] hover:bg-[#E6812E] text-white font-bold w-full sm:w-auto min-h-[44px]"
           >
             {enviando ? (
               <>

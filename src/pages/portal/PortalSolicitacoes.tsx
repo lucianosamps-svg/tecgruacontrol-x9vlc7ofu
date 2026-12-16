@@ -210,11 +210,11 @@ export default function PortalSolicitacoes() {
       {/* CABEÇALHO DA SEÇÃO */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] text-xs font-bold tracking-wide uppercase mb-1">
-            <ClipboardList className="w-3.5 h-3.5 text-[#FF8C42]" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#142857]/10 text-[#142857] text-xs font-bold tracking-wide uppercase mb-1">
+            <ClipboardList className="w-3.5 h-3.5 text-[#FF9742]" />
             Portal da Construtora
           </div>
-          <h2 className="text-2xl md:text-3xl font-black text-[#0F4C5C] tracking-tight">
+          <h2 className="text-2xl md:text-3xl font-black text-[#142857] tracking-tight">
             Solicitações de Serviço & Atendimento
           </h2>
           <p className="text-xs md:text-sm text-slate-500">
@@ -226,7 +226,7 @@ export default function PortalSolicitacoes() {
         {podeCriarSolicitacao && (
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 self-start sm:self-auto">
             <Link to="/portal/orcamento">
-              <Button className="bg-[#FF8C42] hover:bg-[#E6782E] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md flex items-center gap-2 w-full min-h-[44px]">
+              <Button className="bg-[#FF9742] hover:bg-[#E6812E] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md flex items-center gap-2 w-full min-h-[44px]">
                 <Sparkles className="w-4 h-4" /> Solicitar orçamento
               </Button>
             </Link>
@@ -251,7 +251,7 @@ export default function PortalSolicitacoes() {
 
       {/* ACESSO AO ORÇAMENTO DE EQUIPAMENTOS (wizard) — substitui o bloco de
           opções de contato: o pedido do cliente entra direto no sistema. */}
-      <Card className="border-2 border-[#FF8C42]/40 bg-gradient-to-r from-orange-50/90 via-amber-50/50 to-white shadow-sm rounded-3xl overflow-hidden">
+      <Card className="border-2 border-[#FF9742]/40 bg-gradient-to-r from-orange-50/90 via-amber-50/50 to-white shadow-sm rounded-3xl overflow-hidden">
         <CardContent className="p-5 sm:p-6">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div className="space-y-1.5 max-w-2xl">
@@ -264,7 +264,7 @@ export default function PortalSolicitacoes() {
                   Área Comercial AltGruas
                 </Badge>
               </div>
-              <h3 className="text-base sm:text-lg font-bold text-[#0D3B45] tracking-tight leading-snug">
+              <h3 className="text-base sm:text-lg font-bold text-[#101F42] tracking-tight leading-snug">
                 Precisa comprar, ampliar ou renovar frota de gruas e elevadores?
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -275,7 +275,7 @@ export default function PortalSolicitacoes() {
 
             <div className="shrink-0">
               <Link to="/portal/orcamento">
-                <Button className="bg-[#FF8C42] hover:bg-[#E6782E] text-white shadow-sm font-bold text-xs sm:text-sm px-5 h-10 sm:h-11 flex items-center gap-2 group min-h-[44px]">
+                <Button className="bg-[#FF9742] hover:bg-[#E6812E] text-white shadow-sm font-bold text-xs sm:text-sm px-5 h-10 sm:h-11 flex items-center gap-2 group min-h-[44px]">
                   Solicitar orçamento
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                 </Button>
@@ -288,8 +288,8 @@ export default function PortalSolicitacoes() {
               <Clock className="w-3.5 h-3.5 text-slate-400" />
               Retorno do comercial: {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
             </span>
-            <span className="flex items-center gap-1.5 font-semibold text-[#0D3B45]">
-              <AlertTriangle className="w-3.5 h-3.5 text-[#EA6A1E]" />
+            <span className="flex items-center gap-1.5 font-semibold text-[#101F42]">
+              <AlertTriangle className="w-3.5 h-3.5 text-[#EA7A1E]" />
               Urgência ou quebra em canteiro? Ligue: {CONTATO_FIXO_ALTGRUAS.telefoneFormatado}
             </span>
           </div>
@@ -299,15 +299,15 @@ export default function PortalSolicitacoes() {
       {/* FORMULÁRIO DE CHAMADO DE SERVIÇO (QUANDO ABERTO E PERMITIDO)
           A cotação comercial saiu daqui: agora tem tela própria em /portal/orcamento. */}
       {podeCriarSolicitacao && formularioAberto && (
-        <Card className="border-2 border-[#FF8C42]/40 shadow-xl rounded-3xl overflow-hidden bg-white animate-in fade-in slide-in-from-top-4 duration-300">
+        <Card className="border-2 border-[#FF9742]/40 shadow-xl rounded-3xl overflow-hidden bg-white animate-in fade-in slide-in-from-top-4 duration-300">
           <CardHeader className="bg-gradient-to-r from-orange-50 to-amber-50 border-b border-orange-100 p-6">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FF8C42] text-white flex items-center justify-center shadow-md shadow-[#FF8C42]/30">
+                <div className="w-10 h-10 rounded-xl bg-[#FF9742] text-white flex items-center justify-center shadow-md shadow-[#FF9742]/30">
                   <PlusCircle className="w-6 h-6" />
                 </div>
                 <div>
-                  <CardTitle className="text-lg font-black text-[#0D3B45]">
+                  <CardTitle className="text-lg font-black text-[#101F42]">
                     Formulário de Solicitação de Serviço
                   </CardTitle>
                   <CardDescription className="text-xs text-slate-600">
@@ -337,7 +337,7 @@ export default function PortalSolicitacoes() {
                     <label
                       className={`flex items-start gap-3 p-3 rounded-xl border cursor-pointer transition-all ${
                         tipoFluxo === 'ordem_servico'
-                          ? 'border-[#0F4C5C] bg-[#0F4C5C]/5 text-[#0F4C5C] ring-2 ring-[#0F4C5C]/20'
+                          ? 'border-[#142857] bg-[#142857]/5 text-[#142857] ring-2 ring-[#142857]/20'
                           : 'border-slate-200 bg-white hover:bg-slate-50'
                       }`}
                     >
@@ -347,7 +347,7 @@ export default function PortalSolicitacoes() {
                         value="ordem_servico"
                         checked={tipoFluxo === 'ordem_servico'}
                         onChange={() => setTipoFluxo('ordem_servico')}
-                        className="mt-1 text-[#0F4C5C] focus:ring-[#0F4C5C]"
+                        className="mt-1 text-[#142857] focus:ring-[#142857]"
                       />
                       <div>
                         <p className="text-xs font-bold">
@@ -365,7 +365,7 @@ export default function PortalSolicitacoes() {
                     <label
                       className={`flex items-start gap-3 p-3 rounded-xl border cursor-pointer transition-all ${
                         tipoFluxo === 'orcamento'
-                          ? 'border-[#FF8C42] bg-orange-50 text-orange-950 ring-2 ring-[#FF8C42]/20'
+                          ? 'border-[#FF9742] bg-orange-50 text-orange-950 ring-2 ring-[#FF9742]/20'
                           : 'border-slate-200 bg-white hover:bg-slate-50'
                       }`}
                     >
@@ -375,11 +375,11 @@ export default function PortalSolicitacoes() {
                         value="orcamento"
                         checked={tipoFluxo === 'orcamento'}
                         onChange={() => setTipoFluxo('orcamento')}
-                        className="mt-1 text-[#FF8C42] focus:ring-[#FF8C42]"
+                        className="mt-1 text-[#FF9742] focus:ring-[#FF9742]"
                       />
                       <div>
                         <p className="text-xs font-bold flex items-center gap-1.5 text-amber-900">
-                          <DollarSign className="w-3.5 h-3.5 text-[#FF8C42]" />
+                          <DollarSign className="w-3.5 h-3.5 text-[#FF9742]" />
                           Abertura de Orçamento / Cotação
                         </p>
                         <p className="text-[11px] text-slate-500">
@@ -442,7 +442,7 @@ export default function PortalSolicitacoes() {
                               (Série: {eq.numeroSerie})
                             </span>
                             {obra && (
-                              <span className="text-[#FF8C42] ml-1.5 text-[11px]">
+                              <span className="text-[#FF9742] ml-1.5 text-[11px]">
                                 · {obra.nome}
                               </span>
                             )}
@@ -507,7 +507,7 @@ export default function PortalSolicitacoes() {
                   value={descricao}
                   onChange={(e) => setDescricao(e.target.value)}
                   placeholder="Descreva o que está acontecendo: ruído anormal, mensagem de erro no inversor, necessidade de acréscimo de torre, vazamento hidráulico, etc."
-                  className="text-xs resize-none focus:ring-[#0F4C5C]"
+                  className="text-xs resize-none focus:ring-[#142857]"
                   required
                 />
               </div>
@@ -530,9 +530,9 @@ export default function PortalSolicitacoes() {
                     type="button"
                     variant="outline"
                     onClick={() => fileInputRef.current?.click()}
-                    className="text-xs font-bold h-11 border-dashed border-slate-300 hover:border-[#FF8C42] hover:bg-orange-50/50 flex items-center gap-2"
+                    className="text-xs font-bold h-11 border-dashed border-slate-300 hover:border-[#FF9742] hover:bg-orange-50/50 flex items-center gap-2"
                   >
-                    <Camera className="w-4 h-4 text-[#FF8C42]" />
+                    <Camera className="w-4 h-4 text-[#FF9742]" />
                     <span>{fotoFile ? 'Substituir Foto' : 'Tirar Foto ou Anexar'}</span>
                   </Button>
 
@@ -577,16 +577,16 @@ export default function PortalSolicitacoes() {
                 <Button
                   type="submit"
                   disabled={enviando}
-                  className="bg-[#0F4C5C] hover:bg-[#124955] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md flex items-center gap-2 min-h-[48px]"
+                  className="bg-[#142857] hover:bg-[#142753] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md flex items-center gap-2 min-h-[48px]"
                 >
                   {enviando ? (
                     <>
-                      <Loader2 className="w-4 h-4 animate-spin text-[#FF8C42]" />
+                      <Loader2 className="w-4 h-4 animate-spin text-[#FF9742]" />
                       <span>Enviando solicitação...</span>
                     </>
                   ) : (
                     <>
-                      <Upload className="w-4 h-4 text-[#FF8C42]" />
+                      <Upload className="w-4 h-4 text-[#FF9742]" />
                       <span>Enviar Solicitação à AltGruas</span>
                     </>
                   )}
@@ -601,8 +601,8 @@ export default function PortalSolicitacoes() {
       <div className="space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-              <ClipboardList className="w-5 h-5 text-[#FF8C42]" />
+            <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+              <ClipboardList className="w-5 h-5 text-[#FF9742]" />
               Acompanhamento de Solicitações
             </h3>
             <p className="text-xs text-slate-500">
@@ -642,8 +642,8 @@ export default function PortalSolicitacoes() {
         {/* LISTAGEM DAS SOLICITAÇÕES */}
         {solicitacoesFiltradas.length === 0 ? (
           <div className="bg-white p-12 text-center rounded-3xl border border-slate-200/80 shadow-sm space-y-3">
-            <div className="w-12 h-12 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] flex items-center justify-center mx-auto">
-              <ClipboardList className="w-6 h-6 text-[#FF8C42]" />
+            <div className="w-12 h-12 rounded-full bg-[#142857]/10 text-[#142857] flex items-center justify-center mx-auto">
+              <ClipboardList className="w-6 h-6 text-[#FF9742]" />
             </div>
             <h4 className="text-base font-bold text-slate-800">Nenhuma solicitação encontrada</h4>
             <p className="text-xs text-slate-500 max-w-md mx-auto">
@@ -769,7 +769,7 @@ export default function PortalSolicitacoes() {
                             href={sol.fotoUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-block relative rounded-2xl overflow-hidden border-2 border-slate-200 hover:border-[#FF8C42] transition-colors group"
+                            className="inline-block relative rounded-2xl overflow-hidden border-2 border-slate-200 hover:border-[#FF9742] transition-colors group"
                           >
                             <img
                               src={sol.fotoUrl}
@@ -789,7 +789,7 @@ export default function PortalSolicitacoes() {
                       <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-300 space-y-2">
                         <div className="flex items-center justify-between">
                           <span className="text-xs font-black text-amber-950 uppercase tracking-wider flex items-center gap-1.5">
-                            <DollarSign className="w-4 h-4 text-[#FF8C42]" />
+                            <DollarSign className="w-4 h-4 text-[#FF9742]" />
                             Resposta & Proposta de Orçamento da AltGruas
                           </span>
                           {sol.valorOrcamento !== undefined && (
@@ -820,7 +820,7 @@ export default function PortalSolicitacoes() {
                         <div
                           className={`p-3 rounded-2xl border text-xs space-y-1 transition-all ${
                             sol.status === 'recebida'
-                              ? 'border-[#0F4C5C] bg-[#0F4C5C]/10 text-[#0F4C5C] ring-2 ring-[#0F4C5C]/20'
+                              ? 'border-[#142857] bg-[#142857]/10 text-[#142857] ring-2 ring-[#142857]/20'
                               : 'border-slate-200 bg-slate-50 text-slate-600'
                           }`}
                         >

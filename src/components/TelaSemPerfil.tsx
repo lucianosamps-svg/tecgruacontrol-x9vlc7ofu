@@ -34,7 +34,7 @@ export function TelaSemPerfil() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] flex items-center justify-center p-4">
+    <div className="min-h-screen bg-[#ABBCE3] flex items-center justify-center p-4">
       <div className="max-w-md w-full bg-white rounded-3xl shadow-xl border border-slate-200/80 p-6 sm:p-8 text-center space-y-6">
         {/* Ícone de bloqueio amigável */}
         <div className="mx-auto w-20 h-20 rounded-3xl bg-amber-50 border-2 border-amber-200/80 flex items-center justify-center text-amber-600 shadow-inner">
@@ -46,7 +46,7 @@ export function TelaSemPerfil() {
           <span className="inline-block px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider rounded-full bg-amber-100 text-amber-900 border border-amber-200">
             Acesso Restrito
           </span>
-          <h1 className="text-2xl font-black text-[#002B49] tracking-tight">
+          <h1 className="text-2xl font-black text-[#0E1B3B] tracking-tight">
             Conta sem perfil definido
           </h1>
           <p className="text-sm text-slate-600 leading-relaxed">
@@ -61,7 +61,7 @@ export function TelaSemPerfil() {
             <span className="text-amber-700 font-semibold lowercase">aguardando liberação</span>
           </div>
           <div className="flex items-center gap-2 text-slate-800 font-mono bg-white p-2.5 rounded-xl border border-slate-200 truncate">
-            <Mail className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+            <Mail className="w-4 h-4 text-[#EA7A1E] shrink-0" />
             <span className="truncate">{user?.email || 'E-mail não identificado'}</span>
           </div>
           <p className="text-[11px] text-slate-500 leading-normal pt-1">
@@ -88,9 +88,9 @@ export function TelaSemPerfil() {
             type="button"
             disabled={saindo}
             onClick={handleSair}
-            className="w-full h-11 bg-[#002B49] hover:bg-[#072433] text-white font-bold text-xs shadow-md gap-2"
+            className="w-full h-11 bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold text-xs shadow-md gap-2"
           >
-            <LogOut className="w-4 h-4 text-[#EA6A1E]" />
+            <LogOut className="w-4 h-4 text-[#EA7A1E]" />
             <span>{saindo ? 'Saindo...' : 'Sair da conta'}</span>
           </Button>
         </div>

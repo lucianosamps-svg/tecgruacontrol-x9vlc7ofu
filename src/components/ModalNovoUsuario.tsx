@@ -258,8 +258,8 @@ export function ModalNovoUsuario({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-md">
         <DialogHeader>
-          <DialogTitle className="text-lg font-bold text-[#002B49] flex items-center gap-2">
-            <UserPlus className="w-5 h-5 text-[#EA6A1E]" />
+          <DialogTitle className="text-lg font-bold text-[#0E1B3B] flex items-center gap-2">
+            <UserPlus className="w-5 h-5 text-[#EA7A1E]" />
             {dadosPredefinidos?.solicitacaoAcessoId
               ? 'Aprovar Pedido & Criar Usuário'
               : isFluxoConstrutoraTravada
@@ -352,7 +352,7 @@ export function ModalNovoUsuario({
                 <button
                   type="button"
                   onClick={() => setSenha(SENHA_PADRAO_NOVO_USUARIO)}
-                  className="text-[11px] font-bold text-[#EA6A1E] hover:underline flex items-center gap-1"
+                  className="text-[11px] font-bold text-[#EA7A1E] hover:underline flex items-center gap-1"
                 >
                   <RotateCcw className="w-3 h-3" /> Restaurar padrão (123456)
                 </button>
@@ -393,7 +393,7 @@ export function ModalNovoUsuario({
             <div className="p-3 bg-amber-50/80 rounded-xl border border-amber-200/90 space-y-2">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold text-amber-950 flex items-center gap-1.5">
-                  <Building className="w-4 h-4 text-[#EA6A1E]" />
+                  <Building className="w-4 h-4 text-[#EA7A1E]" />
                   Construtora Vinculada (Fixada)
                 </span>
                 <span className="text-[10px] font-bold uppercase tracking-wider bg-amber-200/80 text-amber-900 px-2 py-0.5 rounded-full">
@@ -469,7 +469,7 @@ export function ModalNovoUsuario({
                       <button
                         type="button"
                         onClick={onAbrirNovaConstrutora}
-                        className="text-[11px] font-bold text-[#EA6A1E] hover:underline"
+                        className="text-[11px] font-bold text-[#EA7A1E] hover:underline"
                       >
                         + Criar nova agora
                       </button>
@@ -510,7 +510,7 @@ export function ModalNovoUsuario({
               type="submit"
               disabled={criando}
               size="sm"
-              className="bg-[#002B49] hover:bg-[#072433] text-white font-bold"
+              className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold"
             >
               {criando ? 'Criando Conta...' : 'Cadastrar Usuário'}
             </Button>

@@ -43,16 +43,16 @@ export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Ob
   const ctx = canvas.getContext('2d')
   if (!ctx) return
 
-  // Fundo branco com borda sólida azul marinho oficial (#002B49)
+  // Fundo branco com borda sólida azul marinho oficial (#0E1B3B)
   ctx.fillStyle = '#FFFFFF'
   ctx.fillRect(0, 0, canvas.width, canvas.height)
 
-  ctx.strokeStyle = '#002B49'
+  ctx.strokeStyle = '#0E1B3B'
   ctx.lineWidth = 14
   ctx.strokeRect(7, 7, canvas.width - 14, canvas.height - 14)
 
   // Barra superior institucional
-  ctx.fillStyle = '#002B49'
+  ctx.fillStyle = '#0E1B3B'
   ctx.fillRect(14, 14, canvas.width - 28, 75)
 
   // Título institucional
@@ -62,16 +62,16 @@ export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Ob
   ctx.fillText('▲ ALTGRUAS CONTROL', canvas.width / 2, 48)
 
   ctx.font = '12px system-ui, -apple-system, sans-serif'
-  ctx.fillStyle = '#EA6A1E'
+  ctx.fillStyle = '#EA7A1E'
   ctx.fillText('RASTREABILIDADE DE EQUIPAMENTO', canvas.width / 2, 70)
 
   // Código do Equipamento em destaque
-  ctx.fillStyle = '#002B49'
+  ctx.fillStyle = '#0E1B3B'
   ctx.font = 'bold 36px monospace'
   ctx.fillText(eq.numeroSerie, canvas.width / 2, 138)
 
   // Tipo do Equipamento
-  ctx.fillStyle = '#334155'
+  ctx.fillStyle = '#243764'
   ctx.font = '600 14px system-ui, -apple-system, sans-serif'
   ctx.fillText(formatTipoEquipamento(eq.tipo).toUpperCase(), canvas.width / 2, 162)
 
@@ -91,7 +91,7 @@ export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Ob
     }
 
     // Local / Obra
-    ctx.fillStyle = '#0F172A'
+    ctx.fillStyle = '#0D162C'
     ctx.font = 'bold 14px system-ui, -apple-system, sans-serif'
     const obraTxt = obraNomeTexto || 'Pátio Central de Equipamentos'
     ctx.fillText(
@@ -101,12 +101,12 @@ export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Ob
     )
 
     // URL de Acesso
-    ctx.fillStyle = '#64748B'
+    ctx.fillStyle = '#4463AB'
     ctx.font = '11px monospace'
     ctx.fillText(url, canvas.width / 2, 458)
 
-    // Faixa de segurança inferior (laranja do gancho #EA6A1E)
-    ctx.fillStyle = '#EA6A1E'
+    // Faixa de segurança inferior (laranja do gancho #EA7A1E)
+    ctx.fillStyle = '#EA7A1E'
     ctx.fillRect(14, 482, canvas.width - 28, 36)
     ctx.fillStyle = '#FFFFFF'
     ctx.font = 'bold 12px system-ui, -apple-system, sans-serif'
@@ -150,8 +150,8 @@ export function ModalEtiquetaRastreabilidade({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-md bg-white p-6 text-center">
         <DialogHeader>
-          <DialogTitle className="text-base font-black uppercase text-[#002B49] flex items-center justify-center gap-2">
-            <QrCode className="w-5 h-5 text-[#EA6A1E]" />
+          <DialogTitle className="text-base font-black uppercase text-[#0E1B3B] flex items-center justify-center gap-2">
+            <QrCode className="w-5 h-5 text-[#EA7A1E]" />
             Etiqueta de Rastreabilidade QR
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
@@ -163,18 +163,18 @@ export function ModalEtiquetaRastreabilidade({
         {/* Card da Etiqueta com design oficial (PNG 460x560 equivalente) */}
         <div
           id="etiqueta-preview-box"
-          className="max-w-[280px] mx-auto bg-white border-4 border-[#002B49] rounded-xl overflow-hidden shadow-xl my-2 text-center"
+          className="max-w-[280px] mx-auto bg-white border-4 border-[#0E1B3B] rounded-xl overflow-hidden shadow-xl my-2 text-center"
         >
           {/* Faixa Superior Azul Marinho */}
-          <div className="bg-[#002B49] text-white py-2.5 px-3 text-center">
+          <div className="bg-[#0E1B3B] text-white py-2.5 px-3 text-center">
             <p className="font-black text-xs tracking-wider">▲ ALTGRUAS CONTROL</p>
-            <p className="text-[9px] text-[#EA6A1E] font-bold uppercase tracking-tight">
+            <p className="text-[9px] text-[#EA7A1E] font-bold uppercase tracking-tight">
               RASTREABILIDADE DE EQUIPAMENTO
             </p>
           </div>
 
           <div className="p-4 space-y-2">
-            <p className="font-mono text-2xl font-black text-[#002B49] leading-none">
+            <p className="font-mono text-2xl font-black text-[#0E1B3B] leading-none">
               {equipamento.numeroSerie}
             </p>
             <p className="text-[10px] font-bold text-slate-600 uppercase">
@@ -185,7 +185,7 @@ export function ModalEtiquetaRastreabilidade({
               id={`etiqueta-modal-qr-svg-${equipamento.numeroSerie}`}
               className="flex justify-center py-2"
             >
-              <QRCodeSVG value={urlTag} size={140} fgColor="#002B49" bgColor="#FFFFFF" />
+              <QRCodeSVG value={urlTag} size={140} fgColor="#0E1B3B" bgColor="#FFFFFF" />
             </div>
 
             <p className="text-[11px] font-bold text-slate-800 truncate px-2" title={localNome}>
@@ -197,7 +197,7 @@ export function ModalEtiquetaRastreabilidade({
           </div>
 
           {/* Faixa Inferior Laranja de Segurança */}
-          <div className="bg-[#EA6A1E] text-white py-1.5 px-2 text-[10px] font-black uppercase tracking-wider">
+          <div className="bg-[#EA7A1E] text-white py-1.5 px-2 text-[10px] font-black uppercase tracking-wider">
             USO OBRIGATÓRIO NR-18 • NÃO REMOVER
           </div>
         </div>
@@ -206,14 +206,14 @@ export function ModalEtiquetaRastreabilidade({
         <div className="flex items-center justify-center gap-2 pt-2">
           <Button
             onClick={() => downloadEtiquetaPNG(equipamento, localNome)}
-            className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
+            className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
           >
             <Download className="w-4 h-4 mr-1.5" /> Baixar Etiqueta PNG
           </Button>
           <Button
             variant="outline"
             onClick={() => window.print()}
-            className="text-xs font-bold text-[#002B49] border-slate-300 h-9"
+            className="text-xs font-bold text-[#0E1B3B] border-slate-300 h-9"
           >
             <Printer className="w-4 h-4 mr-1.5" /> Imprimir
           </Button>

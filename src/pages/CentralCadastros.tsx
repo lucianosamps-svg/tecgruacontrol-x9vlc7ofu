@@ -41,12 +41,12 @@ export default function CentralCadastros() {
   return (
     <div className="space-y-8 animate-fade-in pb-8">
       {/* CABEÇALHO */}
-      <div className="bg-gradient-to-r from-[#002B49] via-[#003875] to-[#004A99] p-6 sm:p-8 rounded-3xl text-white shadow-xl relative overflow-hidden">
-        <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48024]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="bg-gradient-to-r from-[#0E1B3B] via-[#162C5F] to-[#1D3A7C] p-6 sm:p-8 rounded-3xl text-white shadow-xl relative overflow-hidden">
+        <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48224]/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 space-y-2">
           <div className="flex items-center gap-2">
-            <Badge className="bg-[#F48024] text-white hover:bg-[#F48024] border-none font-bold text-xs uppercase tracking-wider px-2.5 py-0.5">
+            <Badge className="bg-[#F48224] text-white hover:bg-[#F48224] border-none font-bold text-xs uppercase tracking-wider px-2.5 py-0.5">
               Hub Central
             </Badge>
             <span className="text-xs text-white/80">Administração & Governança</span>
@@ -65,10 +65,10 @@ export default function CentralCadastros() {
       {/* GRADE DE CARDS DOS CADASTROS PRINCIPAIS */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {/* 1. CADASTRO DE USUÁRIO */}
-        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#004A99]/50 transition-all flex flex-col justify-between">
+        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#1D3A7C]/50 transition-all flex flex-col justify-between">
           <CardHeader className="p-6 pb-4">
             <div className="flex items-center justify-between">
-              <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#004A99] flex items-center justify-center font-bold shadow-sm">
+              <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center font-bold shadow-sm">
                 <UserPlus className="w-6 h-6 stroke-[2.2]" />
               </div>
               <Badge
@@ -90,7 +90,7 @@ export default function CentralCadastros() {
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
               <Button
                 onClick={() => setModalUsuarioAberto(true)}
-                className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
+                className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
               >
                 <Plus className="w-4 h-4" />
                 <span>Novo Usuário</span>
@@ -100,13 +100,13 @@ export default function CentralCadastros() {
         </Card>
 
         {/* 2. CADASTRO DE CONSTRUTORA */}
-        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#004A99]/50 transition-all flex flex-col justify-between">
+        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#1D3A7C]/50 transition-all flex flex-col justify-between">
           <CardHeader className="p-6 pb-4">
             <div className="flex items-center justify-between">
-              <div className="w-12 h-12 rounded-2xl bg-[#004A99]/10 text-[#004A99] flex items-center justify-center font-bold shadow-sm">
+              <div className="w-12 h-12 rounded-2xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center font-bold shadow-sm">
                 <Building2 className="w-6 h-6 stroke-[2.2]" />
               </div>
-              <Badge className="bg-[#004A99] text-white border-none text-[10px] font-bold uppercase tracking-wider">
+              <Badge className="bg-[#1D3A7C] text-white border-none text-[10px] font-bold uppercase tracking-wider">
                 Cliente
               </Badge>
             </div>
@@ -122,7 +122,7 @@ export default function CentralCadastros() {
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
               <Button
                 onClick={() => abrirCadastroEmpresa('construtora')}
-                className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
+                className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
               >
                 <Plus className="w-4 h-4" />
                 <span>Nova Construtora</span>
@@ -132,13 +132,13 @@ export default function CentralCadastros() {
         </Card>
 
         {/* 3. CADASTRO DE LOCADORA */}
-        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#F48024]/50 transition-all flex flex-col justify-between">
+        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#F48224]/50 transition-all flex flex-col justify-between">
           <CardHeader className="p-6 pb-4">
             <div className="flex items-center justify-between">
-              <div className="w-12 h-12 rounded-2xl bg-[#F48024]/10 text-[#F48024] flex items-center justify-center font-bold shadow-sm">
+              <div className="w-12 h-12 rounded-2xl bg-[#F48224]/10 text-[#F48224] flex items-center justify-center font-bold shadow-sm">
                 <Truck className="w-6 h-6 stroke-[2.2]" />
               </div>
-              <Badge className="bg-[#F48024] text-white border-none text-[10px] font-bold uppercase tracking-wider">
+              <Badge className="bg-[#F48224] text-white border-none text-[10px] font-bold uppercase tracking-wider">
                 Parceira
               </Badge>
             </div>
@@ -154,7 +154,7 @@ export default function CentralCadastros() {
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
               <Button
                 onClick={() => abrirCadastroEmpresa('locadora')}
-                className="w-full bg-[#F48024] hover:bg-[#E06F16] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
+                className="w-full bg-[#F48224] hover:bg-[#E07116] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
               >
                 <Plus className="w-4 h-4" />
                 <span>Nova Locadora</span>
@@ -196,10 +196,10 @@ export default function CentralCadastros() {
         </Card>
 
         {/* 5. CADASTRO DE EQUIPAMENTO */}
-        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#004A99]/50 transition-all flex flex-col justify-between">
+        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#1D3A7C]/50 transition-all flex flex-col justify-between">
           <CardHeader className="p-6 pb-4">
             <div className="flex items-center justify-between">
-              <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#004A99] flex items-center justify-center font-bold shadow-sm">
+              <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center font-bold shadow-sm">
                 <Wrench className="w-6 h-6 stroke-[2.2]" />
               </div>
               <Badge
@@ -221,7 +221,7 @@ export default function CentralCadastros() {
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
               <Button
                 onClick={() => setModalEquipamentoAberto(true)}
-                className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
+                className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
               >
                 <Plus className="w-4 h-4" />
                 <span>Novo Equipamento</span>
@@ -231,7 +231,7 @@ export default function CentralCadastros() {
         </Card>
 
         {/* 6. CADASTRO DE OBRA */}
-        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#004A99]/50 transition-all flex flex-col justify-between">
+        <Card className="rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#1D3A7C]/50 transition-all flex flex-col justify-between">
           <CardHeader className="p-6 pb-4">
             <div className="flex items-center justify-between">
               <div className="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 flex items-center justify-center font-bold shadow-sm">
@@ -256,7 +256,7 @@ export default function CentralCadastros() {
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
               <Button
                 onClick={() => setModalObraAberto(true)}
-                className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
+                className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 rounded-xl gap-2 shadow-sm"
               >
                 <Plus className="w-4 h-4" />
                 <span>Nova Obra</span>
@@ -269,7 +269,7 @@ export default function CentralCadastros() {
       {/* BLOCO INFORMATIVO / BOAS PRÁTICAS */}
       <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3">
         <h3 className="font-bold text-sm text-slate-900 flex items-center gap-2">
-          <ShieldCheck className="w-4 h-4 text-[#004A99]" />
+          <ShieldCheck className="w-4 h-4 text-[#1D3A7C]" />
           Boas Práticas de Governança Cadastral no AltGruas Control
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-600">

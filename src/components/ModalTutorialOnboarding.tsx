@@ -29,12 +29,12 @@ export function ModalTutorialOnboarding() {
         className="w-[92vw] max-w-md p-0 overflow-hidden bg-white rounded-3xl border border-slate-200 shadow-2xl z-50 text-[#1A1A1A]"
         onPointerDownOutside={(e) => e.preventDefault()}
       >
-        {/* Header Visual com Identidade AltGruas: Azul #004A99 e Laranja #F48024 */}
-        <div className="bg-[#004A99] text-white p-6 relative">
+        {/* Header Visual com Identidade AltGruas: Azul #1D3A7C e Laranja #F48224 */}
+        <div className="bg-[#1D3A7C] text-white p-6 relative">
           <div className="flex items-center justify-between pr-8">
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#F48024] animate-pulse" />
-              <span className="text-[11px] font-black uppercase tracking-wider text-[#F48024]">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#F48224] animate-pulse" />
+              <span className="text-[11px] font-black uppercase tracking-wider text-[#F48224]">
                 {fluxoAtivo.isTourCurtoAdmin ? 'Destaques do Perfil' : 'Tutorial do Perfil'}
               </span>
             </div>
@@ -91,7 +91,7 @@ export function ModalTutorialOnboarding() {
                 aria-label={`Ir para etapa ${idx + 1}`}
                 className={`transition-all rounded-full ${
                   idx === telaAtual
-                    ? 'w-7 h-2 bg-[#F48024]'
+                    ? 'w-7 h-2 bg-[#F48224]'
                     : 'w-2 h-2 bg-slate-300 hover:bg-slate-400'
                 }`}
               />
@@ -127,10 +127,10 @@ export function ModalTutorialOnboarding() {
             <Button
               type="button"
               onClick={proximaTela}
-              className="flex-1 sm:flex-initial bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 px-5 rounded-xl shadow-md min-w-[140px] flex items-center justify-center gap-1.5"
+              className="flex-1 sm:flex-initial bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 px-5 rounded-xl shadow-md min-w-[140px] flex items-center justify-center gap-1.5"
             >
               <span>{isUltimaTela ? 'Começar a usar' : 'Continuar'}</span>
-              <ChevronRight className="w-4 h-4 text-[#F48024]" />
+              <ChevronRight className="w-4 h-4 text-[#F48224]" />
             </Button>
           </div>
         </div>

@@ -243,7 +243,7 @@ export default function Alertas() {
       {/* CABEÇALHO */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-extrabold text-[#002B49] tracking-tight">
+          <h2 className="text-2xl font-extrabold text-[#0E1B3B] tracking-tight">
             Central de Alertas & Controles Operacionais
           </h2>{' '}
           <p className="text-xs md:text-sm text-slate-500">
@@ -255,7 +255,7 @@ export default function Alertas() {
         <div className="flex items-center gap-2">
           <Badge
             className={`text-xs px-3 py-1 font-bold ${
-              alertasAtivos.length > 0 ? 'bg-[#E76F51] text-white' : 'bg-emerald-600 text-white'
+              alertasAtivos.length > 0 ? 'bg-[#E79451] text-white' : 'bg-emerald-600 text-white'
             }`}
           >
             {alertasAtivos.length} Alerta(s) Ativo(s)
@@ -264,7 +264,7 @@ export default function Alertas() {
             <Button
               asChild
               variant="outline"
-              className="text-xs font-bold border-[#002B49]/30 text-[#002B49] hover:bg-[#002B49]/5 h-9"
+              className="text-xs font-bold border-[#0E1B3B]/30 text-[#0E1B3B] hover:bg-[#0E1B3B]/5 h-9"
             >
               <a href="/solicitacoes">Ver Solicitações de Serviço &rarr;</a>
             </Button>
@@ -399,7 +399,7 @@ export default function Alertas() {
                   type="checkbox"
                   checked={mostrarResolvidos}
                   onChange={(e) => setMostrarResolvidos(e.target.checked)}
-                  className="rounded text-[#002B49] focus:ring-[#002B49]"
+                  className="rounded text-[#0E1B3B] focus:ring-[#0E1B3B]"
                 />
                 <span>Exibir resolvidos</span>
               </label>
@@ -432,9 +432,9 @@ export default function Alertas() {
                       alerta.resolvido
                         ? 'opacity-60 bg-slate-50/50 border-slate-200'
                         : isCritico
-                          ? 'border-l-4 border-l-[#E76F51] border-slate-200'
+                          ? 'border-l-4 border-l-[#E79451] border-slate-200'
                           : isAtencao
-                            ? 'border-l-4 border-l-[#F4A261] border-slate-200'
+                            ? 'border-l-4 border-l-[#F4A361] border-slate-200'
                             : 'border-l-4 border-l-blue-400 border-slate-200'
                     }`}
                   >
@@ -450,13 +450,13 @@ export default function Alertas() {
                               Resolvido
                             </Badge>
                           ) : isCritico ? (
-                            <Badge className="bg-[#E76F51] text-white text-[10px] font-bold">
+                            <Badge className="bg-[#E79451] text-white text-[10px] font-bold">
                               {isVencido
                                 ? `VENCIDO (${Math.abs(alerta.diasRestantes!)} dias)`
                                 : 'CRÍTICO (≤ 7 dias)'}
                             </Badge>
                           ) : isAtencao ? (
-                            <Badge className="bg-[#F4A261] text-slate-950 text-[10px] font-bold">
+                            <Badge className="bg-[#F4A361] text-slate-950 text-[10px] font-bold">
                               ATENÇÃO (≤ 15 dias)
                             </Badge>
                           ) : (
@@ -484,7 +484,7 @@ export default function Alertas() {
                       <button
                         type="button"
                         onClick={() => navigate(`/equipamentos/${alerta.equipamentoId}`)}
-                        className="text-[#002B49] hover:text-[#EA6A1E] font-semibold flex items-center gap-1 transition-colors"
+                        className="text-[#0E1B3B] hover:text-[#EA7A1E] font-semibold flex items-center gap-1 transition-colors"
                       >
                         <Wrench className="w-3.5 h-3.5" />
                         <span>
@@ -516,9 +516,9 @@ export default function Alertas() {
         <div className="lg:col-span-4 space-y-4">
           <Card className="border border-slate-200/80 shadow-sm rounded-2xl overflow-hidden sticky top-24">
             <CardHeader className="bg-slate-50 border-b border-slate-100 p-5">
-              <div className="flex items-center gap-2 text-[#002B49]">
-                <Settings className="w-5 h-5 text-[#EA6A1E]" />
-                <CardTitle className="text-base font-bold text-[#002B49]">
+              <div className="flex items-center gap-2 text-[#0E1B3B]">
+                <Settings className="w-5 h-5 text-[#EA7A1E]" />
+                <CardTitle className="text-base font-bold text-[#0E1B3B]">
                   Parâmetros de Alerta
                 </CardTitle>
               </div>{' '}
@@ -537,7 +537,7 @@ export default function Alertas() {
                   </h5>
                   <div className="space-y-2.5">
                     <div>
-                      <Label className="text-[11px] text-[#E76F51] font-bold">
+                      <Label className="text-[11px] text-[#E79451] font-bold">
                         Crítico / Vencido (dias restantes)
                       </Label>
                       <Input
@@ -554,7 +554,7 @@ export default function Alertas() {
                     </div>
 
                     <div>
-                      <Label className="text-[11px] text-[#F4A261] font-bold">
+                      <Label className="text-[11px] text-[#F4A361] font-bold">
                         Atenção (dias restantes)
                       </Label>
                       <Input
@@ -635,7 +635,7 @@ export default function Alertas() {
                   <div className="pt-2">
                     <Button
                       type="submit"
-                      className="w-full bg-[#002B49] hover:bg-[#072433] text-white font-bold text-xs h-9 shadow-sm"
+                      className="w-full bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold text-xs h-9 shadow-sm"
                     >
                       <Save className="w-4 h-4 mr-1.5" />
                       Configurar Parâmetros de Alerta
@@ -649,9 +649,9 @@ export default function Alertas() {
           {/* SEÇÃO DE GOVERNANÇA: REGRA DE CONFLITO DA SINCRONIZAÇÃO OFFLINE */}
           <Card className="border border-slate-200/80 shadow-sm rounded-2xl overflow-hidden bg-slate-50/60">
             <CardHeader className="p-4 bg-white border-b border-slate-100">
-              <div className="flex items-center gap-2 text-[#002B49]">
-                <GitMerge className="w-4 h-4 text-[#EA6A1E]" />
-                <CardTitle className="text-sm font-bold text-[#002B49]">
+              <div className="flex items-center gap-2 text-[#0E1B3B]">
+                <GitMerge className="w-4 h-4 text-[#EA7A1E]" />
+                <CardTitle className="text-sm font-bold text-[#0E1B3B]">
                   Sincronização & Fila Offline
                 </CardTitle>
               </div>{' '}
@@ -683,10 +683,10 @@ export default function Alertas() {
                     size="sm"
                     disabled={simulandoConflito}
                     onClick={handleTestarConflitoOffline}
-                    className="w-full text-xs font-semibold border-[#002B49]/30 text-[#002B49] hover:bg-[#002B49]/10 gap-1.5"
+                    className="w-full text-xs font-semibold border-[#0E1B3B]/30 text-[#0E1B3B] hover:bg-[#0E1B3B]/10 gap-1.5"
                   >
                     <RefreshCw
-                      className={`w-3.5 h-3.5 text-[#EA6A1E] ${simulandoConflito ? 'animate-spin' : ''}`}
+                      className={`w-3.5 h-3.5 text-[#EA7A1E] ${simulandoConflito ? 'animate-spin' : ''}`}
                     />
                     <span>
                       {simulandoConflito

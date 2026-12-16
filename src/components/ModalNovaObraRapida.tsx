@@ -87,7 +87,7 @@ export function ModalNovaObraRapida({ open, onOpenChange, onSucesso }: ModalNova
       <DialogContent className="sm:max-w-lg bg-white rounded-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="text-base font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
-            <Building className="w-5 h-5 text-[#004A99]" />
+            <Building className="w-5 h-5 text-[#1D3A7C]" />
             Cadastrar Novo Canteiro de Obra
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
@@ -196,7 +196,7 @@ export function ModalNovaObraRapida({ open, onOpenChange, onSucesso }: ModalNova
               type="submit"
               disabled={salvando}
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
             >
               {salvando ? (
                 <>

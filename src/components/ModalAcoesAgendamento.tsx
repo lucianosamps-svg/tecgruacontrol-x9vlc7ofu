@@ -122,7 +122,7 @@ export function ModalEditarAgendamento({
       <DialogContent className="max-w-lg max-h-[90vh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2">
-            <CalendarDays className="h-4 w-4 text-[#004A99]" />
+            <CalendarDays className="h-4 w-4 text-[#1D3A7C]" />
             Editar agendamento {agendamento.codigo ? `· ${agendamento.codigo}` : ''}
           </DialogTitle>
           <DialogDescription>

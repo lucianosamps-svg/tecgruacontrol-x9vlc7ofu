@@ -42,9 +42,9 @@ export function BannerArmazenamentoLocal() {
       aria-label="Aviso de armazenamento local"
       className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-3 duration-300 pointer-events-auto"
     >
-      <div className="bg-[#001726]/95 backdrop-blur-md text-white rounded-2xl border border-white/15 p-3.5 sm:p-4 shadow-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div className="bg-[#080F21]/95 backdrop-blur-md text-white rounded-2xl border border-white/15 p-3.5 sm:p-4 shadow-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <div className="flex items-start gap-2.5 min-w-0">
-          <div className="w-8 h-8 rounded-xl bg-white/10 text-[#FF8C42] flex items-center justify-center shrink-0 mt-0.5">
+          <div className="w-8 h-8 rounded-xl bg-white/10 text-[#FF9742] flex items-center justify-center shrink-0 mt-0.5">
             <HardDrive className="w-4 h-4" />
           </div>
           <div className="text-[11px] sm:text-xs text-white/85 leading-relaxed">
@@ -55,7 +55,7 @@ export function BannerArmazenamentoLocal() {
               terceiros. Veja nossa{' '}
               <Link
                 to="/privacidade"
-                className="text-[#FF8C42] hover:underline font-semibold"
+                className="text-[#FF9742] hover:underline font-semibold"
                 onClick={(e) => e.stopPropagation()}
               >
                 Privacidade
@@ -70,7 +70,7 @@ export function BannerArmazenamentoLocal() {
             type="button"
             size="sm"
             onClick={handleEntendido}
-            className="w-full sm:w-auto h-8 px-3.5 bg-[#FF8C42] hover:bg-[#E6782E] active:bg-[#CC651F] text-white font-bold text-xs rounded-xl shadow-sm transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+            className="w-full sm:w-auto h-8 px-3.5 bg-[#FF9742] hover:bg-[#E6812E] active:bg-[#CC6D1F] text-white font-bold text-xs rounded-xl shadow-sm transition-all flex items-center justify-center gap-1.5 cursor-pointer"
           >
             <Check className="w-3.5 h-3.5" />
             <span>Ok, entendi</span>

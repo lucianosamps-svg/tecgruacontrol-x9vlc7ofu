@@ -94,10 +94,10 @@ export function SeletorPerfilHeader() {
       <button
         type="button"
         onClick={() => setModalVerPerfilAberto(true)}
-        className="hidden md:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold transition-all border border-slate-200 bg-white/90 text-[#004A99] hover:bg-[#004A99]/10 hover:border-[#004A99]/30 shadow-sm active:scale-95"
+        className="hidden md:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold transition-all border border-slate-200 bg-white/90 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 hover:border-[#1D3A7C]/30 shadow-sm active:scale-95"
         title="Ver meu perfil atual (somente leitura: nome, perfil, empresa e acessos)"
       >
-        <Eye className="w-3.5 h-3.5 text-[#F48024] shrink-0" />
+        <Eye className="w-3.5 h-3.5 text-[#F48224] shrink-0" />
         <span>Ver perfil atual</span>
       </button>
 
@@ -142,7 +142,7 @@ export function SeletorPerfilHeader() {
             >
               <div
                 className={`w-2 h-2 rounded-full ${
-                  perfilAtual.lado === 'altgruas' ? 'bg-[#004A99]' : 'bg-[#F48024]'
+                  perfilAtual.lado === 'altgruas' ? 'bg-[#1D3A7C]' : 'bg-[#F48224]'
                 }`}
               />
               <div className="flex flex-col text-left leading-none">
@@ -159,7 +159,7 @@ export function SeletorPerfilHeader() {
 
           <DropdownMenuContent align="end" className="w-80 p-2 shadow-2xl border-slate-200">
             <div className="p-2 bg-slate-50 rounded-lg mb-2 border border-slate-200/80">
-              <div className="flex items-center gap-1.5 text-xs font-black text-[#004A99]">
+              <div className="flex items-center gap-1.5 text-xs font-black text-[#1D3A7C]">
                 <Shield className="w-3.5 h-3.5" />
                 <span>TROCAR DE PERFIL</span>
               </div>
@@ -169,7 +169,7 @@ export function SeletorPerfilHeader() {
               </p>
             </div>
 
-            <DropdownMenuLabel className="text-[10px] uppercase tracking-wider font-extrabold text-[#004A99] px-2 py-1">
+            <DropdownMenuLabel className="text-[10px] uppercase tracking-wider font-extrabold text-[#1D3A7C] px-2 py-1">
               Lado AltGruas ({perfisAltgruas.length})
             </DropdownMenuLabel>
             {perfisAltgruas.map((perfil) => (
@@ -178,7 +178,7 @@ export function SeletorPerfilHeader() {
                 onClick={() => entrar(perfil.id)}
                 disabled={entrandoEm !== null}
                 className={`flex items-start justify-between p-2 rounded-md cursor-pointer ${
-                  perfilEfetivoId === perfil.id ? 'bg-[#004A99]/10 font-bold' : ''
+                  perfilEfetivoId === perfil.id ? 'bg-[#1D3A7C]/10 font-bold' : ''
                 }`}
               >
                 <div className="pr-2">
@@ -186,7 +186,7 @@ export function SeletorPerfilHeader() {
                     <span className="text-xs font-bold text-[#1A1A1A]">{perfil.nome}</span>
                     <Badge
                       variant="outline"
-                      className="text-[9px] px-1 py-0 h-4 border-[#004A99]/30 text-[#004A99]"
+                      className="text-[9px] px-1 py-0 h-4 border-[#1D3A7C]/30 text-[#1D3A7C]"
                     >
                       #{perfil.numero}
                     </Badge>
@@ -201,14 +201,14 @@ export function SeletorPerfilHeader() {
                   </p>
                 </div>
                 {perfilEfetivoId === perfil.id && (
-                  <Check className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                  <Check className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 )}
               </DropdownMenuItem>
             ))}
 
             <DropdownMenuSeparator className="my-1.5" />
 
-            <DropdownMenuLabel className="text-[10px] uppercase tracking-wider font-extrabold text-[#F48024] px-2 py-1">
+            <DropdownMenuLabel className="text-[10px] uppercase tracking-wider font-extrabold text-[#F48224] px-2 py-1">
               Lado Cliente ({perfisCliente.length})
             </DropdownMenuLabel>
             {perfisCliente.map((perfil) => (
@@ -217,7 +217,7 @@ export function SeletorPerfilHeader() {
                 onClick={() => entrar(perfil.id)}
                 disabled={entrandoEm !== null}
                 className={`flex items-start justify-between p-2 rounded-md cursor-pointer ${
-                  perfilEfetivoId === perfil.id ? 'bg-[#F48024]/10 font-bold' : ''
+                  perfilEfetivoId === perfil.id ? 'bg-[#F48224]/10 font-bold' : ''
                 }`}
               >
                 <div className="pr-2">
@@ -225,7 +225,7 @@ export function SeletorPerfilHeader() {
                     <span className="text-xs font-bold text-[#1A1A1A]">{perfil.nome}</span>
                     <Badge
                       variant="outline"
-                      className="text-[9px] px-1 py-0 h-4 border-[#F48024]/40 text-[#F48024]"
+                      className="text-[9px] px-1 py-0 h-4 border-[#F48224]/40 text-[#F48224]"
                     >
                       #{perfil.numero}
                     </Badge>
@@ -235,7 +235,7 @@ export function SeletorPerfilHeader() {
                   </p>
                 </div>
                 {perfilEfetivoId === perfil.id && (
-                  <Check className="w-4 h-4 text-[#F48024] shrink-0 mt-0.5" />
+                  <Check className="w-4 h-4 text-[#F48224] shrink-0 mt-0.5" />
                 )}
               </DropdownMenuItem>
             ))}

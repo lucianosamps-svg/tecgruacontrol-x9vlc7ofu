@@ -188,12 +188,12 @@ export default function Suporte() {
   }
 
   const inputCls =
-    'w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-[#004A99]/25 focus:border-[#004A99] transition'
+    'w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-[#1D3A7C]/25 focus:border-[#1D3A7C] transition'
 
   if (enviado) {
     return (
       <div className="max-w-xl mx-auto space-y-4">
-        <div className="bg-[#004A99] text-white rounded-3xl p-8 text-center shadow-xl">
+        <div className="bg-[#1D3A7C] text-white rounded-3xl p-8 text-center shadow-xl">
           <CheckCircle2 className="w-12 h-12 mx-auto text-white" />
           <h2 className="text-xl font-black uppercase mt-3">Chamado registrado</h2>
           <p className="text-xs text-white/90 mt-2 leading-relaxed">
@@ -206,7 +206,7 @@ export default function Suporte() {
             setEnviado(false)
             setTipo('problema')
           }}
-          className="w-full h-12 bg-[#F48024] hover:bg-[#DD5D12] text-white font-bold rounded-xl"
+          className="w-full h-12 bg-[#F48224] hover:bg-[#DD6D12] text-white font-bold rounded-xl"
         >
           Enviar outro
         </Button>
@@ -228,7 +228,7 @@ export default function Suporte() {
       <button
         type="button"
         onClick={voltar}
-        className="inline-flex items-center gap-1.5 text-[11.5px] font-bold text-slate-500 hover:text-[#004A99] transition-colors -mb-2"
+        className="inline-flex items-center gap-1.5 text-[11.5px] font-bold text-slate-500 hover:text-[#1D3A7C] transition-colors -mb-2"
         aria-label="Voltar sem enviar nada"
       >
         <ArrowLeft className="w-4 h-4" />
@@ -236,10 +236,10 @@ export default function Suporte() {
       </button>
 
       {/* cabeçalho na identidade do Control — agora dizendo PARA QUE SERVE a tela */}
-      <div className="bg-[#004A99] text-white rounded-3xl p-6 md:p-8 shadow-xl relative overflow-hidden">
+      <div className="bg-[#1D3A7C] text-white rounded-3xl p-6 md:p-8 shadow-xl relative overflow-hidden">
         <div className="absolute right-0 top-0 w-56 h-56 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none" />
         <div className="relative z-10 flex items-start gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-[#F48024] flex items-center justify-center shrink-0">
+          <div className="w-12 h-12 rounded-2xl bg-[#F48224] flex items-center justify-center shrink-0">
             <LifeBuoy className="w-6 h-6 text-white" />
           </div>
           <div>
@@ -253,7 +253,7 @@ export default function Suporte() {
               que falta no dia a dia da operação. A gente lê tudo.
             </p>
             <p className="text-[11px] text-white/70 mt-2 leading-relaxed flex items-start gap-1.5 max-w-lg">
-              <Lock className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#F48024]" />
+              <Lock className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#F48224]" />
               Não precisa preencher nada para sair: toque em Voltar. O que você enviar aparece em
               "Meus chamados", com a resposta da equipe.
             </p>
@@ -281,11 +281,11 @@ export default function Suporte() {
                   className={
                     'text-left rounded-2xl border p-3.5 transition-all ' +
                     (ativo
-                      ? 'border-[#004A99] bg-[#004A99]/5 ring-1 ring-[#004A99]/25'
+                      ? 'border-[#1D3A7C] bg-[#1D3A7C]/5 ring-1 ring-[#1D3A7C]/25'
                       : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50')
                   }
                 >
-                  <Icone className={'w-5 h-5 ' + (ativo ? 'text-[#004A99]' : 'text-slate-400')} />
+                  <Icone className={'w-5 h-5 ' + (ativo ? 'text-[#1D3A7C]' : 'text-slate-400')} />
                   <div className="text-xs font-bold text-[#1A1A1A] mt-2 leading-tight">
                     {t.rotulo}
                   </div>
@@ -356,7 +356,7 @@ export default function Suporte() {
               />
               {arquivo ? (
                 <div className="mt-2 flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5">
-                  <Paperclip className="w-4 h-4 text-[#004A99] shrink-0" />
+                  <Paperclip className="w-4 h-4 text-[#1D3A7C] shrink-0" />
                   <span className="text-xs font-medium truncate flex-1">{arquivo.name}</span>
                   <button
                     type="button"
@@ -373,7 +373,7 @@ export default function Suporte() {
                 <button
                   type="button"
                   onClick={() => inputArquivo.current?.click()}
-                  className="mt-1.5 w-full border border-dashed border-slate-300 rounded-xl py-4 text-[11.5px] font-bold text-slate-500 hover:border-[#004A99]/50 hover:text-[#004A99] transition flex items-center justify-center gap-2"
+                  className="mt-1.5 w-full border border-dashed border-slate-300 rounded-xl py-4 text-[11.5px] font-bold text-slate-500 hover:border-[#1D3A7C]/50 hover:text-[#1D3A7C] transition flex items-center justify-center gap-2"
                 >
                   <Paperclip className="w-4 h-4" /> Anexar uma imagem
                 </button>
@@ -385,7 +385,7 @@ export default function Suporte() {
         <Button
           type="submit"
           disabled={enviando}
-          className="w-full h-12 bg-[#F48024] hover:bg-[#DD5D12] text-white font-black uppercase text-xs tracking-wide rounded-xl shadow-lg disabled:opacity-60"
+          className="w-full h-12 bg-[#F48224] hover:bg-[#DD6D12] text-white font-black uppercase text-xs tracking-wide rounded-xl shadow-lg disabled:opacity-60"
         >
           {enviando ? 'Enviando…' : 'Enviar chamado'}
         </Button>
@@ -408,11 +408,11 @@ export default function Suporte() {
               <button
                 key={c.id}
                 onClick={() => setAberto(c)}
-                className="w-full text-left bg-white rounded-2xl border border-slate-200 p-4 hover:border-[#004A99]/40 transition-colors"
+                className="w-full text-left bg-white rounded-2xl border border-slate-200 p-4 hover:border-[#1D3A7C]/40 transition-colors"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-start gap-3 min-w-0">
-                    <Icone className="w-4 h-4 text-[#004A99] mt-0.5 shrink-0" />
+                    <Icone className="w-4 h-4 text-[#1D3A7C] mt-0.5 shrink-0" />
                     <div className="min-w-0">
                       <div className="text-xs font-bold text-[#1A1A1A] truncate">{c.titulo}</div>
                       <div className="text-[10.5px] text-slate-500 mt-0.5">
@@ -478,8 +478,8 @@ export default function Suporte() {
             )}
 
             {aberto.resposta ? (
-              <div className="mt-4 rounded-xl bg-[#004A99]/5 border border-[#004A99]/20 p-3.5">
-                <div className="text-[10px] font-black uppercase text-[#004A99] tracking-wider">
+              <div className="mt-4 rounded-xl bg-[#1D3A7C]/5 border border-[#1D3A7C]/20 p-3.5">
+                <div className="text-[10px] font-black uppercase text-[#1D3A7C] tracking-wider">
                   Resposta da equipe
                 </div>
                 <p className="text-xs text-slate-800 mt-1.5 whitespace-pre-line leading-relaxed">

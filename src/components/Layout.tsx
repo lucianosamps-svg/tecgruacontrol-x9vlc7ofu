@@ -467,15 +467,15 @@ export default function Layout({ children }: LayoutProps) {
       data-indicador-rolagem-page="true"
       className="min-h-screen bg-[#F0F0F0] flex flex-col md:flex-row text-[#1A1A1A] font-sans antialiased"
     >
-      {/* SIDEBAR DESKTOP (Fixa, 260px, Azul #004A99 v2) */}
-      <aside className="hidden md:flex flex-col w-[260px] bg-[#004A99] text-white shrink-0 fixed inset-y-0 left-0 z-30 shadow-2xl h-screen max-h-screen border-r border-[#003875] overflow-hidden">
+      {/* SIDEBAR DESKTOP (Fixa, 260px, Azul #1D3A7C v2) */}
+      <aside className="hidden md:flex flex-col w-[260px] bg-[#1D3A7C] text-white shrink-0 fixed inset-y-0 left-0 z-30 shadow-2xl h-screen max-h-screen border-r border-[#162C5F] overflow-hidden">
         {/* Topo / Logo (fixo no topo da sidebar) - Dinâmico com Branding do Licenciado */}
         <div
           className="h-16 flex items-center px-4 border-b border-white/10 gap-3 shrink-0"
           style={
             brandLicenciado?.cor
               ? { backgroundColor: brandLicenciado.cor }
-              : { backgroundColor: '#003D7A' }
+              : { backgroundColor: '#172E63' }
           }
         >
           <div className="w-11 h-11 rounded-xl bg-white/15 p-1 border border-white/20 flex items-center justify-center shrink-0 shadow-md">
@@ -498,7 +498,7 @@ export default function Layout({ children }: LayoutProps) {
             <h1 className="text-base font-black text-white tracking-tight leading-none truncate">
               {brandLicenciado?.nome || 'ALTGRUAS'}
             </h1>
-            <span className="text-[10px] font-bold text-[#F48024] uppercase tracking-wider block mt-0.5">
+            <span className="text-[10px] font-bold text-[#F48224] uppercase tracking-wider block mt-0.5">
               {brandLicenciado?.nome ? 'WHITELABEL' : 'CONTROL v2'}
             </span>
           </div>
@@ -526,7 +526,7 @@ export default function Layout({ children }: LayoutProps) {
                   className="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all group text-white/80 hover:bg-white/10 hover:text-white text-left"
                 >
                   <div className="flex items-center gap-3">
-                    <Icon className="w-4 h-4 text-[#F48024] transition-transform group-hover:scale-110" />
+                    <Icon className="w-4 h-4 text-[#F48224] transition-transform group-hover:scale-110" />
                     <span>{item.label}</span>
                   </div>
                 </button>
@@ -539,14 +539,14 @@ export default function Layout({ children }: LayoutProps) {
                 to={item.path}
                 className={`flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all group ${
                   isActive
-                    ? 'bg-white/15 text-white shadow-sm border-l-4 border-[#F48024]'
+                    ? 'bg-white/15 text-white shadow-sm border-l-4 border-[#F48224]'
                     : 'text-white/80 hover:bg-white/10 hover:text-white'
                 }`}
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Icon
                     className={`w-4 h-4 shrink-0 transition-transform group-hover:scale-110 ${
-                      isActive ? 'text-[#F48024]' : 'text-white/70'
+                      isActive ? 'text-[#F48224]' : 'text-white/70'
                     }`}
                   />
                   <span className="truncate">{item.label}</span>
@@ -560,11 +560,11 @@ export default function Layout({ children }: LayoutProps) {
                   )}
                   {item.estado === 'upgrade' && (
                     <span title="Faça o upgrade da sua conta" className="inline-flex">
-                      <Sparkles className="w-3.5 h-3.5 text-[#F48024]" />
+                      <Sparkles className="w-3.5 h-3.5 text-[#F48224]" />
                     </span>
                   )}
                   {item.estado === 'funcional' && item.badge !== undefined && (
-                    <span className="px-2 py-0.5 text-xs font-bold rounded-full bg-[#F48024] text-white shadow-sm animate-pulse">
+                    <span className="px-2 py-0.5 text-xs font-bold rounded-full bg-[#F48224] text-white shadow-sm animate-pulse">
                       {item.badge}
                     </span>
                   )}
@@ -575,7 +575,7 @@ export default function Layout({ children }: LayoutProps) {
         </nav>
 
         {/* Rodapé da Sidebar - Usuário & Ações (fixo na base) */}
-        <div className="shrink-0 p-4 border-t border-white/10 bg-[#001E33]/70 space-y-3">
+        <div className="shrink-0 p-4 border-t border-white/10 bg-[#0A1329]/70 space-y-3">
           <div className="flex items-center justify-between pt-1">
             <button
               type="button"
@@ -583,17 +583,17 @@ export default function Layout({ children }: LayoutProps) {
               className="flex items-center gap-2.5 overflow-hidden text-left hover:opacity-90 transition-opacity group cursor-pointer focus:outline-none"
               title="Clique para ver seu perfil atual (somente leitura)"
             >
-              <div className="w-9 h-9 rounded-full bg-white/20 border border-white/30 flex items-center justify-center font-bold text-xs text-white shrink-0 group-hover:border-[#F48024] transition-colors">
+              <div className="w-9 h-9 rounded-full bg-white/20 border border-white/30 flex items-center justify-center font-bold text-xs text-white shrink-0 group-hover:border-[#F48224] transition-colors">
                 {iniciais}
               </div>
               <div className="truncate">
                 <p
-                  className="text-xs font-bold text-white truncate leading-tight group-hover:text-[#F48024] transition-colors"
+                  className="text-xs font-bold text-white truncate leading-tight group-hover:text-[#F48224] transition-colors"
                   title={nomeExibicao}
                 >
                   {nomeExibicao}
                 </p>
-                <p className="text-[11px] text-[#F48024] font-bold uppercase tracking-wider truncate">
+                <p className="text-[11px] text-[#F48224] font-bold uppercase tracking-wider truncate">
                   {perfilEfetivoId.replace('_', ' ')}
                 </p>
                 {meuCanal && <BadgeTerritorio canal={meuCanal} tamanho="sm" className="mt-0.5" />}
@@ -605,7 +605,7 @@ export default function Layout({ children }: LayoutProps) {
                 type="button"
                 onClick={() => setModalAlterarSenhaAberto(true)}
                 title="Alterar minha senha de acesso"
-                className="p-1.5 text-white/70 hover:text-[#F48024] hover:bg-white/10 rounded-lg transition-colors"
+                className="p-1.5 text-white/70 hover:text-[#F48224] hover:bg-white/10 rounded-lg transition-colors"
                 aria-label="Alterar minha senha"
               >
                 <KeyRound className="w-4 h-4" />
@@ -614,7 +614,7 @@ export default function Layout({ children }: LayoutProps) {
                 <button
                   onClick={triggerPwaInstall}
                   title="Instalar AltGruas Control"
-                  className="p-1.5 text-[#EA6A1E] hover:text-white hover:bg-white/10 rounded-lg transition-colors"
+                  className="p-1.5 text-[#EA7A1E] hover:text-white hover:bg-white/10 rounded-lg transition-colors"
                 >
                   <ShieldCheck className="w-4 h-4" />
                 </button>
@@ -644,7 +644,7 @@ export default function Layout({ children }: LayoutProps) {
             onClick={() => setModalAlterarSenhaAberto(true)}
             className="w-full flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg bg-white/5 hover:bg-white/15 text-white/80 hover:text-white text-[11px] font-semibold transition-colors border border-white/10"
           >
-            <KeyRound className="w-3.5 h-3.5 text-[#F48024]" />
+            <KeyRound className="w-3.5 h-3.5 text-[#F48224]" />
             <span>Alterar minha senha</span>
           </button>
         </div>
@@ -659,14 +659,14 @@ export default function Layout({ children }: LayoutProps) {
             aria-hidden="true"
           />
           {/* Drawer container: altura total da viewport (dvh/h-full), flex column, sem vazamento */}
-          <div className="relative w-4/5 max-w-xs bg-[#002B49] text-white h-[100dvh] max-h-[100dvh] flex flex-col shadow-2xl z-10 border-r border-[#001E33] overflow-hidden">
+          <div className="relative w-4/5 max-w-xs bg-[#0E1B3B] text-white h-[100dvh] max-h-[100dvh] flex flex-col shadow-2xl z-10 border-r border-[#0A1329] overflow-hidden">
             {/* Cabeçalho do Drawer (fixo no topo) */}
             <div
               className="flex items-center justify-between p-4 pb-3 border-b border-white/15 shrink-0"
               style={
                 brandLicenciado?.cor
                   ? { backgroundColor: brandLicenciado.cor }
-                  : { backgroundColor: '#00243d' }
+                  : { backgroundColor: '#0C1731' }
               }
             >
               <div className="flex items-center gap-2.5 min-w-0">
@@ -727,7 +727,7 @@ export default function Layout({ children }: LayoutProps) {
                       className="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold transition-colors text-white/80 hover:bg-white/10 text-left"
                     >
                       <div className="flex items-center gap-3">
-                        <Icon className="w-4 h-4 text-[#F48024]" />
+                        <Icon className="w-4 h-4 text-[#F48224]" />
                         <span>{item.label}</span>
                       </div>
                     </button>
@@ -741,7 +741,7 @@ export default function Layout({ children }: LayoutProps) {
                     onClick={() => setMobileMenuOpen(false)}
                     className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
                       isActive
-                        ? 'bg-white/20 text-white border-l-4 border-[#EA6A1E]'
+                        ? 'bg-white/20 text-white border-l-4 border-[#EA7A1E]'
                         : 'text-white/80 hover:bg-white/10'
                     }`}
                   >
@@ -760,11 +760,11 @@ export default function Layout({ children }: LayoutProps) {
                       )}
                       {item.estado === 'upgrade' && (
                         <span title="Faça o upgrade da sua conta" className="inline-flex">
-                          <Sparkles className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                          <Sparkles className="w-3.5 h-3.5 text-[#EA7A1E]" />
                         </span>
                       )}
                       {item.estado === 'funcional' && item.badge !== undefined && (
-                        <span className="px-2 py-0.5 text-xs font-bold rounded-full bg-[#EA6A1E] text-white">
+                        <span className="px-2 py-0.5 text-xs font-bold rounded-full bg-[#EA7A1E] text-white">
                           {item.badge}
                         </span>
                       )}
@@ -775,7 +775,7 @@ export default function Layout({ children }: LayoutProps) {
             </nav>
 
             {/* Rodapé do Drawer - Usuário Logado, Instalar PWA, Alterar Senha e Sair (fixo na base) */}
-            <div className="shrink-0 p-4 border-t border-white/15 bg-[#001D33] space-y-2.5">
+            <div className="shrink-0 p-4 border-t border-white/15 bg-[#0A1329] space-y-2.5">
               {!isStandalone && (
                 <Button
                   variant="outline"
@@ -785,7 +785,7 @@ export default function Layout({ children }: LayoutProps) {
                   }}
                   className="w-full bg-white/10 hover:bg-white/20 text-white border-white/20 font-bold text-xs h-9 flex items-center justify-center gap-2"
                 >
-                  <ShieldCheck className="w-4 h-4 text-[#EA6A1E]" />
+                  <ShieldCheck className="w-4 h-4 text-[#EA7A1E]" />
                   <span>Instalar no Celular</span>
                 </Button>
               )}
@@ -805,7 +805,7 @@ export default function Layout({ children }: LayoutProps) {
                   </div>
                   <div className="truncate">
                     <p className="font-bold text-white truncate leading-tight">{nomeExibicao}</p>
-                    <p className="text-[10px] text-[#F48024] font-bold uppercase tracking-wider truncate">
+                    <p className="text-[10px] text-[#F48224] font-bold uppercase tracking-wider truncate">
                       {perfilEfetivoId.replace('_', ' ')}
                     </p>
                     {meuCanal && (
@@ -832,7 +832,7 @@ export default function Layout({ children }: LayoutProps) {
                 }}
                 className="w-full bg-white/5 hover:bg-white/15 text-white/90 border-white/20 font-bold text-xs h-8 flex items-center justify-center gap-2"
               >
-                <KeyRound className="w-3.5 h-3.5 text-[#F48024]" />
+                <KeyRound className="w-3.5 h-3.5 text-[#F48224]" />
                 <span>Alterar Senha</span>
               </Button>
             </div>
@@ -857,7 +857,7 @@ export default function Layout({ children }: LayoutProps) {
               <Menu className="w-6 h-6" />
             </button>
 
-            <h1 className="text-base sm:text-lg md:text-xl font-bold text-[#004A99] truncate">
+            <h1 className="text-base sm:text-lg md:text-xl font-bold text-[#1D3A7C] truncate">
               {getPageTitle()}
             </h1>
           </div>
@@ -872,9 +872,9 @@ export default function Layout({ children }: LayoutProps) {
               onClick={() => abrirTutorial()}
               title="Abrir Tutorial do Perfil Ativo"
               aria-label="Abrir Tutorial"
-              className="w-9 h-9 rounded-lg bg-white border border-slate-200 text-[#004A99] hover:bg-[#004A99]/10 hover:border-[#004A99]/30 flex items-center justify-center font-black text-sm shadow-sm transition-all active:scale-95"
+              className="w-9 h-9 rounded-lg bg-white border border-slate-200 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 hover:border-[#1D3A7C]/30 flex items-center justify-center font-black text-sm shadow-sm transition-all active:scale-95"
             >
-              <HelpCircle className="w-4 h-4 text-[#004A99]" />
+              <HelpCircle className="w-4 h-4 text-[#1D3A7C]" />
             </button>
           </div>
 
@@ -889,7 +889,7 @@ export default function Layout({ children }: LayoutProps) {
                   <WifiOff className="w-3.5 h-3.5 text-amber-700 shrink-0" />
                   <span>Modo Offline</span>
                   {totalPendenciasOffline > 0 && (
-                    <span className="ml-1 px-1.5 py-0.2 rounded-full bg-[#EA6A1E] text-white text-[10px] font-black">
+                    <span className="ml-1 px-1.5 py-0.2 rounded-full bg-[#EA7A1E] text-white text-[10px] font-black">
                       {totalPendenciasOffline}
                     </span>
                   )}
@@ -918,7 +918,7 @@ export default function Layout({ children }: LayoutProps) {
                   }}
                   disabled={sincronizandoOffline || !isOnline}
                   title="Registros pendentes no celular. Clique para sincronizar agora (regra: mais recente vence, histórico preservado)."
-                  className="min-h-[36px] flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EA6A1E] hover:bg-[#DD5D12] text-white text-xs font-bold transition-all shadow-sm ring-2 ring-[#EA6A1E]/30 active:scale-95 disabled:opacity-80"
+                  className="min-h-[36px] flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EA7A1E] hover:bg-[#DD6D12] text-white text-xs font-bold transition-all shadow-sm ring-2 ring-[#EA7A1E]/30 active:scale-95 disabled:opacity-80"
                 >
                   <RotateCcw
                     className={`w-3.5 h-3.5 ${sincronizandoOffline ? 'animate-spin' : ''}`}
@@ -943,7 +943,7 @@ export default function Layout({ children }: LayoutProps) {
                   onFocus={() => setSearchFocused(true)}
                   onBlur={() => setTimeout(() => setSearchFocused(false), 250)}
                   placeholder="Buscar série, modelo, fabricante..."
-                  className="pl-9 pr-3 h-9 text-xs bg-slate-50 border-slate-200 rounded-full focus:bg-white focus:ring-[#002B49] focus:border-[#002B49]"
+                  className="pl-9 pr-3 h-9 text-xs bg-slate-50 border-slate-200 rounded-full focus:bg-white focus:ring-[#0E1B3B] focus:border-[#0E1B3B]"
                 />
               </div>
 
@@ -982,15 +982,15 @@ export default function Layout({ children }: LayoutProps) {
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <button
-                  className="relative p-2 rounded-full text-slate-600 hover:text-[#002B49] hover:bg-slate-100 transition-colors"
+                  className="relative p-2 rounded-full text-slate-600 hover:text-[#0E1B3B] hover:bg-slate-100 transition-colors"
                   aria-label="Notificações de alertas e solicitações"
                 >
                   <Bell className="w-5 h-5" />
                   {totalAlertasSino > 0 && (
-                    <span className="absolute top-1 right-1 w-2.5 h-2.5 bg-[#EA6A1E] rounded-full ring-2 ring-white animate-ping" />
+                    <span className="absolute top-1 right-1 w-2.5 h-2.5 bg-[#EA7A1E] rounded-full ring-2 ring-white animate-ping" />
                   )}
                   {totalAlertasSino > 0 && (
-                    <span className="absolute top-1 right-1 w-2.5 h-2.5 bg-[#EA6A1E] rounded-full ring-2 ring-white" />
+                    <span className="absolute top-1 right-1 w-2.5 h-2.5 bg-[#EA7A1E] rounded-full ring-2 ring-white" />
                   )}
                 </button>
               </DropdownMenuTrigger>
@@ -999,12 +999,12 @@ export default function Layout({ children }: LayoutProps) {
                 className="w-80 md:w-96 p-2 border-slate-200 shadow-xl"
               >
                 <div className="flex items-center justify-between px-2 py-1.5">
-                  <DropdownMenuLabel className="p-0 font-bold text-sm text-[#002B49]">
+                  <DropdownMenuLabel className="p-0 font-bold text-sm text-[#0E1B3B]">
                     Alertas da Frota ({alertasAtivos.length})
                   </DropdownMenuLabel>
                   <Link
                     to={isLadoCliente ? '/portal/alertas' : '/alertas'}
-                    className="text-xs font-semibold text-[#EA6A1E] hover:underline flex items-center gap-1"
+                    className="text-xs font-semibold text-[#EA7A1E] hover:underline flex items-center gap-1"
                   >
                     Ver central <ExternalLink className="w-3 h-3" />
                   </Link>
@@ -1016,7 +1016,7 @@ export default function Layout({ children }: LayoutProps) {
                   solicitacoes.filter((s) => s.status !== 'concluida').length > 0 && (
                     <div className="mx-2 mb-2 p-2.5 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-between text-xs">
                       <div className="flex items-center gap-2">
-                        <ClipboardList className="w-4 h-4 text-[#002B49] shrink-0" />
+                        <ClipboardList className="w-4 h-4 text-[#0E1B3B] shrink-0" />
                         <div>
                           <p className="font-bold text-slate-900">
                             {solicitacoes.filter((s) => s.status !== 'concluida').length}{' '}
@@ -1033,7 +1033,7 @@ export default function Layout({ children }: LayoutProps) {
                       </div>
                       <Link
                         to="/portal/solicitacoes"
-                        className="text-[11px] font-bold text-[#EA6A1E] hover:underline shrink-0"
+                        className="text-[11px] font-bold text-[#EA7A1E] hover:underline shrink-0"
                       >
                         Acompanhar &rarr;
                       </Link>
@@ -1044,7 +1044,7 @@ export default function Layout({ children }: LayoutProps) {
                 {!isLadoCliente && !isOperadorOuSinaleiro && totalSolicitacoesNovas > 0 && (
                   <div className="mx-2 mb-2 p-2.5 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-between text-xs">
                     <div className="flex items-center gap-2">
-                      <ClipboardList className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+                      <ClipboardList className="w-4 h-4 text-[#EA7A1E] shrink-0" />
                       <div>
                         <p className="font-bold text-slate-950">
                           {totalSolicitacoesNovas} nova{totalSolicitacoesNovas > 1 ? 's' : ''}{' '}
@@ -1055,7 +1055,7 @@ export default function Layout({ children }: LayoutProps) {
                     </div>
                     <Link
                       to="/solicitacoes"
-                      className="text-[11px] font-bold text-[#002B49] hover:underline shrink-0"
+                      className="text-[11px] font-bold text-[#0E1B3B] hover:underline shrink-0"
                     >
                       Atender &rarr;
                     </Link>
@@ -1081,7 +1081,7 @@ export default function Layout({ children }: LayoutProps) {
                     </div>
                     <Link
                       to="/solicitacoes?aba=acesso"
-                      className="text-[11px] font-bold text-[#002B49] hover:underline shrink-0"
+                      className="text-[11px] font-bold text-[#0E1B3B] hover:underline shrink-0"
                     >
                       Avaliar &rarr;
                     </Link>
@@ -1134,9 +1134,9 @@ export default function Layout({ children }: LayoutProps) {
                 variant="outline"
                 size="sm"
                 onClick={triggerPwaInstall}
-                className="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-[#002B49] border-[#002B49]/30 hover:bg-[#002B49]/5 h-9 px-3 rounded-lg"
+                className="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-[#0E1B3B] border-[#0E1B3B]/30 hover:bg-[#0E1B3B]/5 h-9 px-3 rounded-lg"
               >
-                <ShieldCheck className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#EA7A1E]" />
                 <span>Instalar App</span>
               </Button>
             )}
@@ -1145,7 +1145,7 @@ export default function Layout({ children }: LayoutProps) {
             {canRegistrarServicoEvento && (
               <Button
                 onClick={() => abrirModalRegistro()}
-                className="hidden sm:inline-flex bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-3.5 rounded-lg shadow-sm"
+                className="hidden sm:inline-flex bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-3.5 rounded-lg shadow-sm"
               >
                 <PlusCircle className="w-4 h-4 mr-1.5" />
                 Registrar Serviço
@@ -1187,7 +1187,7 @@ export default function Layout({ children }: LayoutProps) {
             <div className="flex items-center gap-3 flex-wrap">
               <Link
                 to="/termos?modo=leitura"
-                className="text-slate-900 hover:text-[#002B49] underline font-bold"
+                className="text-slate-900 hover:text-[#0E1B3B] underline font-bold"
               >
                 Política de Uso & Termos
               </Link>
@@ -1198,7 +1198,7 @@ export default function Layout({ children }: LayoutProps) {
                 type="button"
                 onClick={() => setModalNotasVersaoAberto(true)}
                 title="Ver o que mudou nas atualizações recentes"
-                className="text-slate-700 hover:text-[#EA6A1E] font-mono text-[11px] font-bold underline decoration-dotted transition-colors"
+                className="text-slate-700 hover:text-[#EA7A1E] font-mono text-[11px] font-bold underline decoration-dotted transition-colors"
               >
                 v{APP_VERSION} (Notas)
               </button>
@@ -1227,7 +1227,7 @@ export default function Layout({ children }: LayoutProps) {
         <div className="fixed bottom-6 right-6 z-40 sm:hidden">
           <button
             onClick={() => abrirModalRegistro()}
-            className="w-14 h-14 rounded-full bg-[#EA6A1E] text-white shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-transform"
+            className="w-14 h-14 rounded-full bg-[#EA7A1E] text-white shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-transform"
             aria-label="Registrar Serviço"
           >
             <PlusCircle className="w-7 h-7" />
@@ -1251,7 +1251,7 @@ export default function Layout({ children }: LayoutProps) {
       {/* MODAL DE NOTAS E HISTÓRICO DE ATUALIZAÇÕES */}
       <ModalNotasVersao open={modalNotasVersaoAberto} onOpenChange={setModalNotasVersaoAberto} />
 
-      {/* BALÃO DE DICA CONTEXTUAL GLOBAL (#F48024) */}
+      {/* BALÃO DE DICA CONTEXTUAL GLOBAL (#F48224) */}
       <BalaoDicaContextualGlobal />
 
       {/* MODAL GLOBAL DE REGISTRO DE EVENTO */}

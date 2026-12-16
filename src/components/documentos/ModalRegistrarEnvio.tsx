@@ -122,8 +122,8 @@ export function ModalRegistrarEnvio({
     <Dialog open={aberto} onOpenChange={onClose}>
       <DialogContent className="sm:max-w-lg">
         <DialogHeader>
-          <DialogTitle className="flex items-center gap-2 text-[#002B49] text-lg font-bold">
-            <Send className="w-5 h-5 text-[#EA6A1E]" />
+          <DialogTitle className="flex items-center gap-2 text-[#0E1B3B] text-lg font-bold">
+            <Send className="w-5 h-5 text-[#EA7A1E]" />
             Registrar Transmissão / Envio ao Cliente
           </DialogTitle>
           <DialogDescription className="text-slate-600 text-xs">
@@ -210,7 +210,7 @@ export function ModalRegistrarEnvio({
             </Button>
             <Button
               type="submit"
-              className="bg-[#002B49] hover:bg-[#072433] text-white font-bold"
+              className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold"
               disabled={enviando}
             >
               {enviando ? (

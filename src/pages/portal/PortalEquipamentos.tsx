@@ -121,8 +121,8 @@ export default function PortalEquipamentos() {
       {/* CABEÇALHO */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-extrabold text-[#004A99] tracking-tight flex items-center gap-2">
-            <Wrench className="w-7 h-7 text-[#004A99]" />
+          <h2 className="text-2xl font-extrabold text-[#1D3A7C] tracking-tight flex items-center gap-2">
+            <Wrench className="w-7 h-7 text-[#1D3A7C]" />
             Equipamentos em Canteiro
           </h2>
           <p className="text-xs md:text-sm text-slate-500">
@@ -197,7 +197,7 @@ export default function PortalEquipamentos() {
       {/* LISTAGEM DE EQUIPAMENTOS NO PADRÃO CENTRAL DE CADASTROS */}
       {equipamentosFiltrados.length === 0 ? (
         <div className="bg-white p-12 text-center rounded-3xl border border-slate-200/80 shadow-sm space-y-3">
-          <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#004A99] flex items-center justify-center mx-auto">
+          <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center mx-auto">
             <Layers className="w-6 h-6" />
           </div>
           <h4 className="text-base font-bold text-slate-800">Nenhum equipamento encontrado</h4>
@@ -255,7 +255,7 @@ export default function PortalEquipamentos() {
 
                     {alertasDeste.length > 0 ? (
                       <div className="p-2 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex items-center gap-2">
-                        <AlertTriangle className="w-3.5 h-3.5 text-[#F48024] shrink-0" />
+                        <AlertTriangle className="w-3.5 h-3.5 text-[#F48224] shrink-0" />
                         <span className="truncate text-[11px] font-medium">
                           {alertasDeste[0].titulo}
                         </span>

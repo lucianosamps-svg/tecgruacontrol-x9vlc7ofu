@@ -389,13 +389,13 @@ function ProtectedLayout() {
 
   if (loading || falhaVerificacao || (session && verificandoTermos && termosAceitos === null)) {
     return (
-      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-4">
-        <div className="w-12 h-12 rounded-2xl bg-[#FF8C42] flex items-center justify-center text-white shadow-lg shadow-[#FF8C42]/30 mb-4 animate-bounce">
+      <div className="min-h-screen bg-[#ABBCE3] flex flex-col items-center justify-center p-4">
+        <div className="w-12 h-12 rounded-2xl bg-[#FF9742] flex items-center justify-center text-white shadow-lg shadow-[#FF9742]/30 mb-4 animate-bounce">
           <ShieldCheck className="w-7 h-7" />
         </div>
         {falhaVerificacao ? (
           <div className="mt-2 max-w-sm text-center space-y-3">
-            <p className="text-[#0F4C5C] font-bold text-sm">
+            <p className="text-[#142857] font-bold text-sm">
               Não foi possível validar seu acesso agora
             </p>
             <p className="text-slate-600 text-xs leading-relaxed">{erroVerificacaoTermos}</p>
@@ -404,15 +404,15 @@ function ProtectedLayout() {
               size="sm"
               variant="outline"
               onClick={() => window.location.reload()}
-              className="border-[#0F4C5C]/30 text-[#0F4C5C] hover:bg-[#0F4C5C]/10 text-xs font-bold"
+              className="border-[#142857]/30 text-[#142857] hover:bg-[#142857]/10 text-xs font-bold"
             >
               <RefreshCw className="w-3.5 h-3.5 mr-1" />
               Tentar novamente
             </Button>
           </div>
         ) : (
-          <div className="flex items-center gap-2 text-[#0F4C5C] font-bold text-sm">
-            <Loader2 className="w-4 h-4 animate-spin text-[#FF8C42]" />
+          <div className="flex items-center gap-2 text-[#142857] font-bold text-sm">
+            <Loader2 className="w-4 h-4 animate-spin text-[#FF9742]" />
             <span>Carregando AltGruas Control...</span>
           </div>
         )}
@@ -461,8 +461,8 @@ function TermosRoute() {
 
   if (loading || (session && verificandoTermos && termosAceitos === null)) {
     return (
-      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-4">
-        <Loader2 className="w-6 h-6 animate-spin text-[#0F4C5C]" />
+      <div className="min-h-screen bg-[#ABBCE3] flex flex-col items-center justify-center p-4">
+        <Loader2 className="w-6 h-6 animate-spin text-[#142857]" />
       </div>
     )
   }
@@ -485,8 +485,8 @@ function PublicLoginRoute() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-4">
-        <Loader2 className="w-6 h-6 animate-spin text-[#0F4C5C]" />
+      <div className="min-h-screen bg-[#ABBCE3] flex flex-col items-center justify-center p-4">
+        <Loader2 className="w-6 h-6 animate-spin text-[#142857]" />
       </div>
     )
   }

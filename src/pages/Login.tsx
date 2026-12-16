@@ -285,15 +285,15 @@ export default function Login() {
   }
 
   return (
-    <div className="min-h-screen w-full bg-[#072433] bg-radial-[at_top] from-[#0d3f57] via-[#072433] to-[#041620] flex flex-col justify-between items-center text-[#1D2A32] font-sans antialiased selection:bg-[#FF8C42]/30 overflow-x-hidden">
+    <div className="min-h-screen w-full bg-[#0B162F] bg-radial-[at_top] from-[#132651] via-[#0B162F] to-[#080F21] flex flex-col justify-between items-center text-[#15203A] font-sans antialiased selection:bg-[#FF9742]/30 overflow-x-hidden">
       {/* Background Decorativo sutil */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#00529B]/20 blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#FF8C42]/15 blur-3xl" />
+        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#1D3A7E]/20 blur-3xl" />
+        <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#FF9742]/15 blur-3xl" />
       </div>
 
       {/* Cabeçalho Superior da tela /login: concentra identidade, tagline, links legais e botão de acesso */}
-      <header className="relative z-20 w-full bg-[#001726]/90 backdrop-blur-md border-b border-white/10 px-3 sm:px-6 py-3 sm:py-3.5 shadow-lg">
+      <header className="relative z-20 w-full bg-[#080F21]/90 backdrop-blur-md border-b border-white/10 px-3 sm:px-6 py-3 sm:py-3.5 shadow-lg">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2.5 sm:gap-4 text-xs text-white/80">
           {/* Identidade AltGruas Control + Tagline institucional */}
           <div className="text-center md:text-left min-w-0">
@@ -312,28 +312,28 @@ export default function Login() {
           >
             <Link
               to="/privacidade"
-              className="text-white/80 hover:text-[#FF8C42] hover:underline transition-colors py-0.5 px-1 rounded"
+              className="text-white/80 hover:text-[#FF9742] hover:underline transition-colors py-0.5 px-1 rounded"
             >
               Privacidade
             </Link>
             <span className="text-white/30 select-none">•</span>
             <Link
               to="/termos?modo=leitura"
-              className="text-white/80 hover:text-[#FF8C42] hover:underline transition-colors py-0.5 px-1 rounded"
+              className="text-white/80 hover:text-[#FF9742] hover:underline transition-colors py-0.5 px-1 rounded"
             >
               Termos de Uso
             </Link>
             <span className="text-white/30 select-none">•</span>
             <Link
               to="/lgpd"
-              className="text-white/80 hover:text-[#FF8C42] hover:underline transition-colors py-0.5 px-1 rounded"
+              className="text-white/80 hover:text-[#FF9742] hover:underline transition-colors py-0.5 px-1 rounded"
             >
               LGPD
             </Link>
             <span className="text-white/30 select-none">•</span>
             <Link
               to="/direitos-autorais"
-              className="text-white/80 hover:text-[#FF8C42] hover:underline transition-colors py-0.5 px-1 rounded"
+              className="text-white/80 hover:text-[#FF9742] hover:underline transition-colors py-0.5 px-1 rounded"
             >
               Direitos Autorais
             </Link>
@@ -362,13 +362,13 @@ export default function Login() {
           className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-2xl overflow-hidden w-full scroll-mt-20"
         >
           {/* Topo Brand AltGruas com Logomarca Oficial em Capa Harmonizada */}
-          <div className="bg-[#002B49] text-white p-3.5 sm:p-6 text-center relative overflow-hidden border-b border-white/10">
+          <div className="bg-[#0E1B3B] text-white p-3.5 sm:p-6 text-center relative overflow-hidden border-b border-white/10">
             {/* Padrão de brilho sutil */}
             <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-black/30 pointer-events-none" />
 
             <div className="relative z-10 flex flex-col items-center">
               {/* Bloco de Capa da Logomarca Oficial com cantos arredondados e sombra */}
-              <div className="relative mb-1.5 sm:mb-2.5 flex items-center justify-center p-1 rounded-2xl bg-[#002642] ring-1 ring-white/15 shadow-xl transition-transform hover:scale-[1.02] max-w-[190px] sm:max-w-[240px]">
+              <div className="relative mb-1.5 sm:mb-2.5 flex items-center justify-center p-1 rounded-2xl bg-[#0D1935] ring-1 ring-white/15 shadow-xl transition-transform hover:scale-[1.02] max-w-[190px] sm:max-w-[240px]">
                 <img
                   src={logoAltGruasControl}
                   alt="AltGruas Control - Gestão de Gruas e Elevadores"
@@ -388,7 +388,7 @@ export default function Login() {
           {isBootstrapMode && (
             <div className="bg-amber-50 border-b border-amber-200/80 px-4 sm:px-6 py-3 sm:py-3.5 flex items-start gap-2.5 sm:gap-3">
               <div className="w-7 h-7 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 mt-0.5">
-                <Sparkles className="w-4 h-4 text-[#FF8C42]" />
+                <Sparkles className="w-4 h-4 text-[#FF9742]" />
               </div>
               <div className="text-xs">
                 <p className="font-bold text-amber-900">Primeiro Acesso ao Sistema</p>
@@ -431,14 +431,14 @@ export default function Login() {
                   onClick={() => setBeneficiosAbertos((v) => !v)}
                   className="w-full p-2.5 flex items-center justify-between text-left hover:bg-slate-100/60 transition-colors"
                 >
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#0F4C5C] flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-[#FF8C42]" />
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#142857] flex items-center gap-1.5">
+                    <Sparkles className="w-3.5 h-3.5 text-[#FF9742]" />
                     <span>O que você faz no AltGruas</span>
                   </span>
                   <span className="text-[11px] text-slate-500 flex items-center gap-1 font-medium">
                     <span>{beneficiosAbertos ? 'Ocultar' : 'Conhecer'}</span>
                     <ChevronDown
-                      className={`w-3.5 h-3.5 text-[#0F4C5C] transition-transform duration-200 ${
+                      className={`w-3.5 h-3.5 text-[#142857] transition-transform duration-200 ${
                         beneficiosAbertos ? 'rotate-180' : ''
                       }`}
                     />
@@ -447,15 +447,15 @@ export default function Login() {
                 {beneficiosAbertos && (
                   <div className="px-3 pb-3 pt-1 space-y-1.5 border-t border-slate-200/60 bg-white/70 text-slate-700 animate-fade-in">
                     <div className="flex items-start gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#0F4C5C] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#142857] shrink-0 mt-0.5" />
                       <span>Ficha técnica e histórico completo por equipamento</span>
                     </div>
                     <div className="flex items-start gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#FF8C42] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#FF9742] shrink-0 mt-0.5" />
                       <span>Registros offline em campo (funciona mesmo sem internet)</span>
                     </div>
                     <div className="flex items-start gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#2A9D8F] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#2A4C9D] shrink-0 mt-0.5" />
                       <span>Apoio à rastreabilidade com ART, laudo e organização NR-18/35</span>
                     </div>
                   </div>
@@ -475,7 +475,7 @@ export default function Login() {
                         setErrorMessage(null)
                         setModoAuth('reenviar')
                       }}
-                      className="text-xs font-bold underline text-[#0F4C5C] hover:text-[#FF8C42] block"
+                      className="text-xs font-bold underline text-[#142857] hover:text-[#FF9742] block"
                     >
                       Clique aqui para reenviar e-mail de confirmação
                     </button>
@@ -507,7 +507,7 @@ export default function Login() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="seu.email@altgruas.com.br"
-                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#0F4C5C]"
+                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#142857]"
                       autoComplete="email"
                     />
                   </div>
@@ -516,7 +516,7 @@ export default function Login() {
                 <Button
                   type="submit"
                   disabled={solicitandoReset}
-                  className="w-full h-11 bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs rounded-xl shadow-md transition-all hover:shadow-lg mt-2 flex items-center justify-center gap-2"
+                  className="w-full h-11 bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs rounded-xl shadow-md transition-all hover:shadow-lg mt-2 flex items-center justify-center gap-2"
                 >
                   {solicitandoReset ? (
                     <span>Enviando link...</span>
@@ -536,7 +536,7 @@ export default function Login() {
                       setErrorMessage(null)
                       setSuccessMessage(null)
                     }}
-                    className="text-xs font-semibold text-slate-500 hover:text-[#0F4C5C] transition-colors"
+                    className="text-xs font-semibold text-slate-500 hover:text-[#142857] transition-colors"
                   >
                     &larr; Voltar para o Login
                   </button>
@@ -557,7 +557,7 @@ export default function Login() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="seu.email@altgruas.com.br"
-                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#0F4C5C]"
+                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#142857]"
                       autoComplete="email"
                     />
                   </div>
@@ -566,7 +566,7 @@ export default function Login() {
                 <Button
                   type="submit"
                   disabled={solicitandoReset}
-                  className="w-full h-11 bg-[#FF8C42] hover:bg-[#E67831] text-white font-bold text-xs rounded-xl shadow-md transition-all hover:shadow-lg mt-2 flex items-center justify-center gap-2"
+                  className="w-full h-11 bg-[#FF9742] hover:bg-[#E68231] text-white font-bold text-xs rounded-xl shadow-md transition-all hover:shadow-lg mt-2 flex items-center justify-center gap-2"
                 >
                   {solicitandoReset ? (
                     <span>Reenviando confirmação...</span>
@@ -586,7 +586,7 @@ export default function Login() {
                       setErrorMessage(null)
                       setSuccessMessage(null)
                     }}
-                    className="text-xs font-semibold text-slate-500 hover:text-[#0F4C5C] transition-colors"
+                    className="text-xs font-semibold text-slate-500 hover:text-[#142857] transition-colors"
                   >
                     &larr; Voltar para o Login
                   </button>
@@ -606,7 +606,7 @@ export default function Login() {
                         value={nomeAdmin}
                         onChange={(e) => setNomeAdmin(e.target.value)}
                         placeholder="Ex: Carlos Mota (Gestor Geral)"
-                        className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#0F4C5C]"
+                        className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#142857]"
                       />
                     </div>
                   </div>
@@ -622,7 +622,7 @@ export default function Login() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="seu.email@altgruas.com.br"
-                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#0F4C5C]"
+                      className="pl-9 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#142857]"
                       autoComplete="email"
                     />
                   </div>
@@ -639,7 +639,7 @@ export default function Login() {
                           setSuccessMessage(null)
                           setModoAuth('esqueci')
                         }}
-                        className="text-[11px] font-semibold text-[#0F4C5C] hover:text-[#FF8C42] hover:underline transition-colors"
+                        className="text-[11px] font-semibold text-[#142857] hover:text-[#FF9742] hover:underline transition-colors"
                       >
                         Esqueci minha senha
                       </button>
@@ -656,7 +656,7 @@ export default function Login() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="pl-9 pr-10 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#0F4C5C]"
+                      className="pl-9 pr-10 h-11 text-xs bg-slate-50 border-slate-200 focus:bg-white focus:ring-[#142857]"
                       autoComplete={isBootstrapMode ? 'new-password' : 'current-password'}
                     />
                     <button
@@ -678,7 +678,7 @@ export default function Login() {
                         type="checkbox"
                         checked={concordaTermosBootstrap}
                         onChange={(e) => setConcordaTermosBootstrap(e.target.checked)}
-                        className="mt-0.5 h-4 w-4 rounded border-slate-300 text-[#0F4C5C] focus:ring-[#0F4C5C] cursor-pointer shrink-0"
+                        className="mt-0.5 h-4 w-4 rounded border-slate-300 text-[#142857] focus:ring-[#142857] cursor-pointer shrink-0"
                         required
                       />
                       <span className="text-xs text-slate-700 leading-snug">
@@ -687,7 +687,7 @@ export default function Login() {
                           to="/termos?modo=leitura"
                           target="_blank"
                           rel="noreferrer"
-                          className="font-bold text-[#0F4C5C] hover:underline inline-flex items-center"
+                          className="font-bold text-[#142857] hover:underline inline-flex items-center"
                           onClick={(e) => e.stopPropagation()}
                         >
                           Termos de Uso
@@ -697,7 +697,7 @@ export default function Login() {
                           to="/privacidade"
                           target="_blank"
                           rel="noreferrer"
-                          className="font-bold text-[#0F4C5C] hover:underline inline-flex items-center"
+                          className="font-bold text-[#142857] hover:underline inline-flex items-center"
                           onClick={(e) => e.stopPropagation()}
                         >
                           Política de Privacidade
@@ -713,14 +713,14 @@ export default function Login() {
                   <Button
                     type="submit"
                     disabled={submitting || authLoading}
-                    className="w-full h-12 bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-sm rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2 min-h-[48px]"
+                    className="w-full h-12 bg-[#142857] hover:bg-[#112146] text-white font-bold text-sm rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2 min-h-[48px]"
                   >
                     {submitting ? (
                       <span>Processando...</span>
                     ) : isBootstrapMode ? (
                       <>
                         <span>Criar Administrador & Acessar</span>
-                        <Sparkles className="w-4 h-4 text-[#FF8C42]" />
+                        <Sparkles className="w-4 h-4 text-[#FF9742]" />
                       </>
                     ) : (
                       <>
@@ -733,7 +733,7 @@ export default function Login() {
                   <Button
                     type="button"
                     onClick={handleIrParaOrcamento}
-                    className="w-full h-12 bg-[#F48024] hover:bg-[#E06F16] text-white font-black text-sm rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2 min-h-[48px] border-2 border-[#F48024] cursor-pointer"
+                    className="w-full h-12 bg-[#F48224] hover:bg-[#E07116] text-white font-black text-sm rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2 min-h-[48px] border-2 border-[#F48224] cursor-pointer"
                   >
                     <Calculator className="w-4 h-4 text-white" />
                     <span>Solicitar Orçamento</span>
@@ -750,10 +750,10 @@ export default function Login() {
                         setSuccessMessage(null)
                         setModoAuth('reenviar')
                       }}
-                      className="text-[11px] text-slate-500 hover:text-[#0F4C5C] transition-colors"
+                      className="text-[11px] text-slate-500 hover:text-[#142857] transition-colors"
                     >
                       Não recebeu a confirmação de cadastro?{' '}
-                      <span className="underline font-semibold text-[#0F4C5C]">Reenviar</span>
+                      <span className="underline font-semibold text-[#142857]">Reenviar</span>
                     </button>
                   </div>
                 )}
@@ -765,10 +765,10 @@ export default function Login() {
               <button
                 type="button"
                 onClick={rolarParaSolicitacao}
-                className="group inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-[#FF8C42]/10 text-slate-600 hover:text-[#FF8C42] text-[11px] font-bold transition-all border border-slate-200/70 hover:border-[#FF8C42]/40"
+                className="group inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-[#FF9742]/10 text-slate-600 hover:text-[#FF9742] text-[11px] font-bold transition-all border border-slate-200/70 hover:border-[#FF9742]/40"
               >
                 <span>Ainda não tem acesso? Role para ver</span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#FF8C42] animate-bounce" />
+                <ChevronDown className="w-3.5 h-3.5 text-[#FF9742] animate-bounce" />
               </button>
             </div>
 
@@ -779,8 +779,8 @@ export default function Login() {
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3 rounded-xl bg-amber-50/80 border border-amber-300/80 text-xs shadow-sm ring-1 ring-amber-200/50">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-8 h-8 rounded-lg bg-amber-100 text-[#0F4C5C] flex items-center justify-center shrink-0 shadow-xs">
-                    <UserPlus className="w-4 h-4 text-[#FF8C42]" />
+                  <div className="w-8 h-8 rounded-lg bg-amber-100 text-[#142857] flex items-center justify-center shrink-0 shadow-xs">
+                    <UserPlus className="w-4 h-4 text-[#FF9742]" />
                   </div>
                   <div className="min-w-0">
                     <span className="font-bold text-slate-900 block leading-tight">
@@ -797,7 +797,7 @@ export default function Login() {
                     type="button"
                     size="sm"
                     onClick={() => setModalSolicitarAcessoOpen(true)}
-                    className="w-full sm:w-auto h-9 sm:h-8 px-4 text-xs font-bold bg-[#FF8C42] hover:bg-[#E67831] text-white shadow-sm shrink-0 gap-1.5"
+                    className="w-full sm:w-auto h-9 sm:h-8 px-4 text-xs font-bold bg-[#FF9742] hover:bg-[#E68231] text-white shadow-sm shrink-0 gap-1.5"
                   >
                     <span>Solicitar Acesso</span>
                     <ArrowRight className="w-3 h-3" />
@@ -807,7 +807,7 @@ export default function Login() {
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 text-[11px] text-slate-600">
                 <div className="flex items-start gap-2">
-                  <User className="w-3.5 h-3.5 text-[#0F4C5C] shrink-0 mt-0.5" />
+                  <User className="w-3.5 h-3.5 text-[#142857] shrink-0 mt-0.5" />
                   <div>
                     <span className="font-semibold text-slate-800">Dúvidas cadastrais?</span> Fale
                     com o Plantão AltGruas.
@@ -815,14 +815,14 @@ export default function Login() {
                 </div>
                 <a
                   href="mailto:suporte@altgruas.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20Acesso%20-%20AltGruas%20Control"
-                  className="font-bold text-[#0F4C5C] hover:text-[#FF8C42] hover:underline self-start sm:self-auto pl-5 sm:pl-0"
+                  className="font-bold text-[#142857] hover:text-[#FF9742] hover:underline self-start sm:self-auto pl-5 sm:pl-0"
                 >
                   Fale com o suporte &rarr;
                 </a>
               </div>
 
               <div className="flex items-start gap-2 text-[11px] text-slate-500">
-                <Building2 className="w-3.5 h-3.5 text-[#0F4C5C] shrink-0 mt-0.5" />
+                <Building2 className="w-3.5 h-3.5 text-[#142857] shrink-0 mt-0.5" />
                 <span className="break-words">
                   Apoio à rastreabilidade de cada serviço, ART e relatório técnico por responsável
                   habilitado conforme NR-18/NR-35.

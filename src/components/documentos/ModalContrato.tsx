@@ -215,7 +215,7 @@ export function ModalContrato({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto bg-white p-6 rounded-2xl">
         <DialogHeader>
-          <DialogTitle className="text-xl font-black text-[#004A99] tracking-tight">
+          <DialogTitle className="text-xl font-black text-[#1D3A7C] tracking-tight">
             {contratoEditando ? 'Editar Contrato da Construtora' : 'Novo Contrato por Construtora'}
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
@@ -331,7 +331,7 @@ export function ModalContrato({
             </Label>
             <div
               onClick={() => fileContratoRef.current?.click()}
-              className="border-2 border-dashed border-slate-300 rounded-xl p-4 text-center cursor-pointer hover:border-[#004A99] bg-slate-50 transition-colors"
+              className="border-2 border-dashed border-slate-300 rounded-xl p-4 text-center cursor-pointer hover:border-[#1D3A7C] bg-slate-50 transition-colors"
             >
               <input
                 ref={fileContratoRef}
@@ -347,14 +347,14 @@ export function ModalContrato({
                 </div>
               ) : arquivoContratoUrl ? (
                 <div className="flex items-center justify-center gap-2 text-slate-700 font-bold text-xs">
-                  <FileCheck className="w-5 h-5 text-[#004A99] shrink-0" />
+                  <FileCheck className="w-5 h-5 text-[#1D3A7C] shrink-0" />
                   <span>
                     {arquivoContratoNome || 'Contrato assinado anexado'} (clique para substituir)
                   </span>
                 </div>
               ) : (
                 <div className="flex flex-col items-center justify-center gap-1 text-slate-600">
-                  <UploadCloud className="w-6 h-6 text-[#004A99]" />
+                  <UploadCloud className="w-6 h-6 text-[#1D3A7C]" />
                   <p className="text-xs font-bold">
                     Clique para selecionar o PDF do contrato assinado
                   </p>
@@ -382,7 +382,7 @@ export function ModalContrato({
                 variant="outline"
                 size="sm"
                 onClick={() => setModalNovoAditivoAberto(true)}
-                className="h-8 text-xs font-bold text-[#004A99] border-[#004A99]/30"
+                className="h-8 text-xs font-bold text-[#1D3A7C] border-[#1D3A7C]/30"
               >
                 <Plus className="w-3.5 h-3.5 mr-1" /> Novo Aditivo
               </Button>
@@ -412,7 +412,7 @@ export function ModalContrato({
                         href={adit.arquivoUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-[11px] font-bold text-[#004A99] hover:underline px-2"
+                        className="text-[11px] font-bold text-[#1D3A7C] hover:underline px-2"
                       >
                         Ver PDF
                       </a>
@@ -444,7 +444,7 @@ export function ModalContrato({
             <Button
               type="submit"
               disabled={salvando}
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs"
             >
               {salvando && <Loader2 className="w-4 h-4 mr-1.5 animate-spin" />}
               {contratoEditando ? 'Salvar Contrato' : 'Cadastrar Contrato'}
@@ -457,7 +457,7 @@ export function ModalContrato({
           <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl max-w-md w-full p-5 space-y-3 shadow-2xl border border-slate-200">
               <div className="flex items-center justify-between pb-2 border-b border-slate-100">
-                <h4 className="font-bold text-sm text-[#004A99]">Novo Termo Aditivo</h4>
+                <h4 className="font-bold text-sm text-[#1D3A7C]">Novo Termo Aditivo</h4>
                 <button
                   type="button"
                   onClick={() => setModalNovoAditivoAberto(false)}
@@ -492,7 +492,7 @@ export function ModalContrato({
 
                 <div
                   onClick={() => fileAditivoRef.current?.click()}
-                  className="border border-dashed border-slate-300 rounded-lg p-3 text-center cursor-pointer hover:border-[#004A99] bg-slate-50"
+                  className="border border-dashed border-slate-300 rounded-lg p-3 text-center cursor-pointer hover:border-[#1D3A7C] bg-slate-50"
                 >
                   <input
                     ref={fileAditivoRef}
@@ -530,7 +530,7 @@ export function ModalContrato({
                   size="sm"
                   disabled={salvandoAditivo}
                   onClick={handleAdicionarAditivo}
-                  className="bg-[#004A99] text-white font-bold text-xs"
+                  className="bg-[#1D3A7C] text-white font-bold text-xs"
                 >
                   {salvandoAditivo && <Loader2 className="w-3.5 h-3.5 mr-1 animate-spin" />}
                   Anexar Aditivo

@@ -94,14 +94,14 @@ export function ModalRedefinirSenha({ open, onOpenChange, usuario }: ModalRedefi
     >
       <DialogContent className="max-w-md">
         <DialogHeader>
-          <div className="w-12 h-12 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] flex items-center justify-center mb-2">
+          <div className="w-12 h-12 rounded-full bg-[#142857]/10 text-[#142857] flex items-center justify-center mb-2">
             <KeyRound className="w-6 h-6" />
           </div>
           <DialogTitle className="text-lg font-bold text-slate-900">Redefinir senha</DialogTitle>
           <DialogDescription className="text-xs text-slate-600 pt-1 leading-relaxed space-y-1">
             <span className="block font-semibold text-slate-800">
               Defina uma nova senha para{' '}
-              <strong className="text-[#0F4C5C]">{usuario?.nome || 'usuário'}</strong>
+              <strong className="text-[#142857]">{usuario?.nome || 'usuário'}</strong>
               {usuario?.email ? ` (${usuario.email})` : ''}.
             </span>
             <span className="block text-slate-600">
@@ -178,7 +178,7 @@ export function ModalRedefinirSenha({ open, onOpenChange, usuario }: ModalRedefi
             size="sm"
             onClick={handleSalvar}
             disabled={!podeSalvar}
-            className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold gap-1"
+            className="bg-[#142857] hover:bg-[#112146] text-white font-bold gap-1"
             title="Salvar a nova senha informada para este usuário"
           >
             <KeyRound className="w-3.5 h-3.5" />

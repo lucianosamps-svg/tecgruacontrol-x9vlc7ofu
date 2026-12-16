@@ -290,12 +290,12 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
       <CardHeader className="p-4 sm:p-5 pb-3 border-b border-slate-100 bg-gradient-to-r from-slate-50 via-white to-blue-50/20">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-[#004A99] text-white flex items-center justify-center shadow-sm shrink-0">
+            <div className="w-10 h-10 rounded-2xl bg-[#1D3A7C] text-white flex items-center justify-center shadow-sm shrink-0">
               <CalendarDays className="w-5 h-5 text-white" />
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <CardTitle className="text-base sm:text-lg font-black text-[#002B49] tracking-tight">
+                <CardTitle className="text-base sm:text-lg font-black text-[#0E1B3B] tracking-tight">
                   Minha Agenda de Atendimentos
                 </CardTitle>
                 <Badge
@@ -318,7 +318,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
               onClick={() => setModo('dia')}
               className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
                 modo === 'dia'
-                  ? 'bg-white text-[#004A99] shadow-sm'
+                  ? 'bg-white text-[#1D3A7C] shadow-sm'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -329,7 +329,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
               onClick={() => setModo('semana')}
               className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
                 modo === 'semana'
-                  ? 'bg-white text-[#004A99] shadow-sm'
+                  ? 'bg-white text-[#1D3A7C] shadow-sm'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -340,7 +340,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
               onClick={() => setModo('mes')}
               className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
                 modo === 'mes'
-                  ? 'bg-white text-[#004A99] shadow-sm'
+                  ? 'bg-white text-[#1D3A7C] shadow-sm'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -374,7 +374,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
               variant="ghost"
               size="sm"
               onClick={irParaHoje}
-              className="h-8 px-2.5 text-xs font-bold text-[#004A99] hover:bg-blue-50 rounded-xl"
+              className="h-8 px-2.5 text-xs font-bold text-[#1D3A7C] hover:bg-blue-50 rounded-xl"
             >
               Hoje
             </Button>
@@ -409,7 +409,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     asChild
                     size="sm"
                     variant="outline"
-                    className="text-xs font-bold text-[#004A99] border-slate-300 rounded-xl"
+                    className="text-xs font-bold text-[#1D3A7C] border-slate-300 rounded-xl"
                   >
                     <Link to="/atendimentos">Ver todos os atendimentos</Link>
                   </Button>
@@ -423,11 +423,11 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     <div
                       key={ag.id}
                       onClick={() => navigate(`/atendimentos/${ag.id}`)}
-                      className="p-3.5 sm:p-4 rounded-2xl bg-white border border-slate-200/90 hover:border-[#004A99] hover:shadow-md transition-all cursor-pointer group flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="p-3.5 sm:p-4 rounded-2xl bg-white border border-slate-200/90 hover:border-[#1D3A7C] hover:shadow-md transition-all cursor-pointer group flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div className="min-w-0 flex-1 space-y-1.5">
                         <div className="flex items-center gap-2 flex-wrap">
-                          <span className="font-mono text-xs font-black px-2 py-0.5 rounded-lg bg-blue-50 text-[#004A99] border border-blue-200">
+                          <span className="font-mono text-xs font-black px-2 py-0.5 rounded-lg bg-blue-50 text-[#1D3A7C] border border-blue-200">
                             {ag.horario || '08:30'}
                           </span>
                           <Badge className={`text-[10px] font-bold ${corStatus(ag.status)}`}>
@@ -448,14 +448,14 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                           <span className="text-[11px] text-slate-400 font-mono">{ag.codigo}</span>
                         </div>
 
-                        <h4 className="font-bold text-sm text-slate-900 group-hover:text-[#004A99] transition-colors truncate">
+                        <h4 className="font-bold text-sm text-slate-900 group-hover:text-[#1D3A7C] transition-colors truncate">
                           {ag.tipoServico || 'Atendimento Técnico em Campo'}
                         </h4>
 
                         <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
                           {ag.obraNome && (
                             <span className="flex items-center gap-1 truncate">
-                              <MapPin className="w-3.5 h-3.5 text-[#F48024] shrink-0" />
+                              <MapPin className="w-3.5 h-3.5 text-[#F48224] shrink-0" />
                               <strong className="text-slate-800">{ag.obraNome}</strong>
                               {ag.obraEndereco && (
                                 <span className="text-slate-500 hidden sm:inline">
@@ -522,7 +522,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                           className={`h-8 px-3 rounded-xl text-xs font-bold gap-1 ${
                             finalizado
                               ? 'border-slate-300 text-slate-700'
-                              : 'bg-[#F48024] hover:bg-[#E06F16] text-white'
+                              : 'bg-[#F48224] hover:bg-[#E07116] text-white'
                           }`}
                         >
                           <span>{finalizado ? 'Ver Relatório' : 'Abrir Atendimento'}</span>
@@ -554,7 +554,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     onClick={() => setDataReferencia(new Date(d.data))}
                     className={`p-2 rounded-2xl border text-center transition-all flex flex-col items-center gap-1 ${
                       isSelecionado
-                        ? 'bg-[#004A99] text-white border-[#004A99] shadow-sm'
+                        ? 'bg-[#1D3A7C] text-white border-[#1D3A7C] shadow-sm'
                         : isHoje
                           ? 'bg-blue-50/70 border-blue-300 text-blue-950 font-bold'
                           : 'bg-white border-slate-200/80 hover:bg-slate-50 text-slate-700'
@@ -567,7 +567,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     {itens.length > 0 ? (
                       <span
                         className={`text-[9px] px-1.5 py-0.2 rounded-full font-black ${
-                          isSelecionado ? 'bg-white/20 text-white' : 'bg-[#F48024] text-white'
+                          isSelecionado ? 'bg-white/20 text-white' : 'bg-[#F48224] text-white'
                         }`}
                       >
                         {itens.length}
@@ -600,11 +600,11 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     <div
                       key={ag.id}
                       onClick={() => navigate(`/atendimentos/${ag.id}`)}
-                      className="p-3 rounded-2xl bg-white border border-slate-200 hover:border-[#004A99] hover:shadow-sm transition-all cursor-pointer flex items-center justify-between gap-3 text-xs"
+                      className="p-3 rounded-2xl bg-white border border-slate-200 hover:border-[#1D3A7C] hover:shadow-sm transition-all cursor-pointer flex items-center justify-between gap-3 text-xs"
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="font-mono font-bold text-[#004A99]">
+                          <span className="font-mono font-bold text-[#1D3A7C]">
                             {ag.horario || '08:30'}
                           </span>
                           <span className="font-bold text-slate-900 truncate">
@@ -647,7 +647,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                             </DropdownMenuContent>
                           </DropdownMenu>
                         )}
-                        <span className="text-[11px] font-bold text-[#F48024] shrink-0">
+                        <span className="text-[11px] font-bold text-[#F48224] shrink-0">
                           Abrir &rarr;
                         </span>
                       </div>
@@ -689,7 +689,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     }}
                     className={`min-h-[56px] sm:min-h-[68px] p-1.5 rounded-xl border text-left transition-all flex flex-col justify-between ${
                       isSelecionado
-                        ? 'bg-[#004A99] text-white border-[#004A99] shadow-sm'
+                        ? 'bg-[#1D3A7C] text-white border-[#1D3A7C] shadow-sm'
                         : isHoje
                           ? 'bg-blue-50/80 border-blue-400 text-blue-950 font-bold'
                           : cell.mesAtual
@@ -705,7 +705,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                           className={`text-[9px] px-1 py-0.5 rounded font-bold truncate text-center ${
                             isSelecionado
                               ? 'bg-white/20 text-white'
-                              : 'bg-orange-100 text-[#EA6A1E]'
+                              : 'bg-orange-100 text-[#EA7A1E]'
                           }`}
                         >
                           {itens.length} {itens.length === 1 ? 'sv' : 'svs'}
@@ -740,7 +740,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5">
-                          <span className="font-mono font-bold text-[#004A99]">{ag.horario}</span>
+                          <span className="font-mono font-bold text-[#1D3A7C]">{ag.horario}</span>
                           <span className="font-bold text-slate-900 truncate">
                             {ag.tipoServico}
                           </span>
@@ -781,7 +781,7 @@ export function CalendarioAgendaTecnico({ tecnicoId }: { tecnicoId?: string }) {
                             </DropdownMenuContent>
                           </DropdownMenu>
                         )}
-                        <span className="text-[11px] font-bold text-[#F48024]">Abrir &rarr;</span>
+                        <span className="text-[11px] font-bold text-[#F48224]">Abrir &rarr;</span>
                       </div>
                     </div>
                   ))}

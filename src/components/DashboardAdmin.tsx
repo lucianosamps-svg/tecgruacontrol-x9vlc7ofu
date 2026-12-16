@@ -185,12 +185,12 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
   return (
     <div className="space-y-8 animate-fade-in">
       {/* CABEÇALHO DO DASHBOARD ADMIN */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 bg-gradient-to-r from-[#002B49] via-[#003D7A] to-[#004A99] p-6 sm:p-8 rounded-3xl text-white shadow-xl relative overflow-hidden">
-        <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48024]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 bg-gradient-to-r from-[#0E1B3B] via-[#172E63] to-[#1D3A7C] p-6 sm:p-8 rounded-3xl text-white shadow-xl relative overflow-hidden">
+        <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48224]/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 space-y-2">
           <div className="flex items-center gap-2">
-            <Badge className="bg-[#F48024] text-white hover:bg-[#F48024] border-none font-bold text-xs uppercase tracking-wider px-2.5 py-0.5">
+            <Badge className="bg-[#F48224] text-white hover:bg-[#F48224] border-none font-bold text-xs uppercase tracking-wider px-2.5 py-0.5">
               Painel do Administrador
             </Badge>
             <span className="text-xs text-white/80">AltGruas Control · Gestão Central</span>
@@ -208,7 +208,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
         <div className="relative z-10 flex flex-wrap items-center gap-2">
           <Button
             onClick={() => (onAbrirCadastro ? onAbrirCadastro() : navigate('/cadastros'))}
-            className="bg-[#F48024] hover:bg-[#E06F16] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md gap-2"
+            className="bg-[#F48224] hover:bg-[#E07116] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md gap-2"
           >
             <PlusCircle className="w-4 h-4" />
             <span>Central de Cadastros</span>
@@ -234,7 +234,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
           onClick={() => setCategoriaFiltro('todas')}
           className={`p-5 rounded-2xl bg-white border cursor-pointer transition-all shadow-sm ${
             categoriaFiltro === 'todas'
-              ? 'ring-2 ring-[#004A99] border-[#004A99]'
+              ? 'ring-2 ring-[#1D3A7C] border-[#1D3A7C]'
               : 'border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -242,7 +242,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
               Total de Clientes
             </span>
-            <div className="w-8 h-8 rounded-lg bg-[#004A99]/10 text-[#004A99] flex items-center justify-center font-bold">
+            <div className="w-8 h-8 rounded-lg bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center font-bold">
               <Building2 className="w-4 h-4" />
             </div>
           </div>
@@ -257,7 +257,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
           }
           className={`p-5 rounded-2xl bg-white border cursor-pointer transition-all shadow-sm ${
             categoriaFiltro === 'construtora'
-              ? 'ring-2 ring-[#004A99] border-[#004A99]'
+              ? 'ring-2 ring-[#1D3A7C] border-[#1D3A7C]'
               : 'border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -265,11 +265,11 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
               Construtoras
             </span>
-            <div className="w-8 h-8 rounded-lg bg-[#004A99]/10 text-[#004A99] flex items-center justify-center font-bold">
+            <div className="w-8 h-8 rounded-lg bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center font-bold">
               <Building className="w-4 h-4" />
             </div>
           </div>
-          <div className="text-3xl font-black text-[#004A99] mt-2">{construtoras.length}</div>
+          <div className="text-3xl font-black text-[#1D3A7C] mt-2">{construtoras.length}</div>
           <p className="text-[11px] text-slate-500 mt-1">Titulares de obras e canteiros</p>
         </div>
 
@@ -278,7 +278,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
           onClick={() => setCategoriaFiltro(categoriaFiltro === 'locadora' ? 'todas' : 'locadora')}
           className={`p-5 rounded-2xl bg-white border cursor-pointer transition-all shadow-sm ${
             categoriaFiltro === 'locadora'
-              ? 'ring-2 ring-[#F48024] border-[#F48024]'
+              ? 'ring-2 ring-[#F48224] border-[#F48224]'
               : 'border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -286,11 +286,11 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
               Locadoras
             </span>
-            <div className="w-8 h-8 rounded-lg bg-[#F48024]/10 text-[#F48024] flex items-center justify-center font-bold">
+            <div className="w-8 h-8 rounded-lg bg-[#F48224]/10 text-[#F48224] flex items-center justify-center font-bold">
               <Truck className="w-4 h-4" />
             </div>
           </div>
-          <div className="text-3xl font-black text-[#F48024] mt-2">{locadoras.length}</div>
+          <div className="text-3xl font-black text-[#F48224] mt-2">{locadoras.length}</div>
           <p className="text-[11px] text-slate-500 mt-1">Proprietárias de frotas e maquinários</p>
         </div>
 
@@ -351,7 +351,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
               className="border-slate-300 text-slate-700 hover:bg-white text-xs h-9 rounded-xl font-bold self-start sm:self-auto"
             >
               <Link to="/termos?modo=leitura">
-                <Info className="w-3.5 h-3.5 mr-1 text-[#F48024]" />
+                <Info className="w-3.5 h-3.5 mr-1 text-[#F48224]" />
                 <span>Ver Política de Preços</span>
               </Link>
             </Button>
@@ -366,7 +366,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Clientes Base / NeRo
               </span>
-              <div className="text-2xl font-black text-[#004A99]">
+              <div className="text-2xl font-black text-[#1D3A7C]">
                 {metricasFaturamento.clientesBaseNeroGratis}
               </div>
               <p className="text-[11px] text-slate-500">
@@ -379,7 +379,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Clientes Pagantes Estimados
               </span>
-              <div className="text-2xl font-black text-[#F48024]">
+              <div className="text-2xl font-black text-[#F48224]">
                 {metricasFaturamento.clientesPagantes}
               </div>
               <p className="text-[11px] text-slate-500">
@@ -448,8 +448,8 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
               </div>
               <div className="p-2.5 rounded-xl bg-blue-50 border border-blue-200">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-[#004A99] block">Whitelabel</span>
-                  <Badge className="bg-[#F48024] text-white text-[9px] px-1 py-0 h-4">
+                  <span className="font-bold text-[#1D3A7C] block">Whitelabel</span>
+                  <Badge className="bg-[#F48224] text-white text-[9px] px-1 py-0 h-4">
                     Marca Completa
                   </Badge>
                 </div>
@@ -466,9 +466,9 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
               </p>
               <Link
                 to="/whitelabel"
-                className="text-xs font-bold text-[#004A99] hover:text-[#002B49] flex items-center gap-1 shrink-0"
+                className="text-xs font-bold text-[#1D3A7C] hover:text-[#0E1B3B] flex items-center gap-1 shrink-0"
               >
-                <Sparkles className="w-3.5 h-3.5 text-[#F48024]" />
+                <Sparkles className="w-3.5 h-3.5 text-[#F48224]" />
                 <span>Gerenciar Assinantes Whitelabel &rarr;</span>
               </Link>
             </div>
@@ -484,7 +484,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h2 className="text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
-              <Building2 className="w-5 h-5 text-[#004A99]" />
+              <Building2 className="w-5 h-5 text-[#1D3A7C]" />
               Quem são os Clientes ({clientesFiltrados.length})
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
@@ -510,7 +510,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             variant={categoriaFiltro === 'todas' ? 'default' : 'outline'}
             onClick={() => setCategoriaFiltro('todas')}
             className={`text-xs h-8 rounded-lg ${
-              categoriaFiltro === 'todas' ? 'bg-[#004A99] text-white' : ''
+              categoriaFiltro === 'todas' ? 'bg-[#1D3A7C] text-white' : ''
             }`}
           >
             Todos ({clientes.length})
@@ -520,7 +520,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             variant={categoriaFiltro === 'construtora' ? 'default' : 'outline'}
             onClick={() => setCategoriaFiltro('construtora')}
             className={`text-xs h-8 rounded-lg ${
-              categoriaFiltro === 'construtora' ? 'bg-[#004A99] text-white' : ''
+              categoriaFiltro === 'construtora' ? 'bg-[#1D3A7C] text-white' : ''
             }`}
           >
             Construtoras ({construtoras.length})
@@ -530,7 +530,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             variant={categoriaFiltro === 'locadora' ? 'default' : 'outline'}
             onClick={() => setCategoriaFiltro('locadora')}
             className={`text-xs h-8 rounded-lg ${
-              categoriaFiltro === 'locadora' ? 'bg-[#F48024] text-white' : ''
+              categoriaFiltro === 'locadora' ? 'bg-[#F48224] text-white' : ''
             }`}
           >
             Locadoras ({locadoras.length})
@@ -588,11 +588,11 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
                       </td>
                       <td className="py-3 px-3">
                         {cli.tipo === 'construtora' ? (
-                          <Badge className="bg-[#004A99] text-white border-none text-[10px] font-bold">
+                          <Badge className="bg-[#1D3A7C] text-white border-none text-[10px] font-bold">
                             CONSTRUTORA
                           </Badge>
                         ) : cli.tipo === 'locadora' ? (
-                          <Badge className="bg-[#F48024] text-white border-none text-[10px] font-bold">
+                          <Badge className="bg-[#F48224] text-white border-none text-[10px] font-bold">
                             LOCADORA
                           </Badge>
                         ) : (
@@ -608,7 +608,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
                         {cli.representanteLegal || 'Não informado'}
                       </td>
                       <td className="py-3 px-3 text-center font-bold text-slate-800">{qtdObras}</td>
-                      <td className="py-3 px-3 text-center font-bold text-[#004A99]">{qtdEquip}</td>
+                      <td className="py-3 px-3 text-center font-bold text-[#1D3A7C]">{qtdEquip}</td>
                       <td className="py-3 px-3">
                         {cli.clienteBase || cli.clienteNero ? (
                           <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
@@ -626,7 +626,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
                           asChild
                           variant="ghost"
                           size="sm"
-                          className="text-xs font-bold text-[#004A99] hover:bg-blue-50 h-7 px-2"
+                          className="text-xs font-bold text-[#1D3A7C] hover:bg-blue-50 h-7 px-2"
                         >
                           <Link to="/clientes">
                             <span>Ver</span>

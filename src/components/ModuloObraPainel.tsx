@@ -251,7 +251,7 @@ export function ModuloObraPainel({
               onClick={handleSalvar}
               disabled={salvando}
               size="sm"
-              className="h-9 text-xs rounded-xl bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold px-4"
+              className="h-9 text-xs rounded-xl bg-[#142857] hover:bg-[#112146] text-white font-bold px-4"
             >
               {salvando ? (
                 <>
@@ -308,7 +308,7 @@ export function ModuloObraPainel({
           <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wide flex items-center gap-1">
             <CalendarClock className="w-3 h-3" /> Projeção de término
           </span>
-          <div className="text-xl font-black mt-1 text-[#0F4C5C]">
+          <div className="text-xl font-black mt-1 text-[#142857]">
             {resumo.projecaoUltimaAscensao ? formatar(resumo.projecaoUltimaAscensao) : '—'}
           </div>
           <p className="text-[10px] text-slate-400 mt-1">
@@ -350,7 +350,7 @@ export function ModuloObraPainel({
       <div className="bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
         <div className="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between gap-2">
           <div>
-            <h4 className="text-sm font-bold text-[#0F4C5C]">Ascensões desta obra</h4>
+            <h4 className="text-sm font-bold text-[#142857]">Ascensões desta obra</h4>
             <p className="text-[11px] text-slate-500">
               {resumo.ascensoesExecutadas} executada{resumo.ascensoesExecutadas === 1 ? '' : 's'} de{' '}
               {resumo.ascensoesPrevistas} prevista{resumo.ascensoesPrevistas === 1 ? '' : 's'}

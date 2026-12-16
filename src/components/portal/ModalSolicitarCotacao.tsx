@@ -182,7 +182,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               Área Comercial · Consulta Consultiva
             </Badge>
           </div>
-          <DialogTitle className="text-xl text-[#0D3B45]">
+          <DialogTitle className="text-xl text-[#101F42]">
             Solicitar Cotação de Equipamentos
           </DialogTitle>
           <DialogDescription className="text-sm text-slate-600">
@@ -197,7 +197,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               <CheckCircle2 className="w-9 h-9" />
             </div>
             <div>
-              <h3 className="text-lg font-bold text-[#0D3B45]">Cotação Registrada com Sucesso!</h3>
+              <h3 className="text-lg font-bold text-[#101F42]">Cotação Registrada com Sucesso!</h3>
               <p className="text-sm text-slate-600 max-w-md mx-auto mt-2 leading-relaxed">
                 Sua solicitação foi encaminhada diretamente para o{' '}
                 <strong>Plantão de Atendimento AltGruas</strong>. Nossa equipe comercial retornará o
@@ -211,12 +211,12 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
                 <span className="font-medium text-slate-700">{CONTATO_FIXO_ALTGRUAS.nome}</span>
               </p>
               <p className="flex items-center gap-2 text-slate-600">
-                <Phone className="w-3.5 h-3.5 text-[#0D3B45]" />{' '}
+                <Phone className="w-3.5 h-3.5 text-[#101F42]" />{' '}
                 {CONTATO_FIXO_ALTGRUAS.telefoneFormatado} ·{' '}
                 {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
               </p>
               <p className="flex items-center gap-2 text-slate-600">
-                <Mail className="w-3.5 h-3.5 text-[#0D3B45]" /> {CONTATO_FIXO_ALTGRUAS.email}
+                <Mail className="w-3.5 h-3.5 text-[#101F42]" /> {CONTATO_FIXO_ALTGRUAS.email}
               </p>
             </div>
 
@@ -224,7 +224,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               <Button
                 type="button"
                 onClick={handleClose}
-                className="bg-[#0D3B45] hover:bg-[#0D3B45]/90 text-white min-w-[140px]"
+                className="bg-[#101F42] hover:bg-[#101F42]/90 text-white min-w-[140px]"
               >
                 Concluir
               </Button>
@@ -234,7 +234,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
           <form onSubmit={handleSubmit} className="space-y-4 pt-1">
             {/* Informações da Construtora (pré-preenchidas) */}
             <div className="bg-slate-50 border border-slate-200 rounded-lg p-3 text-sm">
-              <div className="flex items-center gap-2 text-[#0D3B45] font-semibold text-xs uppercase tracking-wide">
+              <div className="flex items-center gap-2 text-[#101F42] font-semibold text-xs uppercase tracking-wide">
                 <Building2 className="w-3.5 h-3.5" />
                 Construtora Solicitante
               </div>
@@ -290,7 +290,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
             {/* Equipamento de Interesse */}
             <div className="space-y-2">
               <Label className="text-xs font-semibold text-slate-700 flex items-center gap-1.5">
-                <Truck className="w-3.5 h-3.5 text-[#0D3B45]" />
+                <Truck className="w-3.5 h-3.5 text-[#101F42]" />
                 Equipamento de Interesse *
               </Label>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -365,7 +365,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
                 <Button
                   type="submit"
                   disabled={loading}
-                  className="bg-[#0D3B45] hover:bg-[#0D3B45]/90 text-white w-full sm:w-auto flex items-center justify-center gap-2 shadow-sm"
+                  className="bg-[#101F42] hover:bg-[#101F42]/90 text-white w-full sm:w-auto flex items-center justify-center gap-2 shadow-sm"
                 >
                   {loading ? (
                     <>

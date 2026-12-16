@@ -126,18 +126,18 @@ export default function Termos() {
     : null
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] text-[#1D2A32] font-sans antialiased flex flex-col justify-between selection:bg-[#FF8C42]/20">
+    <div className="min-h-screen bg-[#ABBCE3] text-[#15203A] font-sans antialiased flex flex-col justify-between selection:bg-[#FF9742]/20">
       {/* CABEÇALHO FIXO SUPERIOR */}
-      <header className="sticky top-0 z-30 bg-[#0F4C5C] text-white shadow-md border-b border-[#0F4C5C]/80">
+      <header className="sticky top-0 z-30 bg-[#142857] text-white shadow-md border-b border-[#142857]/80">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-[#FF8C42] flex items-center justify-center text-white shadow-md shadow-[#FF8C42]/30 shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#FF9742] flex items-center justify-center text-white shadow-md shadow-[#FF9742]/30 shrink-0">
               <ShieldCheck className="w-6 h-6 stroke-[2.2]" />
             </div>
             <div className="truncate">
               <div className="flex items-baseline gap-1.5">
                 <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
-                <span className="text-[10px] uppercase tracking-widest text-[#FF8C42] font-bold">
+                <span className="text-[10px] uppercase tracking-widest text-[#FF9742] font-bold">
                   Control
                 </span>
               </div>
@@ -181,7 +181,7 @@ export default function Termos() {
         {!isModoLeitura && (
           <div className="rounded-2xl bg-amber-50 border border-amber-200/90 p-4 md:p-5 shadow-sm flex items-start gap-3.5">
             <div className="w-9 h-9 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center shrink-0 mt-0.5">
-              <Lock className="w-5 h-5 text-[#FF8C42]" />
+              <Lock className="w-5 h-5 text-[#FF9742]" />
             </div>
             <div className="space-y-1 text-xs">
               <h3 className="font-bold text-amber-950 text-sm">
@@ -256,7 +256,7 @@ export default function Termos() {
           {/* TOPO DO DOCUMENTO */}
           <div className="border-b border-slate-200 pb-6 space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0F4C5C]/10 text-[#0F4C5C] font-bold">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#142857]/10 text-[#142857] font-bold">
                 <FileText className="w-3.5 h-3.5" />
                 Versão {VERSAO_TERMOS_ATUAL}
               </span>
@@ -278,9 +278,9 @@ export default function Termos() {
                 variant="outline"
                 size="sm"
                 onClick={() => setModalPoliticaOpen(true)}
-                className="border-[#0F4C5C]/30 text-[#0F4C5C] hover:bg-[#0F4C5C]/10 text-xs font-bold shrink-0 self-start sm:self-auto gap-1.5"
+                className="border-[#142857]/30 text-[#142857] hover:bg-[#142857]/10 text-xs font-bold shrink-0 self-start sm:self-auto gap-1.5"
               >
-                <FileText className="w-3.5 h-3.5 text-[#FF8C42]" />
+                <FileText className="w-3.5 h-3.5 text-[#FF9742]" />
                 Ver Política Integral
               </Button>
             </div>
@@ -290,7 +290,7 @@ export default function Termos() {
           <div className="rounded-2xl bg-amber-50/90 border border-amber-300 p-5 shadow-sm space-y-3">
             <div className="flex items-center justify-between gap-2">
               <span className="text-[11px] font-bold text-amber-900 uppercase tracking-wider flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-[#FF8C42]" />
+                <ShieldCheck className="w-4 h-4 text-[#FF9742]" />
                 Política de Uso do AltGruas Control — Seção 11
               </span>
               <Badge className="bg-amber-200 text-amber-900 border-amber-300 text-[10px] font-bold">
@@ -305,7 +305,7 @@ export default function Termos() {
               <button
                 type="button"
                 onClick={() => setModalPoliticaOpen(true)}
-                className="font-bold text-[#0F4C5C] hover:underline"
+                className="font-bold text-[#142857] hover:underline"
               >
                 Abrir documento integral &rarr;
               </button>
@@ -319,8 +319,8 @@ export default function Termos() {
           <div className="space-y-7">
             {SECOES_TERMOS_USO.map((secao) => (
               <section key={secao.numero} className="space-y-2.5">
-                <h2 className="text-sm sm:text-base font-bold text-[#0F4C5C] flex items-baseline gap-2">
-                  <span className="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-[#0F4C5C]/10 text-[#0F4C5C] text-xs font-black shrink-0">
+                <h2 className="text-sm sm:text-base font-bold text-[#142857] flex items-baseline gap-2">
+                  <span className="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-[#142857]/10 text-[#142857] text-xs font-black shrink-0">
                     {secao.numero}
                   </span>
                   <span>{secao.titulo}</span>
@@ -332,7 +332,7 @@ export default function Termos() {
                   ))}
 
                   {secao.destaque && (
-                    <div className="mt-2 p-3 rounded-xl bg-slate-50 border-l-4 border-[#FF8C42] text-xs font-semibold text-slate-800">
+                    <div className="mt-2 p-3 rounded-xl bg-slate-50 border-l-4 border-[#FF9742] text-xs font-semibold text-slate-800">
                       {secao.destaque}
                     </div>
                   )}
@@ -345,7 +345,7 @@ export default function Termos() {
           <div className="border-t border-slate-200 pt-6 space-y-3">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed space-y-2">
               <p className="font-bold text-slate-800 flex items-center gap-1.5">
-                <Info className="w-4 h-4 text-[#0F4C5C]" />
+                <Info className="w-4 h-4 text-[#142857]" />
                 Declaração de Ciência e Aceite Eletrônico
               </p>
               <p>
@@ -382,7 +382,7 @@ export default function Termos() {
             {isModoLeitura ? (
               <Button
                 asChild
-                className="w-full sm:w-auto bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md"
+                className="w-full sm:w-auto bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md"
               >
                 <Link to={session ? '/' : '/login'}>
                   <span>{session ? 'Prosseguir ao App' : 'Ir para o Login'}</span>
@@ -402,7 +402,7 @@ export default function Termos() {
                 <Button
                   onClick={handleAceitar}
                   disabled={aceitando}
-                  className="flex-1 sm:flex-none bg-[#FF8C42] hover:bg-[#E6782E] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2"
+                  className="flex-1 sm:flex-none bg-[#FF9742] hover:bg-[#E6812E] text-white font-bold text-xs h-11 px-6 rounded-xl shadow-md transition-all hover:shadow-lg flex items-center justify-center gap-2"
                 >
                   {aceitando ? (
                     <>

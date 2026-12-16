@@ -53,12 +53,12 @@ export default function AjudaFaq() {
 
   return (
     <div className="space-y-6 max-w-4xl mx-auto">
-      {/* Banner Principal com Identidade AltGruas: Azul #004A99 e Laranja #F48024 */}
-      <div className="bg-[#004A99] text-white rounded-3xl p-6 md:p-8 shadow-xl relative overflow-hidden">
+      {/* Banner Principal com Identidade AltGruas: Azul #1D3A7C e Laranja #F48224 */}
+      <div className="bg-[#1D3A7C] text-white rounded-3xl p-6 md:p-8 shadow-xl relative overflow-hidden">
         <div className="absolute right-0 top-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none" />
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 bg-[#F48024] text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            <div className="inline-flex items-center gap-2 bg-[#F48224] text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
               <HelpCircle className="w-3.5 h-3.5" />
               <span>
                 {isAdmin
@@ -81,7 +81,7 @@ export default function AjudaFaq() {
                 className="bg-white/15 hover:bg-white/25 text-white border border-white/30 font-bold text-xs h-11 px-4 rounded-xl shadow-md flex items-center gap-2 transition-colors"
               >
                 <Link to="/apresentacao-comercial">
-                  <FileSpreadsheet className="w-4 h-4 text-[#F48024]" />
+                  <FileSpreadsheet className="w-4 h-4 text-[#F48224]" />
                   <span>Apresentação Comercial (PDF)</span>
                 </Link>
               </Button>
@@ -90,7 +90,7 @@ export default function AjudaFaq() {
             <Button
               type="button"
               onClick={() => abrirTutorial()}
-              className="bg-[#F48024] hover:bg-[#DD5D12] text-white font-bold text-xs h-11 px-5 rounded-xl shadow-lg flex items-center gap-2"
+              className="bg-[#F48224] hover:bg-[#DD6D12] text-white font-bold text-xs h-11 px-5 rounded-xl shadow-lg flex items-center gap-2"
             >
               <BookOpen className="w-4 h-4" />
               <span>Ver Tutorial do Meu Perfil</span>
@@ -104,8 +104,8 @@ export default function AjudaFaq() {
         <CardHeader className="bg-slate-50/80 border-b border-slate-200/80 p-5 md:p-6">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-xl bg-[#004A99]/10 text-[#004A99] flex items-center justify-center font-bold">
-                <HelpCircle className="w-4 h-4 text-[#004A99]" />
+              <div className="w-8 h-8 rounded-xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center font-bold">
+                <HelpCircle className="w-4 h-4 text-[#1D3A7C]" />
               </div>
               <div>
                 <CardTitle className="text-base font-black text-[#1A1A1A] uppercase">
@@ -116,7 +116,7 @@ export default function AjudaFaq() {
                 </CardDescription>
               </div>
             </div>
-            <span className="text-[11px] font-bold text-[#004A99] bg-[#004A99]/10 px-2.5 py-1 rounded-full">
+            <span className="text-[11px] font-bold text-[#1D3A7C] bg-[#1D3A7C]/10 px-2.5 py-1 rounded-full">
               {faqsParaExibir.length} tópico{faqsParaExibir.length > 1 ? 's' : ''} essencial
               {faqsParaExibir.length > 1 ? 'is' : ''}
             </span>
@@ -129,11 +129,11 @@ export default function AjudaFaq() {
               <AccordionItem
                 key={faq.numero}
                 value={`item-${faq.numero}`}
-                className="border border-slate-200 rounded-2xl px-4 py-1 data-[state=open]:border-[#004A99] data-[state=open]:bg-slate-50/50 transition-colors"
+                className="border border-slate-200 rounded-2xl px-4 py-1 data-[state=open]:border-[#1D3A7C] data-[state=open]:bg-slate-50/50 transition-colors"
               >
-                <AccordionTrigger className="hover:no-underline py-3 text-left font-bold text-sm text-[#1A1A1A] hover:text-[#004A99]">
+                <AccordionTrigger className="hover:no-underline py-3 text-left font-bold text-sm text-[#1A1A1A] hover:text-[#1D3A7C]">
                   <div className="flex items-center gap-3">
-                    <span className="w-6 h-6 rounded-full bg-[#004A99] text-white text-xs font-black flex items-center justify-center shrink-0">
+                    <span className="w-6 h-6 rounded-full bg-[#1D3A7C] text-white text-xs font-black flex items-center justify-center shrink-0">
                       {faq.numero}
                     </span>
                     <span>{faq.pergunta}</span>
@@ -156,7 +156,7 @@ export default function AjudaFaq() {
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div>
               <h3 className="text-sm font-black uppercase text-[#1A1A1A] flex items-center gap-2">
-                <Shield className="w-4 h-4 text-[#004A99]" />
+                <Shield className="w-4 h-4 text-[#1D3A7C]" />
                 <span>Tutoriais por Perfil (Simulação & Treinamento)</span>
               </h3>
               <p className="text-xs text-slate-500 mt-0.5">
@@ -175,7 +175,7 @@ export default function AjudaFaq() {
                   onClick={() => abrirTutorial(p.id)}
                   className={`p-3.5 rounded-2xl text-left border transition-all flex flex-col justify-between group ${
                     isAtivo
-                      ? 'border-[#004A99] bg-[#004A99]/5 shadow-sm'
+                      ? 'border-[#1D3A7C] bg-[#1D3A7C]/5 shadow-sm'
                       : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50'
                   }`}
                 >
@@ -185,17 +185,17 @@ export default function AjudaFaq() {
                         #{p.numero} • {p.lado === 'altgruas' ? 'AltGruas' : 'Cliente'}
                       </span>
                       {isAtivo && (
-                        <span className="text-[9px] font-extrabold uppercase bg-[#004A99] text-white px-1.5 py-0.2 rounded-full">
+                        <span className="text-[9px] font-extrabold uppercase bg-[#1D3A7C] text-white px-1.5 py-0.2 rounded-full">
                           Ativo
                         </span>
                       )}
                     </div>
-                    <p className="font-bold text-xs text-[#1A1A1A] group-hover:text-[#004A99] line-clamp-1">
+                    <p className="font-bold text-xs text-[#1A1A1A] group-hover:text-[#1D3A7C] line-clamp-1">
                       {p.nome}
                     </p>
                   </div>
 
-                  <div className="mt-3 flex items-center justify-between text-[11px] font-semibold text-[#F48024]">
+                  <div className="mt-3 flex items-center justify-between text-[11px] font-semibold text-[#F48224]">
                     <span>Abrir tutorial</span>
                     <ChevronRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                   </div>

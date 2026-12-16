@@ -20,18 +20,18 @@ import { APP_VERSION } from '@/config/version'
 
 export default function Lgpd() {
   return (
-    <div className="min-h-screen bg-[#F5F7FA] text-[#1D2A32] font-sans antialiased flex flex-col justify-between selection:bg-[#FF8C42]/20">
+    <div className="min-h-screen bg-[#ABBCE3] text-[#15203A] font-sans antialiased flex flex-col justify-between selection:bg-[#FF9742]/20">
       {/* Topo */}
-      <header className="sticky top-0 z-30 bg-[#004A99] text-white shadow-md">
+      <header className="sticky top-0 z-30 bg-[#1D3A7C] text-white shadow-md">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#F48024] flex items-center justify-center text-white shadow-md shadow-[#F48024]/30">
+            <div className="w-10 h-10 rounded-xl bg-[#F48224] flex items-center justify-center text-white shadow-md shadow-[#F48224]/30">
               <Scale className="w-6 h-6 stroke-[2.2]" />
             </div>
             <div>
               <div className="flex items-baseline gap-1.5">
                 <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
-                <span className="text-[10px] uppercase tracking-widest text-[#F48024] font-bold">
+                <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                   Control
                 </span>
               </div>
@@ -59,7 +59,7 @@ export default function Lgpd() {
         <article className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 md:p-10 space-y-7">
           <div className="border-b border-slate-200 pb-5">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#004A99]/10 text-[#004A99] font-bold text-xs">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#1D3A7C]/10 text-[#1D3A7C] font-bold text-xs">
                 <FileCheck className="w-3.5 h-3.5" />
                 Governança e Proteção de Dados
               </span>
@@ -78,7 +78,7 @@ export default function Lgpd() {
           <div className="space-y-6 text-xs sm:text-sm text-slate-700 leading-relaxed">
             {/* Seção 1 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 1. Papel da AltGruas no Tratamento de Dados
               </h2>
               <p>
@@ -103,7 +103,7 @@ export default function Lgpd() {
 
             {/* Seção 2 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 2. Bases Legais Aplicáveis (Art. 7º da LGPD)
               </h2>
               <p>
@@ -137,7 +137,7 @@ export default function Lgpd() {
 
             {/* Seção 3 */}
             <section className="space-y-3">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 3. Direitos Assegurados ao Titular (Art. 18 da LGPD)
               </h2>
               <p>
@@ -205,7 +205,7 @@ export default function Lgpd() {
 
             {/* Seção 4 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 4. Como Exercer seus Direitos e Prazos de Resposta
               </h2>
               <p>
@@ -215,7 +215,7 @@ export default function Lgpd() {
               </p>
               <div className="p-3.5 rounded-2xl bg-amber-50 border border-amber-200/80 space-y-1.5 text-xs text-amber-950">
                 <div className="flex items-center gap-2 font-bold">
-                  <Clock className="w-4 h-4 text-[#F48024]" />
+                  <Clock className="w-4 h-4 text-[#F48224]" />
                   <span>Prazos de Atendimento</span>
                 </div>
                 <p className="leading-relaxed">
@@ -237,7 +237,7 @@ export default function Lgpd() {
 
             {/* Seção 5 */}
             <section className="space-y-3 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200">
-              <h2 className="text-sm sm:text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-sm sm:text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 5. Canal Oficial do Responsável pelo Tratamento (Encarregado / DPO)
               </h2>
               <p className="text-xs text-slate-700 leading-relaxed">
@@ -248,12 +248,12 @@ export default function Lgpd() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs text-slate-800">
                 <div className="flex items-start gap-2.5 p-3 rounded-xl bg-white border border-slate-200">
-                  <Mail className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                  <Mail className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold block text-slate-900">E-mail de Contato LGPD</span>
                     <a
                       href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}`}
-                      className="text-[#004A99] hover:underline font-medium break-all"
+                      className="text-[#1D3A7C] hover:underline font-medium break-all"
                     >
                       {CONTATO_FIXO_ALTGRUAS.email}
                     </a>
@@ -261,7 +261,7 @@ export default function Lgpd() {
                 </div>
 
                 <div className="flex items-start gap-2.5 p-3 rounded-xl bg-white border border-slate-200">
-                  <Phone className="w-4 h-4 text-[#F48024] shrink-0 mt-0.5" />
+                  <Phone className="w-4 h-4 text-[#F48224] shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold block text-slate-900">Plantão AltGruas</span>
                     <span className="text-slate-700 font-medium">
@@ -282,15 +282,15 @@ export default function Lgpd() {
           {/* Links complementares */}
           <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
             <div className="flex items-center gap-3">
-              <Link to="/privacidade" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/privacidade" className="text-[#1D3A7C] font-bold hover:underline">
                 Aviso de Privacidade
               </Link>
               <span className="text-slate-300">•</span>
-              <Link to="/termos?modo=leitura" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/termos?modo=leitura" className="text-[#1D3A7C] font-bold hover:underline">
                 Termos de Uso
               </Link>
               <span className="text-slate-300">•</span>
-              <Link to="/direitos-autorais" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/direitos-autorais" className="text-[#1D3A7C] font-bold hover:underline">
                 Direitos Autorais
               </Link>
             </div>

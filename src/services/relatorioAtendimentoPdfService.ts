@@ -9,12 +9,12 @@ import { formatarData } from '@/types/atendimento'
  * escolhe "Salvar como PDF". Vantagens: sem dependência nova, funciona offline,
  * e o PDF sai vetorial (texto selecionável) em vez de imagem rasterizada.
  *
- * Cores da marca: azul #004A99 · laranja #F48024 · navy #002B49
+ * Cores da marca: azul #1D3A7C · laranja #F48224 · navy #0E1B3B
  */
 
-const AZUL = '#004A99'
-const LARANJA = '#F48024'
-const NAVY = '#002B49'
+const AZUL = '#1D3A7C'
+const LARANJA = '#F48224'
+const NAVY = '#0E1B3B'
 
 function esc(v?: string | null): string {
   if (!v) return ''
@@ -30,7 +30,7 @@ function statusIcone(status: string): string {
     return `<span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#16A34A;"></span>`
   if (status === 'nao_conforme')
     return `<span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#DC2626;"></span>`
-  return `<span style="display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid #94A3B8;"></span>`
+  return `<span style="display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid #7E96CE;"></span>`
 }
 
 export function gerarRelatorioAtendimentoHtml(
@@ -65,7 +65,7 @@ export function gerarRelatorioAtendimentoHtml(
     .map(
       (cat) => `
       <tr>
-        <td colspan="2" style="background:#EFF6FF;color:${AZUL};font-weight:800;font-size:8.5pt;text-transform:uppercase;letter-spacing:.4px;padding:6px 8px;border-bottom:1px solid #DBEAFE;">
+        <td colspan="2" style="background:#A4B9EA;color:${AZUL};font-weight:800;font-size:8.5pt;text-transform:uppercase;letter-spacing:.4px;padding:6px 8px;border-bottom:1px solid #A4B9EA;">
           ${esc(cat.nome)}
         </td>
       </tr>
@@ -75,8 +75,8 @@ export function gerarRelatorioAtendimentoHtml(
         <tr>
           <td style="width:28px;text-align:center;vertical-align:top;padding:6px 4px 6px 8px;">${statusIcone(i.status)}</td>
           <td style="padding:6px 8px;vertical-align:top;">
-            <div style="font-size:9pt;color:#1E293B;line-height:1.35;">${esc(i.item)}</div>
-            <div style="font-size:7.5pt;color:#94A3B8;margin-top:1px;">${esc(i.norma)}</div>
+            <div style="font-size:9pt;color:#172442;line-height:1.35;">${esc(i.item)}</div>
+            <div style="font-size:7.5pt;color:#7E96CE;margin-top:1px;">${esc(i.norma)}</div>
             ${
               i.observacao
                 ? `<div style="font-size:8pt;color:#991B1B;background:#FEF2F2;border-left:2px solid #DC2626;padding:3px 6px;margin-top:3px;border-radius:2px;">${esc(i.observacao)}</div>`
@@ -99,24 +99,24 @@ export function gerarRelatorioAtendimentoHtml(
           const ehVideo =
             f.tipoMidia === 'video' || /\.(mp4|mov|webm|3gp|3gpp)(\?.*)?$/i.test(f.url || '')
           return `
-        <div style="border:1px solid #E2E8F0;border-radius:4px;overflow:hidden;break-inside:avoid;">
+        <div style="border:1px solid #ACBCE2;border-radius:4px;overflow:hidden;break-inside:avoid;">
           ${
             ehVideo
-              ? `<div style="width:100%;height:105px;background:#0F172A;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:8px;text-align:center;">
+              ? `<div style="width:100%;height:105px;background:#0D162C;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:8px;text-align:center;">
                   <span style="font-size:16pt;line-height:1;">🎬</span>
-                  <span style="font-size:8pt;font-weight:700;margin-top:4px;color:#F8FAFC;">Evidência em vídeo</span>
-                  <a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer" style="font-size:7pt;color:#38BDF8;text-decoration:underline;margin-top:3px;word-break:break-all;">Abrir arquivo</a>
+                  <span style="font-size:8pt;font-weight:700;margin-top:4px;color:#AABBE4;">Evidência em vídeo</span>
+                  <a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer" style="font-size:7pt;color:#587ED8;text-decoration:underline;margin-top:3px;word-break:break-all;">Abrir arquivo</a>
                 </div>`
-              : `<img src="${esc(f.url)}" style="width:100%;height:105px;object-fit:cover;display:block;background:#F1F5F9;" alt="" />`
+              : `<img src="${esc(f.url)}" style="width:100%;height:105px;object-fit:cover;display:block;background:#AABBE4;" alt="" />`
           }
           ${
             f.legenda
-              ? `<div style="font-size:7.5pt;color:#475569;padding:3px 5px;background:#F8FAFC;">${esc(f.legenda)}</div>`
+              ? `<div style="font-size:7.5pt;color:#31487F;padding:3px 5px;background:#AABBE4;">${esc(f.legenda)}</div>`
               : ''
           }
           ${
             f.anexadoDepois
-              ? `<div style="font-size:7pt;color:#1D4ED8;padding:2px 5px;background:#EFF6FF;border-top:1px solid #DBEAFE;">Anexado depois da conclusão</div>`
+              ? `<div style="font-size:7pt;color:#2F5CC6;padding:2px 5px;background:#A4B9EA;border-top:1px solid #A4B9EA;">Anexado depois da conclusão</div>`
               : ''
           }
         </div>`
@@ -170,7 +170,7 @@ export function gerarRelatorioAtendimentoHtml(
     font-size: 8.5pt; font-weight: 800; font-family: monospace;
   }
   .capa {
-    background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 5px solid ${LARANJA};
+    background: #AABBE4; border: 1px solid #ACBCE2; border-left: 5px solid ${LARANJA};
     padding: 13px 15px; border-radius: 6px; margin-bottom: 18px;
   }
   .capa h2 { font-size: 13.5pt; font-weight: 800; color: ${NAVY}; margin: 0 0 8px; }
@@ -178,16 +178,16 @@ export function gerarRelatorioAtendimentoHtml(
   .meta-item strong { color: ${AZUL}; }
   .tempos {
     display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0;
-    border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden; margin: 14px 0 6px;
+    border: 1px solid #ACBCE2; border-radius: 6px; overflow: hidden; margin: 14px 0 6px;
   }
-  .tempo { text-align: center; padding: 10px 6px; background: #F8FAFC; border-right: 1px solid #E2E8F0; }
-  .tempo:last-child { border-right: none; background: #EFF6FF; }
-  .tempo .lbl { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .5px; color: #64748B; font-weight: 700; }
+  .tempo { text-align: center; padding: 10px 6px; background: #AABBE4; border-right: 1px solid #ACBCE2; }
+  .tempo:last-child { border-right: none; background: #A4B9EA; }
+  .tempo .lbl { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .5px; color: #4463AB; font-weight: 700; }
   .tempo .val { font-size: 17pt; font-weight: 900; color: ${NAVY}; line-height: 1.1; margin-top: 2px; }
   .tempo:last-child .val { color: ${AZUL}; }
   .secao {
     font-size: 10.5pt; font-weight: 800; color: ${AZUL}; text-transform: uppercase;
-    letter-spacing: .5px; border-bottom: 1px solid #CBD5E1; padding-bottom: 4px;
+    letter-spacing: .5px; border-bottom: 1px solid #ACBCE1; padding-bottom: 4px;
     margin: 20px 0 9px; break-after: avoid;
   }
   table { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 10px; }
@@ -195,26 +195,26 @@ export function gerarRelatorioAtendimentoHtml(
     background: ${AZUL}; color: #fff; text-align: left; padding: 5px 7px;
     font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .3px;
   }
-  td { padding: 5px 7px; border-bottom: 1px solid #E2E8F0; }
+  td { padding: 5px 7px; border-bottom: 1px solid #ACBCE2; }
   .resumo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 12px; }
-  .resumo-box { border: 1px solid #E2E8F0; border-radius: 6px; padding: 8px 6px; text-align: center; }
+  .resumo-box { border: 1px solid #ACBCE2; border-radius: 6px; padding: 8px 6px; text-align: center; }
   .resumo-box .n { font-size: 15pt; font-weight: 900; line-height: 1.1; }
-  .resumo-box .l { font-size: 7pt; text-transform: uppercase; letter-spacing: .4px; color: #64748B; font-weight: 700; margin-top: 2px; }
-  .obs { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 6px; padding: 10px 12px; font-size: 9pt; white-space: pre-wrap; }
+  .resumo-box .l { font-size: 7pt; text-transform: uppercase; letter-spacing: .4px; color: #4463AB; font-weight: 700; margin-top: 2px; }
+  .obs { background: #AABBE4; border: 1px solid #ACBCE2; border-radius: 6px; padding: 10px 12px; font-size: 9pt; white-space: pre-wrap; }
   .alerta { border-radius: 6px; padding: 9px 12px; font-size: 8.5pt; margin: 10px 0; line-height: 1.4; }
   .alerta-vermelho { background: #FEF2F2; border: 1px solid #FCA5A5; color: #991B1B; }
-  .alerta-amarelo { background: #FFFBEB; border: 1px solid #FCD34D; color: #78350F; }
+  .alerta-amarelo { background: #FFA55C; border: 1px solid #FC9C4D; color: #884711; }
   .assinaturas { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 34px; break-inside: avoid; }
-  .assinatura { border-top: 1.5px solid #475569; padding-top: 5px; }
+  .assinatura { border-top: 1.5px solid #31487F; padding-top: 5px; }
   .assinatura .nome { font-size: 9.5pt; font-weight: 700; color: ${NAVY}; }
-  .assinatura .cargo { font-size: 7.5pt; color: #64748B; }
+  .assinatura .cargo { font-size: 7.5pt; color: #4463AB; }
   .footer {
-    margin-top: 26px; border-top: 1px solid #CBD5E1; padding-top: 8px;
-    font-size: 7pt; color: #64748B; display: flex; justify-content: space-between;
+    margin-top: 26px; border-top: 1px solid #ACBCE1; padding-top: 8px;
+    font-size: 7pt; color: #4463AB; display: flex; justify-content: space-between;
   }
   .aviso-normativo {
-    background: #FFFBEB; border: 1px solid #FCD34D; border-radius: 6px;
-    padding: 9px 11px; font-size: 7.5pt; color: #78350F; margin-top: 16px; line-height: 1.4;
+    background: #FFA55C; border: 1px solid #FC9C4D; border-radius: 6px;
+    padding: 9px 11px; font-size: 7.5pt; color: #884711; margin-top: 16px; line-height: 1.4;
   }
   @media print {
     body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -231,7 +231,7 @@ export function gerarRelatorioAtendimentoHtml(
     background: ${LARANJA}; color: #fff; border: none; padding: 7px 16px;
     border-radius: 5px; font-weight: 700; font-size: 12px; cursor: pointer;
   }
-  .toolbar button:hover { background: #E0701A; }
+  .toolbar button:hover { background: #E0731A; }
   body { padding-top: 46px; }
   @media print { body { padding-top: 0; } .toolbar { display: none; } }
 </style>
@@ -250,7 +250,7 @@ export function gerarRelatorioAtendimentoHtml(
   </div>
   <div style="text-align:right;">
     <div class="doc-badge">${esc(rel.id)}</div>
-    <div style="font-size:8pt;color:#64748B;margin-top:3px;">Emissão: ${emissao}</div>
+    <div style="font-size:8pt;color:#4463AB;margin-top:3px;">Emissão: ${emissao}</div>
   </div>
 </div>
 
@@ -283,7 +283,7 @@ export function gerarRelatorioAtendimentoHtml(
 </div>
 ${
   rel.localizacao || rel.latitudeCheckin
-    ? `<div style="font-size:7.5pt;color:#64748B;margin-bottom:6px;">Check-in registrado em ${esc(rel.localizacao || 'local não informado')}${
+    ? `<div style="font-size:7.5pt;color:#4463AB;margin-bottom:6px;">Check-in registrado em ${esc(rel.localizacao || 'local não informado')}${
         rel.latitudeCheckin && rel.longitudeCheckin
           ? ` · ${Number(rel.latitudeCheckin).toFixed(5)}, ${Number(rel.longitudeCheckin).toFixed(5)}`
           : ''
@@ -299,7 +299,7 @@ ${blocoNaoConformidade}
   <div class="resumo-box"><div class="n" style="color:${NAVY}">${total}</div><div class="l">Itens</div></div>
   <div class="resumo-box" style="background:#F0FDF4;"><div class="n" style="color:#16A34A">${conformes}</div><div class="l">Conformes</div></div>
   <div class="resumo-box" style="background:#FEF2F2;"><div class="n" style="color:#DC2626">${naoConformes}</div><div class="l">Não conformes</div></div>
-  <div class="resumo-box"><div class="n" style="color:#64748B">${naoSeAplica}</div><div class="l">Não se aplica</div></div>
+  <div class="resumo-box"><div class="n" style="color:#4463AB">${naoSeAplica}</div><div class="l">Não se aplica</div></div>
 </div>
 
 ${

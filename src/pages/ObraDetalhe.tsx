@@ -146,7 +146,7 @@ export default function ObraDetalhe() {
     return (
       <div className="text-center py-16 space-y-4">
         <h2 className="text-2xl font-bold text-slate-800">Obra não encontrada</h2>
-        <Button asChild className="bg-[#0F4C5C] text-white">
+        <Button asChild className="bg-[#142857] text-white">
           <Link to="/obras">Voltar para a Lista de Obras</Link>
         </Button>
       </div>
@@ -163,9 +163,9 @@ export default function ObraDetalhe() {
         >
           <Link
             to="/obras"
-            className="hover:text-[#0F4C5C] transition-colors flex items-center gap-1"
+            className="hover:text-[#142857] transition-colors flex items-center gap-1"
           >
-            <Building2 className="w-3.5 h-3.5 text-[#0F4C5C]" />
+            <Building2 className="w-3.5 h-3.5 text-[#142857]" />
             <span>Construtoras & Obras</span>
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
@@ -176,14 +176,14 @@ export default function ObraDetalhe() {
             {obra.cliente}
           </span>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-          <span className="font-bold text-[#0F4C5C] max-w-[240px] truncate" title={obra.nome}>
+          <span className="font-bold text-[#142857] max-w-[240px] truncate" title={obra.nome}>
             {obra.nome}
           </span>
         </nav>
 
         <Link
           to="/obras"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#0F4C5C] transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#142857] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" /> Voltar para Obras
         </Link>
@@ -194,7 +194,7 @@ export default function ObraDetalhe() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-bold text-[#FF8C42] uppercase tracking-wider">
+              <span className="text-xs font-bold text-[#FF9742] uppercase tracking-wider">
                 Cliente: {obra.cliente}
               </span>
               {canManageFleet && (
@@ -202,7 +202,7 @@ export default function ObraDetalhe() {
                   onClick={abrirModalEditar}
                   variant="outline"
                   size="sm"
-                  className="h-7 px-2.5 text-xs text-[#0F4C5C] border-slate-300 hover:bg-slate-50 font-semibold"
+                  className="h-7 px-2.5 text-xs text-[#142857] border-slate-300 hover:bg-slate-50 font-semibold"
                 >
                   <Pencil className="w-3.5 h-3.5 mr-1" /> Editar Obra
                 </Button>
@@ -218,9 +218,9 @@ export default function ObraDetalhe() {
                 </Button>
               )}
             </div>
-            <h2 className="text-2xl md:text-3xl font-extrabold text-[#0F4C5C] mt-1">{obra.nome}</h2>
+            <h2 className="text-2xl md:text-3xl font-extrabold text-[#142857] mt-1">{obra.nome}</h2>
             <p className="text-xs text-slate-500 mt-1 flex items-center gap-1.5">
-              <MapPin className="w-4 h-4 text-[#FF8C42] shrink-0" />
+              <MapPin className="w-4 h-4 text-[#FF9742] shrink-0" />
               {obra.endereco}
             </p>
           </div>
@@ -248,7 +248,7 @@ export default function ObraDetalhe() {
             <span className="text-[11px] font-semibold text-slate-500 uppercase block">
               Equipamentos no Canteiro
             </span>
-            <div className="text-2xl font-black text-[#0F4C5C] mt-1">
+            <div className="text-2xl font-black text-[#142857] mt-1">
               {equipamentosDaObra.length} unidades
             </div>
           </div>
@@ -268,7 +268,7 @@ export default function ObraDetalhe() {
             </span>
             <div
               className={`text-2xl font-black mt-1 ${
-                alertasObra.length > 0 ? 'text-[#E76F51]' : 'text-emerald-700'
+                alertasObra.length > 0 ? 'text-[#E79451]' : 'text-emerald-700'
               }`}
             >
               {alertasObra.length} pendências
@@ -279,8 +279,8 @@ export default function ObraDetalhe() {
 
       {/* MÓDULO OBRA — ACOMPANHAMENTO DE PRAZO */}
       <div className="space-y-3">
-        <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-          <Layers className="w-5 h-5 text-[#FF8C42]" />
+        <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+          <Layers className="w-5 h-5 text-[#FF9742]" />
           Prazo da Obra
         </h3>
         <ModuloObraPainel obraId={obra.id} escopo="interno" podeConfigurar={true} />
@@ -288,8 +288,8 @@ export default function ObraDetalhe() {
 
       {/* SEÇÃO 1: EQUIPAMENTOS ALOCADOS NA OBRA */}
       <div className="space-y-3">
-        <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-          <Wrench className="w-5 h-5 text-[#FF8C42]" />
+        <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+          <Wrench className="w-5 h-5 text-[#FF9742]" />
           Equipamentos Alocados neste Canteiro
         </h3>
 
@@ -308,10 +308,10 @@ export default function ObraDetalhe() {
                 <CardContent className="p-5 space-y-3">
                   <div className="flex items-start justify-between">
                     <div>
-                      <span className="font-mono text-xs font-bold text-[#0F4C5C] bg-[#0F4C5C]/10 px-2 py-0.5 rounded">
+                      <span className="font-mono text-xs font-bold text-[#142857] bg-[#142857]/10 px-2 py-0.5 rounded">
                         {eq.numeroSerie}
                       </span>
-                      <h4 className="font-bold text-slate-900 group-hover:text-[#0F4C5C] text-base mt-1.5 transition-colors">
+                      <h4 className="font-bold text-slate-900 group-hover:text-[#142857] text-base mt-1.5 transition-colors">
                         {eq.fabricante} {eq.modelo}
                       </h4>
                     </div>
@@ -337,7 +337,7 @@ export default function ObraDetalhe() {
                     </div>
                   </div>
 
-                  <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#FF8C42]">
+                  <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#FF9742]">
                     <span>Ver ficha completa</span>
                     <ChevronRight className="w-4 h-4" />
                   </div>
@@ -350,8 +350,8 @@ export default function ObraDetalhe() {
 
       {/* SEÇÃO 2: HISTÓRICO DA OBRA */}
       <div className="space-y-3">
-        <h3 className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-          <History className="w-5 h-5 text-[#FF8C42]" />
+        <h3 className="text-lg font-bold text-[#142857] flex items-center gap-2">
+          <History className="w-5 h-5 text-[#FF9742]" />
           Histórico de Serviços no Canteiro
         </h3>
 
@@ -464,7 +464,7 @@ export default function ObraDetalhe() {
             <Button
               onClick={handleSalvarEdicao}
               size="sm"
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs h-9 rounded-xl"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs h-9 rounded-xl"
             >
               Salvar Alterações
             </Button>

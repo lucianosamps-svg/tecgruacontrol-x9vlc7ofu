@@ -100,14 +100,14 @@ export default function RedefinirSenha() {
   }
 
   return (
-    <div className="min-h-screen w-full bg-[#072433] bg-radial-[at_top] from-[#0d3f57] via-[#072433] to-[#041620] flex flex-col justify-center px-4 py-10">
+    <div className="min-h-screen w-full bg-[#0B162F] bg-radial-[at_top] from-[#132651] via-[#0B162F] to-[#080F21] flex flex-col justify-center px-4 py-10">
       <div className="w-full max-w-md mx-auto">
         <div className="flex justify-center mb-5">
           <img src={logoAltGruasControl} alt="AltGruas Control" className="h-14 object-contain" />
         </div>
 
         <div className="bg-white rounded-2xl shadow-xl border border-white/10 overflow-hidden">
-          <div className="bg-[#002B49] text-white p-5 text-center border-b border-white/10">
+          <div className="bg-[#0E1B3B] text-white p-5 text-center border-b border-white/10">
             <h1 className="text-base font-black tracking-tight">Definir nova senha</h1>
             <p className="text-[11.5px] text-white/80 mt-1 leading-relaxed">
               Escolha uma senha nova para entrar no AltGruas Control.
@@ -117,14 +117,14 @@ export default function RedefinirSenha() {
           <div className="p-5">
             {concluido ? (
               <div className="space-y-3 text-center py-3">
-                <CheckCircle2 className="w-10 h-10 text-[#2A9D8F] mx-auto" />
-                <div className="text-sm font-black text-[#0F4C5C]">Senha alterada</div>
+                <CheckCircle2 className="w-10 h-10 text-[#2A4C9D] mx-auto" />
+                <div className="text-sm font-black text-[#142857]">Senha alterada</div>
                 <p className="text-[12px] text-slate-600 leading-relaxed">
                   Estamos levando você para a tela de acesso…
                 </p>
                 <Link
                   to="/login"
-                  className="inline-flex items-center gap-1.5 text-[12px] font-bold text-[#0F4C5C] hover:underline"
+                  className="inline-flex items-center gap-1.5 text-[12px] font-bold text-[#142857] hover:underline"
                 >
                   Entrar agora
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -145,7 +145,7 @@ export default function RedefinirSenha() {
                 </div>
                 <Link
                   to="/login"
-                  className="w-full h-11 bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 transition-colors"
+                  className="w-full h-11 bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs rounded-xl flex items-center justify-center gap-2 transition-colors"
                 >
                   Voltar para o acesso
                   <ArrowRight className="w-4 h-4" />
@@ -161,7 +161,7 @@ export default function RedefinirSenha() {
                 )}
 
                 <div>
-                  <label className="block text-[11px] font-bold text-[#0F4C5C] mb-1">
+                  <label className="block text-[11px] font-bold text-[#142857] mb-1">
                     Nova senha
                   </label>
                   <div className="relative">
@@ -173,7 +173,7 @@ export default function RedefinirSenha() {
                       required
                       autoComplete="new-password"
                       placeholder="Mínimo 8 caracteres"
-                      className="w-full h-11 rounded-xl border border-slate-300 bg-white pl-9 pr-11 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0F4C5C]/30 focus:border-[#0F4C5C]"
+                      className="w-full h-11 rounded-xl border border-slate-300 bg-white pl-9 pr-11 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#142857]/30 focus:border-[#142857]"
                     />
                     <button
                       type="button"
@@ -187,7 +187,7 @@ export default function RedefinirSenha() {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-bold text-[#0F4C5C] mb-1">
+                  <label className="block text-[11px] font-bold text-[#142857] mb-1">
                     Repita a nova senha
                   </label>
                   <div className="relative">
@@ -199,7 +199,7 @@ export default function RedefinirSenha() {
                       required
                       autoComplete="new-password"
                       placeholder="Digite novamente"
-                      className="w-full h-11 rounded-xl border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0F4C5C]/30 focus:border-[#0F4C5C]"
+                      className="w-full h-11 rounded-xl border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#142857]/30 focus:border-[#142857]"
                     />
                   </div>
                 </div>
@@ -207,7 +207,7 @@ export default function RedefinirSenha() {
                 <button
                   type="submit"
                   disabled={salvando}
-                  className="w-full h-11 bg-[#0F4C5C] hover:bg-[#0C3E4B] disabled:opacity-60 text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2"
+                  className="w-full h-11 bg-[#142857] hover:bg-[#112146] disabled:opacity-60 text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2"
                 >
                   {salvando ? 'Salvando…' : 'Salvar nova senha'}
                   {!salvando && <ArrowRight className="w-4 h-4" />}
@@ -220,7 +220,7 @@ export default function RedefinirSenha() {
 
                 <Link
                   to="/login"
-                  className="block text-center text-[11px] font-semibold text-[#0F4C5C] hover:underline"
+                  className="block text-center text-[11px] font-semibold text-[#142857] hover:underline"
                 >
                   Voltar para o acesso
                 </Link>

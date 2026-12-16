@@ -374,7 +374,7 @@ export default function Equipamentos() {
     switch (tipo) {
       case 'grua_torre_fixa':
         return (
-          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#004A99]/10 text-[#004A99] border border-[#004A99]/20">
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#1D3A7C]/10 text-[#1D3A7C] border border-[#1D3A7C]/20">
             Grua Torre Fixa
           </span>
         )
@@ -386,7 +386,7 @@ export default function Equipamentos() {
         )
       case 'elevador_cremalheira':
         return (
-          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F48024]/10 text-[#C46A25] border border-[#F48024]/30">
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F48224]/10 text-[#C66C23] border border-[#F48224]/30">
             Elevador Cremalheira
           </span>
         )
@@ -618,7 +618,7 @@ export default function Equipamentos() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Wrench className="w-6 h-6 text-[#004A99]" />
+            <Wrench className="w-6 h-6 text-[#1D3A7C]" />
             <h2 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               EQUIPAMENTOS
             </h2>
@@ -634,9 +634,9 @@ export default function Equipamentos() {
             <Button
               onClick={() => setModalFabricantesOpen(true)}
               variant="outline"
-              className="border-slate-300 text-[#0F4C5C] hover:bg-slate-50 font-semibold shadow-sm"
+              className="border-slate-300 text-[#142857] hover:bg-slate-50 font-semibold shadow-sm"
             >
-              <Factory className="w-4 h-4 mr-1.5 text-[#FF8C42]" />
+              <Factory className="w-4 h-4 mr-1.5 text-[#FF9742]" />
               Fabricantes
             </Button>
           </div>
@@ -723,7 +723,7 @@ export default function Equipamentos() {
                 setFiltroStatus('todos')
                 setFiltroFabricante('todos')
               }}
-              className="text-[#FF8C42] hover:underline font-semibold"
+              className="text-[#FF9742] hover:underline font-semibold"
             >
               Limpar filtros
             </button>
@@ -735,7 +735,7 @@ export default function Equipamentos() {
       <TooltipProvider>
         {equipamentos.length === 0 ? (
           <div className="bg-white p-12 text-center rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-[#004A99] flex items-center justify-center mx-auto shadow-sm">
+            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center mx-auto shadow-sm">
               <Wrench className="w-7 h-7" />
             </div>
             <div className="max-w-md mx-auto space-y-2">
@@ -751,7 +751,7 @@ export default function Equipamentos() {
               </p>
             </div>
             {canManageFleet && (
-              <p className="text-xs text-[#004A99] font-semibold">
+              <p className="text-xs text-[#1D3A7C] font-semibold">
                 Para cadastrar novos equipamentos, acesse a aba{' '}
                 <strong>Central de Cadastros</strong>.
               </p>
@@ -864,7 +864,7 @@ export default function Equipamentos() {
 
                         {alerta ? (
                           <div className="p-2 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex items-center gap-1.5">
-                            <span className="w-2 h-2 rounded-full bg-[#E76F51] shrink-0" />
+                            <span className="w-2 h-2 rounded-full bg-[#E79451] shrink-0" />
                             <span className="truncate text-[11px] font-semibold">
                               {alerta.titulo}
                             </span>
@@ -885,7 +885,7 @@ export default function Equipamentos() {
                               e.stopPropagation()
                               abrirModalEditarEquipamento(eq)
                             }}
-                            className="p-1.5 text-slate-400 hover:text-[#004A99] hover:bg-blue-50 rounded-lg transition-colors"
+                            className="p-1.5 text-slate-400 hover:text-[#1D3A7C] hover:bg-blue-50 rounded-lg transition-colors"
                             title="Editar equipamento"
                           >
                             <Pencil className="w-3.5 h-3.5" />
@@ -967,10 +967,10 @@ export default function Equipamentos() {
       >
         <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
-            <DialogTitle className="text-xl font-bold text-[#0F4C5C] flex items-center gap-2">
+            <DialogTitle className="text-xl font-bold text-[#142857] flex items-center gap-2">
               {equipamentoEmEdicao ? (
                 <>
-                  <Pencil className="w-5 h-5 text-[#FF8C42]" />
+                  <Pencil className="w-5 h-5 text-[#FF9742]" />
                   Editar Equipamento
                 </>
               ) : equipamentoCompletandoCadastro ? (
@@ -980,7 +980,7 @@ export default function Equipamentos() {
                 </>
               ) : (
                 <>
-                  <Wrench className="w-5 h-5 text-[#FF8C42]" />
+                  <Wrench className="w-5 h-5 text-[#FF9742]" />
                   Cadastrar Novo Equipamento
                 </>
               )}
@@ -995,7 +995,7 @@ export default function Equipamentos() {
           <div className="space-y-4 py-2">
             {/* Vínculo de Modelo Obrigatório */}
             <div className="p-3 bg-blue-50/70 border border-blue-200 rounded-xl">
-              <Label className="text-xs font-bold text-[#004A99] flex items-center gap-1.5">
+              <Label className="text-xs font-bold text-[#1D3A7C] flex items-center gap-1.5">
                 <Layers className="w-3.5 h-3.5" />
                 Modelo de Equipamento (Família Técnica) *
               </Label>
@@ -1015,7 +1015,7 @@ export default function Equipamentos() {
                     setNovoTipo(m.tipo)
                   }
                 }}
-                className="w-full h-9 rounded-md border border-blue-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#004A99] focus:outline-none"
+                className="w-full h-9 rounded-md border border-blue-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#1D3A7C] focus:outline-none"
               >
                 <option value="">Selecione o modelo do equipamento...</option>
                 {modelosEquipamento
@@ -1049,7 +1049,7 @@ export default function Equipamentos() {
                   <button
                     type="button"
                     onClick={() => setMostrarCriarFabRapido((v) => !v)}
-                    className="text-[11px] text-[#FF8C42] hover:underline font-semibold"
+                    className="text-[11px] text-[#FF9742] hover:underline font-semibold"
                   >
                     {mostrarCriarFabRapido ? '« Selecionar' : '+ Novo'}
                   </button>
@@ -1058,7 +1058,7 @@ export default function Equipamentos() {
                   <select
                     value={novoFabricante}
                     onChange={(e) => setNovoFabricante(e.target.value)}
-                    className="mt-1 w-full h-9 rounded-md border border-slate-200 bg-white px-3 py-1 text-xs shadow-sm focus:border-[#0F4C5C] focus:outline-none"
+                    className="mt-1 w-full h-9 rounded-md border border-slate-200 bg-white px-3 py-1 text-xs shadow-sm focus:border-[#142857] focus:outline-none"
                   >
                     <option value="">Selecione o fabricante...</option>
                     {listaFabricantes.map((fab) => (
@@ -1079,7 +1079,7 @@ export default function Equipamentos() {
                       type="button"
                       size="sm"
                       onClick={handleCriarFabricanteRapido}
-                      className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white text-xs px-2.5 h-9 shrink-0"
+                      className="bg-[#142857] hover:bg-[#112146] text-white text-xs px-2.5 h-9 shrink-0"
                     >
                       Criar
                     </Button>
@@ -1231,7 +1231,7 @@ export default function Equipamentos() {
                         setNovoProprietarioNome('')
                       }
                     }}
-                    className="mt-1 w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#0F4C5C] focus:ring-1 focus:ring-[#0F4C5C] focus:outline-none"
+                    className="mt-1 w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#142857] focus:ring-1 focus:ring-[#142857] focus:outline-none"
                   >
                     <option value="">
                       Selecione{' '}
@@ -1283,7 +1283,7 @@ export default function Equipamentos() {
                       setNovaObraId('')
                     }
                   }}
-                  className="text-xs text-[#FF8C42] hover:underline font-semibold"
+                  className="text-xs text-[#FF9742] hover:underline font-semibold"
                 >
                   {mostrarCriarObraRapida
                     ? '« Escolher obra existente'
@@ -1309,7 +1309,7 @@ export default function Equipamentos() {
                   <select
                     value={novaObraId}
                     onChange={(e) => setNovaObraId(e.target.value)}
-                    className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#0F4C5C] focus:ring-1 focus:ring-[#0F4C5C] focus:outline-none"
+                    className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#142857] focus:ring-1 focus:ring-[#142857] focus:outline-none"
                   >
                     <option value="">Sem obra vinculada (Pátio AltGruas / Não alocado)</option>
                     {obras
@@ -1355,7 +1355,7 @@ export default function Equipamentos() {
               ) : (
                 <div className="space-y-2.5 pt-1 bg-white p-3 rounded-lg border border-slate-200">
                   <div className="border-b border-slate-100 pb-2">
-                    <span className="text-[11px] font-bold text-[#0F4C5C] uppercase tracking-wide">
+                    <span className="text-[11px] font-bold text-[#142857] uppercase tracking-wide">
                       Cadastro Rápido da Nova Obra
                     </span>
                     <p className="text-[10px] text-slate-500">
@@ -1392,7 +1392,7 @@ export default function Equipamentos() {
                           setClienteNovaObra(c.nome)
                         }
                       }}
-                      className="mt-0.5 w-full h-8 rounded-md border border-slate-300 bg-slate-50 px-2 py-1 text-xs shadow-xs focus:border-[#0F4C5C] focus:outline-none"
+                      className="mt-0.5 w-full h-8 rounded-md border border-slate-300 bg-slate-50 px-2 py-1 text-xs shadow-xs focus:border-[#142857] focus:outline-none"
                     >
                       <option value="">Selecione construtora existente ou digite abaixo...</option>
                       {construtoras.map((c) => (
@@ -1460,7 +1460,7 @@ export default function Equipamentos() {
               size="sm"
               disabled={salvandoEquipamento}
               onClick={handleCriarEquipamento}
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold"
             >
               {salvandoEquipamento
                 ? 'Salvando equipamento...'
@@ -1476,8 +1476,8 @@ export default function Equipamentos() {
       <Dialog open={modalFabricantesOpen} onOpenChange={setModalFabricantesOpen}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-              <Factory className="w-5 h-5 text-[#FF8C42]" />
+            <DialogTitle className="text-lg font-bold text-[#142857] flex items-center gap-2">
+              <Factory className="w-5 h-5 text-[#FF9742]" />
               Fabricantes de Equipamentos
             </DialogTitle>
             <DialogDescription>
@@ -1499,7 +1499,7 @@ export default function Equipamentos() {
               <Button
                 type="submit"
                 disabled={salvandoFab}
-                className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white text-xs font-bold h-9 shrink-0"
+                className="bg-[#142857] hover:bg-[#112146] text-white text-xs font-bold h-9 shrink-0"
               >
                 <Plus className="w-3.5 h-3.5 mr-1" /> Adicionar
               </Button>
@@ -1523,7 +1523,7 @@ export default function Equipamentos() {
                       className="flex items-center justify-between p-2 rounded-lg bg-white border border-slate-200/60 shadow-xs hover:border-slate-300 transition-colors"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-[#FF8C42]" />
+                        <span className="w-2 h-2 rounded-full bg-[#FF9742]" />
                         <span className="text-xs font-bold text-slate-800">{fab.nome}</span>
                         {qtdEqs > 0 && (
                           <Badge
@@ -1604,7 +1604,7 @@ export default function Equipamentos() {
             <div className="space-y-4 pt-2 text-xs">
               <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-1.5">
                 <div className="flex items-center justify-between">
-                  <span className="font-extrabold text-[#002B49] text-sm">
+                  <span className="font-extrabold text-[#0E1B3B] text-sm">
                     {equipamentoParaExcluir.fabricante} {equipamentoParaExcluir.modelo}
                   </span>
                   <Badge variant="outline" className="font-mono text-[11px] font-bold">

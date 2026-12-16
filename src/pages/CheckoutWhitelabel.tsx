@@ -49,7 +49,7 @@ export default function CheckoutWhitelabel() {
   // Marca inicial desejada
   const [brandNome, setBrandNome] = useState(profile?.clienteNome || profile?.construtoraNome || '')
   const [brandLogoUrl, setBrandLogoUrl] = useState('')
-  const [brandCor, setBrandCor] = useState('#0F4C5C')
+  const [brandCor, setBrandCor] = useState('#142857')
   const [observacoes, setObservacoes] = useState('')
 
   // Prazo mínimo de contrato — aceite explícito obrigatório (decisão 05/11/2026)
@@ -191,23 +191,23 @@ export default function CheckoutWhitelabel() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F0F2F5] text-slate-900 p-4 md:p-8">
+    <div className="min-h-screen bg-[#AEBDE0] text-slate-900 p-4 md:p-8">
       <div className="max-w-4xl mx-auto space-y-6">
         {/* Cabeçalho */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="space-y-1">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-[#004A99] transition-colors mb-1"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-[#1D3A7C] transition-colors mb-1"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Voltar ao Painel
             </Link>
             <div className="flex items-center gap-2.5">
-              <div className="w-10 h-10 rounded-2xl bg-[#004A99] text-white flex items-center justify-center font-bold shadow-md">
-                <Sparkles className="w-5 h-5 text-[#F48024]" />
+              <div className="w-10 h-10 rounded-2xl bg-[#1D3A7C] text-white flex items-center justify-center font-bold shadow-md">
+                <Sparkles className="w-5 h-5 text-[#F48224]" />
               </div>
               <div>
-                <h1 className="text-2xl font-black text-[#004A99] tracking-tight">
+                <h1 className="text-2xl font-black text-[#1D3A7C] tracking-tight">
                   Licença Whitelabel · Marca Completa
                 </h1>
                 <p className="text-xs text-slate-600">
@@ -217,20 +217,20 @@ export default function CheckoutWhitelabel() {
             </div>
           </div>
 
-          <Badge className="bg-[#F48024] text-white font-black text-xs px-3 py-1.5 self-start sm:self-auto rounded-xl shadow-sm">
+          <Badge className="bg-[#F48224] text-white font-black text-xs px-3 py-1.5 self-start sm:self-auto rounded-xl shadow-sm">
             A partir de {brl(590)} / mês
           </Badge>
         </div>
 
         {/* Resumo do que dá direito */}
-        <Card className="border-2 border-[#004A99]/20 bg-gradient-to-br from-white via-blue-50/40 to-slate-50 shadow-md rounded-3xl overflow-hidden">
+        <Card className="border-2 border-[#1D3A7C]/20 bg-gradient-to-br from-white via-blue-50/40 to-slate-50 shadow-md rounded-3xl overflow-hidden">
           <CardHeader className="pb-3 border-b border-slate-100">
             <div className="flex items-center justify-between">
-              <CardTitle className="text-lg font-black text-[#004A99] flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-[#F48024]" />
+              <CardTitle className="text-lg font-black text-[#1D3A7C] flex items-center gap-2">
+                <ShieldCheck className="w-5 h-5 text-[#F48224]" />
                 O que a Licença Whitelabel oferece à sua empresa:
               </CardTitle>
-              <Badge variant="outline" className="border-[#004A99]/30 text-[#004A99] font-bold">
+              <Badge variant="outline" className="border-[#1D3A7C]/30 text-[#1D3A7C] font-bold">
                 Cobrança mensal · Contrato de {PRAZO_MINIMO_MESES} meses
               </Badge>
             </div>
@@ -300,8 +300,8 @@ export default function CheckoutWhitelabel() {
         {!assinaturaCriada ? (
           <Card className="border border-slate-200 bg-white shadow-sm rounded-3xl">
             <CardHeader className="pb-2">
-              <CardTitle className="text-base font-black text-[#004A99] flex items-center gap-2">
-                <Building2 className="w-4 h-4 text-[#F48024]" />
+              <CardTitle className="text-base font-black text-[#1D3A7C] flex items-center gap-2">
+                <Building2 className="w-4 h-4 text-[#F48224]" />
                 Dados da Empresa Licenciada
               </CardTitle>
               <CardDescription className="text-xs text-slate-500">
@@ -370,9 +370,9 @@ export default function CheckoutWhitelabel() {
               </div>
 
               {/* Frota e escopo — é isto que define o preço da licença */}
-              <div className="p-4 rounded-2xl bg-white border-2 border-[#004A99]/20 space-y-3">
+              <div className="p-4 rounded-2xl bg-white border-2 border-[#1D3A7C]/20 space-y-3">
                 <span className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                  <Building2 className="w-3.5 h-3.5 text-[#004A99]" />
+                  <Building2 className="w-3.5 h-3.5 text-[#1D3A7C]" />
                   Sua frota
                 </span>
 
@@ -399,7 +399,7 @@ export default function CheckoutWhitelabel() {
                         onClick={() => setMarcaPropria(true)}
                         className={`flex-1 h-9 rounded-xl text-xs font-bold border transition-colors ${
                           marcaPropria
-                            ? 'bg-[#004A99] text-white border-[#004A99]'
+                            ? 'bg-[#1D3A7C] text-white border-[#1D3A7C]'
                             : 'bg-white text-slate-600 border-slate-300'
                         }`}
                       >
@@ -410,7 +410,7 @@ export default function CheckoutWhitelabel() {
                         onClick={() => setMarcaPropria(false)}
                         className={`flex-1 h-9 rounded-xl text-xs font-bold border transition-colors ${
                           !marcaPropria
-                            ? 'bg-[#004A99] text-white border-[#004A99]'
+                            ? 'bg-[#1D3A7C] text-white border-[#1D3A7C]'
                             : 'bg-white text-slate-600 border-slate-300'
                         }`}
                       >
@@ -446,7 +446,7 @@ export default function CheckoutWhitelabel() {
                           <span className="font-mono">{brl(faixaAtual?.marca || 0)}</span>
                         </div>
                       )}
-                      <div className="flex justify-between border-t border-slate-300 pt-1 font-black text-[#004A99]">
+                      <div className="flex justify-between border-t border-slate-300 pt-1 font-black text-[#1D3A7C]">
                         <span>Mensalidade</span>
                         <span className="font-mono">{brl(valorMensal)}/mês</span>
                       </div>
@@ -469,7 +469,7 @@ export default function CheckoutWhitelabel() {
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-[#F48024]" />
+                    <Sparkles className="w-3.5 h-3.5 text-[#F48224]" />
                     Configuração da Marca
                   </span>
                   <span className="text-[11px] text-slate-500">
@@ -525,7 +525,7 @@ export default function CheckoutWhitelabel() {
                   </span>
                   <div
                     className="p-3.5 rounded-2xl flex items-center gap-3 text-white shadow-inner"
-                    style={{ backgroundColor: brandCor || '#0F4C5C' }}
+                    style={{ backgroundColor: brandCor || '#142857' }}
                   >
                     {brandLogoUrl ? (
                       <img
@@ -599,7 +599,7 @@ export default function CheckoutWhitelabel() {
                     type="checkbox"
                     checked={aceitePrazoMinimo}
                     onChange={(e) => setAceitePrazoMinimo(e.target.checked)}
-                    className="mt-0.5 w-4 h-4 accent-[#004A99] shrink-0"
+                    className="mt-0.5 w-4 h-4 accent-[#1D3A7C] shrink-0"
                   />
                   <span className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Li e aceito o prazo mínimo de {PRAZO_MINIMO_MESES} meses, o aviso prévio de{' '}
@@ -614,9 +614,9 @@ export default function CheckoutWhitelabel() {
                 <Button
                   onClick={handleConfirmarAssinatura}
                   disabled={salvando || !aceitePrazoMinimo}
-                  className="w-full bg-[#004A99] hover:bg-[#003875] text-white font-black text-sm h-12 rounded-2xl shadow-lg gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-black text-sm h-12 rounded-2xl shadow-lg gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  <Sparkles className="w-4 h-4 text-[#F48024]" />
+                  <Sparkles className="w-4 h-4 text-[#F48224]" />
                   <span>
                     {salvando
                       ? 'Registrando assinatura...'
@@ -690,7 +690,7 @@ export default function CheckoutWhitelabel() {
                     <span className="text-[11px] font-bold text-slate-400 block uppercase">
                       Vencimento do Ciclo
                     </span>
-                    <strong className="text-base font-black text-[#004A99]">
+                    <strong className="text-base font-black text-[#1D3A7C]">
                       {new Date(assinaturaCriada.dataVencimento + 'T12:00:00').toLocaleDateString(
                         'pt-BR',
                       )}
@@ -699,10 +699,10 @@ export default function CheckoutWhitelabel() {
                 </div>
 
                 {/* Dados de Pagamento Manual / PIX configurados */}
-                <div className="p-5 rounded-2xl bg-gradient-to-br from-blue-50 to-slate-50 border border-[#004A99]/20 space-y-3">
+                <div className="p-5 rounded-2xl bg-gradient-to-br from-blue-50 to-slate-50 border border-[#1D3A7C]/20 space-y-3">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <Clock className="w-4 h-4 text-[#F48024]" />
+                      <Clock className="w-4 h-4 text-[#F48224]" />
                       <strong className="text-sm font-black text-slate-900">
                         Pagamento mensal · Boleto ou PIX
                       </strong>
@@ -764,7 +764,7 @@ export default function CheckoutWhitelabel() {
                           variant="ghost"
                           size="sm"
                           onClick={handleCopiarChavePix}
-                          className="h-7 px-2 text-xs font-bold text-[#004A99] hover:bg-blue-50"
+                          className="h-7 px-2 text-xs font-bold text-[#1D3A7C] hover:bg-blue-50"
                         >
                           <Copy className="w-3.5 h-3.5 mr-1" /> Copiar
                         </Button>
@@ -792,7 +792,7 @@ export default function CheckoutWhitelabel() {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-3">
                   <div className="flex items-center justify-between">
                     <strong className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                      <Send className="w-3.5 h-3.5 text-[#004A99]" />
+                      <Send className="w-3.5 h-3.5 text-[#1D3A7C]" />
                       Informar Comprovante de Pagamento
                     </strong>
                     {comprovanteEnviado && (
@@ -864,7 +864,7 @@ export default function CheckoutWhitelabel() {
                     <Button
                       size="sm"
                       onClick={() => navigate('/')}
-                      className="bg-[#004A99] hover:bg-[#003875] text-white text-xs rounded-xl font-bold"
+                      className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs rounded-xl font-bold"
                     >
                       Ir para o App
                     </Button>

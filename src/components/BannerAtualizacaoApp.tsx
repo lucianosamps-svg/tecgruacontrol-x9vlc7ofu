@@ -23,7 +23,7 @@ import {
  * - Mostra: "Novidade na versão X.Y.Z", resumo e a lista do que foi atualizado (notas em português)
  * - Botão "Entendi" para dispensar e registrar no localStorage que essa versão já foi vista
  * - Se houver service worker esperando ativação ou nova versão no servidor, botão "Atualizar agora" recarrega
- * - Estilo visual oficial AltGruas: azul institucional (#002B49), laranja de destaque (#EA6A1E), Inter, cards arredondados
+ * - Estilo visual oficial AltGruas: azul institucional (#0E1B3B), laranja de destaque (#EA7A1E), Inter, cards arredondados
  */
 export function BannerAtualizacaoApp() {
   const [updateState, setUpdateState] = useState<AppUpdateState | null>(null)
@@ -76,17 +76,17 @@ export function BannerAtualizacaoApp() {
       aria-label="Aviso de atualização com notas da versão"
       className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-50 pointer-events-auto animate-fade-in-up"
     >
-      <div className="bg-[#002B49] text-white p-3.5 sm:p-4 rounded-2xl shadow-2xl border-2 border-[#EA6A1E] flex flex-col gap-3 backdrop-blur-md">
+      <div className="bg-[#0E1B3B] text-white p-3.5 sm:p-4 rounded-2xl shadow-2xl border-2 border-[#EA7A1E] flex flex-col gap-3 backdrop-blur-md">
         {/* Cabeçalho do aviso */}
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-start gap-3 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-[#EA6A1E] text-white flex items-center justify-center shrink-0 shadow-md mt-0.5">
+            <div className="w-10 h-10 rounded-xl bg-[#EA7A1E] text-white flex items-center justify-center shrink-0 shadow-md mt-0.5">
               <Sparkles className="w-5 h-5 animate-pulse" />
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
                 <p className="font-extrabold text-sm text-white leading-tight">{titulo}</p>
-                <span className="bg-[#EA6A1E]/30 text-[#FF9E59] border border-[#EA6A1E]/60 text-[10px] font-mono font-bold px-1.5 py-0.5 rounded">
+                <span className="bg-[#EA7A1E]/30 text-[#FFA459] border border-[#EA7A1E]/60 text-[10px] font-mono font-bold px-1.5 py-0.5 rounded">
                   {versaoExibicao}
                 </span>
               </div>
@@ -109,7 +109,7 @@ export function BannerAtualizacaoApp() {
             <button
               type="button"
               onClick={() => setMostrarDetalhes((prev) => !prev)}
-              className="flex items-center justify-between text-left font-bold text-[#FF9E59] hover:text-[#FFAE73] transition-colors w-full"
+              className="flex items-center justify-between text-left font-bold text-[#FFA459] hover:text-[#FFA55C] transition-colors w-full"
             >
               <span className="flex items-center gap-1.5">
                 <span>O que foi atualizado:</span>
@@ -125,7 +125,7 @@ export function BannerAtualizacaoApp() {
               <ul className="space-y-1.5 mt-1 text-slate-100 pr-1 max-h-36 overflow-y-auto">
                 {updateState.highlights!.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-1.5 leading-snug text-[11.5px]">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#EA6A1E] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#EA7A1E] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -156,7 +156,7 @@ export function BannerAtualizacaoApp() {
                 size="sm"
                 onClick={handleAtualizar}
                 disabled={atualizando}
-                className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-8 px-3.5 shadow-md flex items-center gap-1.5 focus:ring-2 focus:ring-[#EA6A1E]/50"
+                className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-8 px-3.5 shadow-md flex items-center gap-1.5 focus:ring-2 focus:ring-[#EA7A1E]/50"
               >
                 {atualizando ? (
                   <>

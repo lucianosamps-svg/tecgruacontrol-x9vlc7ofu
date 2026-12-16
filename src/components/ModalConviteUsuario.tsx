@@ -288,26 +288,26 @@ export function ModalConviteUsuario({
           body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background: #ffffff;
-            color: #0f172a;
+            color: #0D162C;
             padding: 28px;
             font-size: 13px;
             line-height: 1.5;
           }
           .card {
-            border: 2px solid #002B49;
+            border: 2px solid #0E1B3B;
             border-radius: 16px;
             overflow: hidden;
             max-width: 720px;
             margin: 0 auto;
           }
           .header {
-            background-color: #002B49;
+            background-color: #0E1B3B;
             color: #ffffff;
             padding: 24px 28px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 4px solid #EA6A1E;
+            border-bottom: 4px solid #EA7A1E;
           }
           .header h1 {
             font-size: 22px;
@@ -315,19 +315,19 @@ export function ModalConviteUsuario({
             letter-spacing: -0.5px;
           }
           .header h1 span {
-            color: #EA6A1E;
+            color: #EA7A1E;
             font-size: 13px;
             text-transform: uppercase;
             letter-spacing: 2px;
           }
           .header p {
             font-size: 12px;
-            color: #e2e8f0;
+            color: #ACBCE2;
             margin-top: 4px;
           }
           .badge {
             background: #ffffff;
-            color: #002B49;
+            color: #0E1B3B;
             font-weight: 700;
             padding: 6px 12px;
             border-radius: 9999px;
@@ -341,12 +341,12 @@ export function ModalConviteUsuario({
           .saudacao {
             font-size: 17px;
             font-weight: 700;
-            color: #002B49;
+            color: #0E1B3B;
             margin-bottom: 8px;
           }
           .cargo-box {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
+            background: #AABBE4;
+            border: 1px solid #ACBCE2;
             border-radius: 10px;
             padding: 12px 16px;
             margin: 14px 0;
@@ -357,13 +357,13 @@ export function ModalConviteUsuario({
           .passo {
             margin: 14px 0;
             padding: 10px 14px;
-            background: #f8fafc;
-            border-left: 3px solid #002B49;
+            background: #AABBE4;
+            border-left: 3px solid #0E1B3B;
             border-radius: 4px;
           }
           .passo-num {
             font-weight: 800;
-            color: #002B49;
+            color: #0E1B3B;
           }
           .qr-section {
             display: flex;
@@ -378,15 +378,15 @@ export function ModalConviteUsuario({
           }
           .disclaimer {
             font-size: 10px;
-            color: #64748b;
-            background: #f8fafc;
-            border-top: 1px solid #e2e8f0;
+            color: #4463AB;
+            background: #AABBE4;
+            border-top: 1px solid #ACBCE2;
             padding: 14px 28px;
             line-height: 1.4;
           }
           .suporte {
             padding: 12px 28px;
-            background: #002B49;
+            background: #0E1B3B;
             color: #ffffff;
             font-size: 11px;
             display: flex;
@@ -395,7 +395,7 @@ export function ModalConviteUsuario({
           }
           @media print {
             body { padding: 0; }
-            .card { border: 1px solid #002B49; }
+            .card { border: 1px solid #0E1B3B; }
           }
         </style>
       </head>
@@ -414,12 +414,12 @@ export function ModalConviteUsuario({
 
             <div class="cargo-box">
               <div>
-                <div style="font-size: 11px; color: #64748b; text-transform: uppercase; font-weight: 700;">Perfil no Sistema</div>
-                <div style="font-size: 14px; font-weight: 700; color: #002B49;">${papelFormatado}</div>
+                <div style="font-size: 11px; color: #4463AB; text-transform: uppercase; font-weight: 700;">Perfil no Sistema</div>
+                <div style="font-size: 14px; font-weight: 700; color: #0E1B3B;">${papelFormatado}</div>
               </div>
               <div style="text-align: right;">
-                <div style="font-size: 11px; color: #64748b; text-transform: uppercase; font-weight: 700;">E-mail Cadastrado</div>
-                <div style="font-family: monospace; font-size: 13px; color: #1e293b;">${usuario.email}</div>
+                <div style="font-size: 11px; color: #4463AB; text-transform: uppercase; font-weight: 700;">E-mail Cadastrado</div>
+                <div style="font-family: monospace; font-size: 13px; color: #172442;">${usuario.email}</div>
               </div>
             </div>
 
@@ -429,18 +429,18 @@ export function ModalConviteUsuario({
                 : ''
             }
 
-            <p style="font-size: 12px; color: #475569; margin: 12px 0;">
+            <p style="font-size: 12px; color: #31487F; margin: 12px 0;">
               <strong>Sobre a plataforma:</strong> Gestão de frota, gruas e elevadores de cremalheira. Rastreabilidade, controles, compliance, diagnóstico de risco e implantação de POPs. Apoio à rastreabilidade e organização de controles conforme NR-18/NR-35.
             </p>
 
             <div style="margin-top: 18px;">
-              <div style="font-weight: 800; color: #002B49; font-size: 13px; margin-bottom: 8px;">COMO COMEÇAR (PASSO A PASSO):</div>
+              <div style="font-weight: 800; color: #0E1B3B; font-size: 13px; margin-bottom: 8px;">COMO COMEÇAR (PASSO A PASSO):</div>
               <div class="passo">
                 <span class="passo-num">1. Acesse o Link Oficial:</span><br>
-                <a href="${linkPrincipalAcesso}" style="color: #002B49; word-break: break-all; font-weight: 600;">${linkPrincipalAcesso}</a>
+                <a href="${linkPrincipalAcesso}" style="color: #0E1B3B; word-break: break-all; font-weight: 600;">${linkPrincipalAcesso}</a>
                 ${
                   precisaConfirmacao && linkAtivacaoDisponivel
-                    ? `<br><span style="font-size: 11px; color: #b45309;">Link de primeiro acesso / confirmação: <code>${linkAtivacaoDisponivel}</code></span>`
+                    ? `<br><span style="font-size: 11px; color: #B45609;">Link de primeiro acesso / confirmação: <code>${linkAtivacaoDisponivel}</code></span>`
                     : ''
                 }
               </div>
@@ -449,7 +449,7 @@ export function ModalConviteUsuario({
                 Informe o e-mail <strong>${usuario.email}</strong> e a senha inicial <strong>123456</strong> (senha padrão AltGruas).
                 ${
                   precisaConfirmacao
-                    ? '<br><span style="color: #b45309; font-size: 11px;">⚠️ E-mail com confirmação pendente: utilize o link de ativação ou confirme sua caixa de entrada.</span>'
+                    ? '<br><span style="color: #B45609; font-size: 11px;">⚠️ E-mail com confirmação pendente: utilize o link de ativação ou confirme sua caixa de entrada.</span>'
                     : ''
                 }
               </div>
@@ -600,18 +600,18 @@ export function ModalConviteUsuario({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-2xl max-h-[92vh] overflow-y-auto p-0 gap-0 bg-slate-50">
         {/* CABEÇALHO DO MODAL */}
-        <div className="bg-[#002B49] text-white p-5 sm:p-6 border-b-4 border-[#EA6A1E] rounded-t-lg relative">
+        <div className="bg-[#0E1B3B] text-white p-5 sm:p-6 border-b-4 border-[#EA7A1E] rounded-t-lg relative">
           <div className="flex items-start justify-between gap-3">
             <div className="space-y-1">
               <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EA6A1E] text-white text-[11px] font-bold uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EA7A1E] text-white text-[11px] font-bold uppercase tracking-wider">
                   <KeyRound className="w-3 h-3" />
                   Ativação & Convite
                 </span>
                 <span className="text-xs text-white/70">Produção Oficial</span>
               </div>
               <DialogTitle className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center gap-2">
-                AltGruas <span className="text-[#EA6A1E] font-bold">Control</span>
+                AltGruas <span className="text-[#EA7A1E] font-bold">Control</span>
               </DialogTitle>
               <DialogDescription className="text-xs text-white/80 max-w-xl">
                 Gere e compartilhe as credenciais e o passo a passo com o destinatário por WhatsApp,
@@ -619,7 +619,7 @@ export function ModalConviteUsuario({
               </DialogDescription>
             </div>
 
-            <div className="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur border border-white/20 text-[#EA6A1E] flex items-center justify-center shrink-0">
+            <div className="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur border border-white/20 text-[#EA7A1E] flex items-center justify-center shrink-0">
               <Share2 className="w-6 h-6" />
             </div>
           </div>
@@ -630,7 +630,7 @@ export function ModalConviteUsuario({
           {/* BARRA DE AÇÕES RÁPIDAS (TOPO) */}
           <div className="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-2.5">
             <div className="flex items-center gap-2 text-slate-800 font-bold text-xs">
-              <Share2 className="w-4 h-4 text-[#EA6A1E]" />
+              <Share2 className="w-4 h-4 text-[#EA7A1E]" />
               <span>Canais de envio rápido:</span>
             </div>
 
@@ -663,10 +663,10 @@ export function ModalConviteUsuario({
                 variant="outline"
                 size="sm"
                 onClick={handleImprimirConvite}
-                className="border-[#002B49]/30 text-[#002B49] hover:bg-[#002B49]/10 font-bold text-xs h-8 gap-1.5"
+                className="border-[#0E1B3B]/30 text-[#0E1B3B] hover:bg-[#0E1B3B]/10 font-bold text-xs h-8 gap-1.5"
                 title="Gerar / Baixar versão em PDF imprimível"
               >
-                <Printer className="w-3.5 h-3.5 text-[#002B49]" />
+                <Printer className="w-3.5 h-3.5 text-[#0E1B3B]" />
                 <span>Baixar convite (PDF)</span>
               </Button>
             </div>
@@ -708,7 +708,7 @@ export function ModalConviteUsuario({
               {linkAtivacaoDisponivel && (
                 <div className="bg-white p-2.5 rounded-xl border border-amber-200/80 space-y-1 mt-1">
                   <Label className="text-[10px] font-bold text-amber-900 uppercase tracking-wider flex items-center gap-1">
-                    <ExternalLink className="w-3 h-3 text-[#EA6A1E]" /> Link Direto de Ativação /
+                    <ExternalLink className="w-3 h-3 text-[#EA7A1E]" /> Link Direto de Ativação /
                     Primeiro Acesso:
                   </Label>
                   <div className="flex items-center gap-2">
@@ -738,14 +738,14 @@ export function ModalConviteUsuario({
             className="bg-white rounded-2xl border-2 border-slate-200 overflow-hidden shadow-sm"
           >
             {/* Faixa superior do card com identidade visual AltGruas */}
-            <div className="bg-gradient-to-r from-[#002B49] to-[#072433] p-4 text-white flex items-center justify-between gap-3">
+            <div className="bg-gradient-to-r from-[#0E1B3B] to-[#0B162F] p-4 text-white flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#EA6A1E] text-white flex items-center justify-center font-bold shrink-0 shadow-sm">
+                <div className="w-10 h-10 rounded-xl bg-[#EA7A1E] text-white flex items-center justify-center font-bold shrink-0 shadow-sm">
                   <Building className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="font-extrabold text-sm sm:text-base tracking-tight text-white flex items-center gap-1.5">
-                    AltGruas <span className="text-[#EA6A1E]">Control</span>
+                    AltGruas <span className="text-[#EA7A1E]">Control</span>
                   </h3>
                   <p className="text-[11px] text-cyan-100">
                     Gestão de Frota, Gruas & Elevadores de Cremalheira
@@ -765,7 +765,7 @@ export function ModalConviteUsuario({
               {/* Saudação e identificação */}
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                 <div>
-                  <div className="text-base font-extrabold text-[#002B49]">
+                  <div className="text-base font-extrabold text-[#0E1B3B]">
                     Olá, {usuario.nome}!
                   </div>
                   <p className="text-xs text-slate-600 mt-0.5">
@@ -787,7 +787,7 @@ export function ModalConviteUsuario({
 
               {/* Apresentação oficial e NeRo */}
               <div className="p-3 bg-cyan-50/70 rounded-xl border border-cyan-200/80 text-cyan-950 space-y-1">
-                <span className="text-[11px] font-bold text-[#002B49] uppercase tracking-wider block">
+                <span className="text-[11px] font-bold text-[#0E1B3B] uppercase tracking-wider block">
                   Sobre o AltGruas Control:
                 </span>
                 <p className="text-xs leading-relaxed text-slate-700">
@@ -809,7 +809,7 @@ export function ModalConviteUsuario({
                 <div className="grid grid-cols-1 gap-2">
                   {/* Passo 1 */}
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-[#002B49] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-[#0E1B3B] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
                       1
                     </span>
                     <div className="min-w-0 space-y-1 flex-1">
@@ -825,10 +825,10 @@ export function ModalConviteUsuario({
                           href={linkPrincipalAcesso}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="font-mono text-xs text-[#002B49] hover:underline font-semibold truncate flex items-center gap-1"
+                          className="font-mono text-xs text-[#0E1B3B] hover:underline font-semibold truncate flex items-center gap-1"
                         >
                           <span>{linkPrincipalAcesso}</span>
-                          <ExternalLink className="w-3 h-3 text-[#EA6A1E] shrink-0" />
+                          <ExternalLink className="w-3 h-3 text-[#EA7A1E] shrink-0" />
                         </a>
                         <Button
                           type="button"
@@ -845,7 +845,7 @@ export function ModalConviteUsuario({
 
                   {/* Passo 2 */}
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-[#002B49] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-[#0E1B3B] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
                       2
                     </span>
                     <div className="space-y-1 flex-1">
@@ -873,7 +873,7 @@ export function ModalConviteUsuario({
 
                   {/* Passo 3 */}
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-[#002B49] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-[#0E1B3B] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
                       3
                     </span>
                     <div className="space-y-1 flex-1">
@@ -890,12 +890,12 @@ export function ModalConviteUsuario({
 
                   {/* Passo 4 */}
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-[#EA6A1E] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-[#EA7A1E] text-white flex items-center justify-center font-black text-xs shrink-0 mt-0.5">
                       4
                     </span>
                     <div className="space-y-1.5 flex-1">
                       <span className="font-bold text-slate-900 block text-xs flex items-center gap-1.5">
-                        <Smartphone className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                        <Smartphone className="w-3.5 h-3.5 text-[#EA7A1E]" />
                         Instale o app no celular ou computador (PWA)
                       </span>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] text-slate-600 pt-0.5">
@@ -946,7 +946,7 @@ export function ModalConviteUsuario({
                   <QRCodeSVG
                     value={linkPrincipalAcesso}
                     size={110}
-                    fgColor="#002B49"
+                    fgColor="#0E1B3B"
                     bgColor="#FFFFFF"
                     includeMargin={false}
                   />
@@ -956,18 +956,18 @@ export function ModalConviteUsuario({
               {/* Suporte da AltGruas editável */}
               <div className="p-3 bg-slate-100/80 rounded-xl border border-slate-200 text-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <Info className="w-4 h-4 text-[#002B49] shrink-0" />
+                  <Info className="w-4 h-4 text-[#0E1B3B] shrink-0" />
                   <span className="text-[11px] font-bold text-slate-800">
                     Suporte & Contato AltGruas:
                   </span>
                 </div>
                 <div className="flex items-center gap-3 text-[11px] text-slate-700 font-medium">
                   <span className="flex items-center gap-1">
-                    <Mail className="w-3 h-3 text-[#EA6A1E]" /> {contatoSuporte}
+                    <Mail className="w-3 h-3 text-[#EA7A1E]" /> {contatoSuporte}
                   </span>
                   {telefoneSuporte && (
                     <span className="flex items-center gap-1">
-                      <Phone className="w-3 h-3 text-[#002B49]" /> {telefoneSuporte}
+                      <Phone className="w-3 h-3 text-[#0E1B3B]" /> {telefoneSuporte}
                     </span>
                   )}
                 </div>
@@ -1062,7 +1062,7 @@ export function ModalConviteUsuario({
                 type="button"
                 size="sm"
                 onClick={onConviteEnviado}
-                className="bg-[#EA6A1E] hover:bg-[#D55C15] text-white font-bold text-xs gap-1.5 shadow-sm"
+                className="bg-[#EA7A1E] hover:bg-[#D56B15] text-white font-bold text-xs gap-1.5 shadow-sm"
                 title="Registra que o convite foi despachado e atualiza a solicitação para aprovada"
               >
                 <CheckCircle2 className="w-3.5 h-3.5 text-white" />
@@ -1074,7 +1074,7 @@ export function ModalConviteUsuario({
               type="button"
               size="sm"
               onClick={handleEnviarWhatsApp}
-              className="bg-[#002B49] hover:bg-[#072433] text-white font-bold text-xs gap-1.5 shadow-sm"
+              className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold text-xs gap-1.5 shadow-sm"
             >
               <MessageCircle className="w-3.5 h-3.5 text-[#25D366]" />
               <span>Enviar WhatsApp</span>

@@ -28,7 +28,7 @@ interface OnboardingContextType {
   isTutorialVistoPorPerfil: (perfilId: PerfilId) => boolean
   marcarTutorialComoVisto: (perfilId: PerfilId) => void
   redefinirTutorialPerfil: (perfilId: PerfilId) => void
-  // Dicas contextuais (balão laranja #F48024)
+  // Dicas contextuais (balão laranja #F48224)
   dicaAtiva: DefinicaoDicaContextual | null
   dispararDicaContextual: (dicaId: DicaContextualId) => void
   fecharDicaAtiva: () => void

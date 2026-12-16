@@ -193,7 +193,7 @@ export default function Obras() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Building2 className="w-6 h-6 text-[#004A99]" />
+            <Building2 className="w-6 h-6 text-[#1D3A7C]" />
             <h2 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               OBRAS
             </h2>
@@ -238,7 +238,7 @@ export default function Obras() {
             <select
               value={filtroConstrutora}
               onChange={(e) => setFiltroConstrutora(e.target.value)}
-              className="h-10 px-3 text-xs rounded-xl border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#004A99] shrink-0"
+              className="h-10 px-3 text-xs rounded-xl border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#1D3A7C] shrink-0"
             >
               <option value="todos">Todas as Construtoras ({obras.length})</option>
               {construtoras.map((c) => (
@@ -269,7 +269,7 @@ export default function Obras() {
       {/* GRADE DIRETA DE CARDS GRANDES DE OBRAS (PADRÃO CLIENTES E EQUIPAMENTOS) */}
       {obras.length === 0 ? (
         <div className="bg-white p-12 text-center rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
-          <div className="w-14 h-14 rounded-2xl bg-blue-50 text-[#004A99] flex items-center justify-center mx-auto shadow-sm">
+          <div className="w-14 h-14 rounded-2xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center mx-auto shadow-sm">
             <Building2 className="w-7 h-7" />
           </div>
           <div className="max-w-md mx-auto space-y-2">
@@ -285,7 +285,7 @@ export default function Obras() {
             </p>
           </div>
           {canManageFleet && (
-            <p className="text-xs text-[#004A99] font-semibold">
+            <p className="text-xs text-[#1D3A7C] font-semibold">
               Para cadastrar novas obras, acesse a aba <strong>Central de Cadastros</strong>.
             </p>
           )}
@@ -355,7 +355,7 @@ export default function Obras() {
                   descricao={
                     <span className="block text-xs text-slate-600 space-y-1">
                       <span className="flex items-start gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-[#004A99] shrink-0 mt-0.5" />
+                        <MapPin className="w-3.5 h-3.5 text-[#1D3A7C] shrink-0 mt-0.5" />
                         <span className="line-clamp-2">
                           {obra.endereco || 'Endereço não informado'}
                         </span>
@@ -408,7 +408,7 @@ export default function Obras() {
                       {/* Status de Pendência / Rotinas em dia */}
                       {proximaPendencia ? (
                         <div className="p-2 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex items-center gap-1.5">
-                          <AlertTriangle className="w-3.5 h-3.5 text-[#F48024] shrink-0" />
+                          <AlertTriangle className="w-3.5 h-3.5 text-[#F48224] shrink-0" />
                           <span className="truncate text-[11px] font-semibold">
                             {proximaPendencia.titulo}
                           </span>
@@ -426,7 +426,7 @@ export default function Obras() {
                         <button
                           type="button"
                           onClick={(e) => abrirModalEditarObra(e, obra)}
-                          className="p-1.5 rounded-lg text-slate-400 hover:text-[#004A99] hover:bg-slate-100 transition-colors"
+                          className="p-1.5 rounded-lg text-slate-400 hover:text-[#1D3A7C] hover:bg-slate-100 transition-colors"
                           title="Editar obra"
                         >
                           <Pencil className="w-3.5 h-3.5" />
@@ -459,8 +459,8 @@ export default function Obras() {
       <Dialog open={modalObraAberto} onOpenChange={setModalObraAberto}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle className="text-lg font-bold text-[#0F4C5C] flex items-center gap-2">
-              <Building2 className="w-5 h-5 text-[#FF8C42]" />
+            <DialogTitle className="text-lg font-bold text-[#142857] flex items-center gap-2">
+              <Building2 className="w-5 h-5 text-[#FF9742]" />
               {obraEmEdicao ? 'Editar Obra Cadastrada' : 'Cadastrar Nova Obra'}
             </DialogTitle>
             <DialogDescription>
@@ -499,7 +499,7 @@ export default function Obras() {
                     if (match.contato && !contato) setContato(match.contato)
                   }
                 }}
-                className="mt-1 w-full h-9 rounded-md border border-slate-200 bg-white px-3 py-1 text-xs shadow-sm focus:border-[#0F4C5C] focus:outline-none"
+                className="mt-1 w-full h-9 rounded-md border border-slate-200 bg-white px-3 py-1 text-xs shadow-sm focus:border-[#142857] focus:outline-none"
               >
                 <option value="">Selecione ou digite abaixo manualmente...</option>
                 {construtoras.map((c) => (
@@ -602,7 +602,7 @@ export default function Obras() {
                 type="button"
                 size="sm"
                 onClick={handleSalvarObra}
-                className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold"
+                className="bg-[#142857] hover:bg-[#112146] text-white font-bold"
               >
                 {obraEmEdicao ? 'Salvar Alterações' : 'Salvar Obra'}
               </Button>
@@ -644,7 +644,7 @@ export default function Obras() {
               return (
                 <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-amber-950">
-                    <AlertTriangle className="w-4 h-4 text-[#FF8C42] shrink-0" />
+                    <AlertTriangle className="w-4 h-4 text-[#FF9742] shrink-0" />
                     <span>O que acontecerá com os registros vinculados:</span>
                   </div>
                   <ul className="list-disc list-inside space-y-1 text-[11px] text-amber-900 pl-1">

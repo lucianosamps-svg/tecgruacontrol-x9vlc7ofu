@@ -321,7 +321,7 @@ export function ModalFichaModelo({
         <DialogHeader>
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <Layers className="w-5 h-5 text-[#004A99]" />
+              <Layers className="w-5 h-5 text-[#1D3A7C]" />
               <DialogTitle className="text-base font-black text-slate-900 uppercase tracking-tight">
                 {modelo
                   ? `Modelo: ${modelo.fabricante} ${modelo.modeloComercial}`
@@ -347,7 +347,7 @@ export function ModalFichaModelo({
             onClick={() => setAbaAtiva('identificacao')}
             className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
               abaAtiva === 'identificacao'
-                ? 'bg-[#004A99] text-white shadow-xs'
+                ? 'bg-[#1D3A7C] text-white shadow-xs'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
@@ -360,7 +360,7 @@ export function ModalFichaModelo({
             onClick={() => setAbaAtiva('ranking')}
             className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
               abaAtiva === 'ranking'
-                ? 'bg-[#004A99] text-white shadow-xs'
+                ? 'bg-[#1D3A7C] text-white shadow-xs'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
@@ -376,7 +376,7 @@ export function ModalFichaModelo({
             onClick={() => setAbaAtiva('ferramentas')}
             className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
               abaAtiva === 'ferramentas'
-                ? 'bg-[#004A99] text-white shadow-xs'
+                ? 'bg-[#1D3A7C] text-white shadow-xs'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
@@ -389,13 +389,13 @@ export function ModalFichaModelo({
             onClick={() => setAbaAtiva('epis')}
             className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
               abaAtiva === 'epis'
-                ? 'bg-[#004A99] text-white shadow-xs'
+                ? 'bg-[#1D3A7C] text-white shadow-xs'
                 : 'text-slate-600 hover:bg-slate-100'
             }`}
           >
             <ShieldCheck className="w-3.5 h-3.5" />
             EPIs ({epis.length})
-            <span className="text-[10px] px-1 py-0.2 rounded bg-blue-100 text-[#004A99] font-bold">
+            <span className="text-[10px] px-1 py-0.2 rounded bg-blue-100 text-[#1D3A7C] font-bold">
               Cliente vê
             </span>
           </button>
@@ -605,7 +605,7 @@ export function ModalFichaModelo({
                     <Label className="text-xs font-bold text-slate-800">
                       Complexidade Técnica (40%) *
                     </Label>
-                    <span className="text-xs font-bold text-[#004A99]">
+                    <span className="text-xs font-bold text-[#1D3A7C]">
                       Nota {rankingAtual.complexidadeTecnica}
                     </span>
                   </div>
@@ -618,7 +618,7 @@ export function ModalFichaModelo({
                     onChange={(e) =>
                       setRankingAtual({ complexidadeTecnica: Number(e.target.value) })
                     }
-                    className="w-full cursor-pointer accent-[#004A99]"
+                    className="w-full cursor-pointer accent-[#1D3A7C]"
                   />
                   <span className="text-[10px] text-slate-400 block">
                     1 = Muito simples · 5 = Altíssima complexidade
@@ -630,7 +630,7 @@ export function ModalFichaModelo({
                     <Label className="text-xs font-bold text-slate-800">
                       Exigência de Recursos (40%) *
                     </Label>
-                    <span className="text-xs font-bold text-[#004A99]">
+                    <span className="text-xs font-bold text-[#1D3A7C]">
                       Nota {rankingAtual.exigenciaRecursos}
                     </span>
                   </div>
@@ -641,7 +641,7 @@ export function ModalFichaModelo({
                     step="1"
                     value={rankingAtual.exigenciaRecursos}
                     onChange={(e) => setRankingAtual({ exigenciaRecursos: Number(e.target.value) })}
-                    className="w-full cursor-pointer accent-[#004A99]"
+                    className="w-full cursor-pointer accent-[#1D3A7C]"
                   />
                   <span className="text-[10px] text-slate-400 block">
                     Guindastes pesados, batedores, carretas especiais
@@ -653,7 +653,7 @@ export function ModalFichaModelo({
                     <Label className="text-xs font-bold text-slate-800">
                       Exigência de Equipe (20%) *
                     </Label>
-                    <span className="text-xs font-bold text-[#004A99]">
+                    <span className="text-xs font-bold text-[#1D3A7C]">
                       Nota {rankingAtual.exigenciaEquipe}
                     </span>
                   </div>
@@ -664,7 +664,7 @@ export function ModalFichaModelo({
                     step="1"
                     value={rankingAtual.exigenciaEquipe}
                     onChange={(e) => setRankingAtual({ exigenciaEquipe: Number(e.target.value) })}
-                    className="w-full cursor-pointer accent-[#004A99]"
+                    className="w-full cursor-pointer accent-[#1D3A7C]"
                   />
                   <span className="text-[10px] text-slate-400 block">
                     Quantidade e prontidão da equipe em solo/torre
@@ -730,7 +730,7 @@ export function ModalFichaModelo({
                       type="checkbox"
                       checked={rankingAtual.exigeEspecialista}
                       onChange={(e) => setRankingAtual({ exigeEspecialista: e.target.checked })}
-                      className="rounded border-slate-300 text-[#004A99] w-4 h-4"
+                      className="rounded border-slate-300 text-[#1D3A7C] w-4 h-4"
                     />
                     Exige Especialista AltGruas
                   </label>
@@ -783,7 +783,7 @@ export function ModalFichaModelo({
                     type="button"
                     size="sm"
                     onClick={adicionarFerramenta}
-                    className="bg-[#004A99] hover:bg-[#003875] text-white text-xs h-8 px-3 rounded-lg gap-1"
+                    className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs h-8 px-3 rounded-lg gap-1"
                   >
                     <Plus className="w-3.5 h-3.5" /> Adicionar Ferramenta
                   </Button>
@@ -938,7 +938,7 @@ export function ModalFichaModelo({
                     type="button"
                     size="sm"
                     onClick={adicionarEpi}
-                    className="bg-[#004A99] hover:bg-[#003875] text-white text-xs h-8 px-3 rounded-lg gap-1"
+                    className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs h-8 px-3 rounded-lg gap-1"
                   >
                     <Plus className="w-3.5 h-3.5" /> Adicionar EPI
                   </Button>
@@ -1086,7 +1086,7 @@ export function ModalFichaModelo({
               disabled={salvando}
               onClick={handleSalvar}
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
             >
               {salvando ? (
                 <>

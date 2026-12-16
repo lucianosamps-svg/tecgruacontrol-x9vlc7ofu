@@ -331,7 +331,7 @@ export default function Clientes() {
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <div className="flex items-center gap-2">
-              <Building2 className="w-6 h-6 text-[#004A99]" />
+              <Building2 className="w-6 h-6 text-[#1D3A7C]" />
               <h1 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
                 CLIENTES & OBRAS ATENDIDAS
               </h1>
@@ -342,7 +342,7 @@ export default function Clientes() {
           </div>
 
           <div className="flex items-center gap-2">
-            <Badge className="bg-[#004A99] text-white font-bold text-xs px-3 py-1 border-none shadow-sm">
+            <Badge className="bg-[#1D3A7C] text-white font-bold text-xs px-3 py-1 border-none shadow-sm">
               {obrasAtendidasTecnico.length} obra{obrasAtendidasTecnico.length !== 1 ? 's' : ''}{' '}
               designada{obrasAtendidasTecnico.length !== 1 ? 's' : ''}
             </Badge>
@@ -415,7 +415,7 @@ export default function Clientes() {
                     descricao={
                       <span className="block text-xs text-slate-600 space-y-1">
                         <span className="flex items-start gap-1.5">
-                          <MapPin className="w-3.5 h-3.5 text-[#004A99] shrink-0 mt-0.5" />
+                          <MapPin className="w-3.5 h-3.5 text-[#1D3A7C] shrink-0 mt-0.5" />
                           <span className="line-clamp-2">
                             {obra.endereco || 'Endereço não informado'}
                           </span>
@@ -449,7 +449,7 @@ export default function Clientes() {
                               Equipamentos ({equipamentosAlocados.length}):
                             </span>
                             {totalAtendimentos > 0 && (
-                              <span className="font-semibold text-[#004A99] flex items-center gap-1">
+                              <span className="font-semibold text-[#1D3A7C] flex items-center gap-1">
                                 <Wrench className="w-3 h-3" />
                                 {totalAtendimentos} atendimento{totalAtendimentos > 1 ? 's' : ''}
                               </span>
@@ -504,7 +504,7 @@ export default function Clientes() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Building2 className="w-6 h-6 text-[#004A99]" />
+            <Building2 className="w-6 h-6 text-[#1D3A7C]" />
             <h1 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               CLIENTES & EMPRESAS
             </h1>
@@ -522,7 +522,7 @@ export default function Clientes() {
           onClick={() => setFiltroTipo(filtroTipo === 'construtora' ? 'todos' : 'construtora')}
           className={`p-4 rounded-2xl bg-white border cursor-pointer transition-all shadow-sm ${
             filtroTipo === 'construtora'
-              ? 'ring-2 ring-[#004A99] border-[#004A99]'
+              ? 'ring-2 ring-[#1D3A7C] border-[#1D3A7C]'
               : 'border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -530,7 +530,7 @@ export default function Clientes() {
             <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
               Construtoras
             </span>
-            <Building2 className="w-4 h-4 text-[#004A99]" />
+            <Building2 className="w-4 h-4 text-[#1D3A7C]" />
           </div>
           <div className="text-2xl font-black text-[#1A1A1A] mt-2">
             {clientes.filter((c) => c.tipo === 'construtora').length}
@@ -542,7 +542,7 @@ export default function Clientes() {
           onClick={() => setFiltroTipo(filtroTipo === 'locadora' ? 'todos' : 'locadora')}
           className={`p-4 rounded-2xl bg-white border cursor-pointer transition-all shadow-sm ${
             filtroTipo === 'locadora'
-              ? 'ring-2 ring-[#F48024] border-[#F48024]'
+              ? 'ring-2 ring-[#F48224] border-[#F48224]'
               : 'border-slate-200 hover:border-slate-300'
           }`}
         >
@@ -550,7 +550,7 @@ export default function Clientes() {
             <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
               Locadoras
             </span>
-            <Truck className="w-4 h-4 text-[#F48024]" />
+            <Truck className="w-4 h-4 text-[#F48224]" />
           </div>
           <div className="text-2xl font-black text-[#1A1A1A] mt-2">
             {clientes.filter((c) => c.tipo === 'locadora').length}
@@ -602,7 +602,7 @@ export default function Clientes() {
             variant={filtroTipo === 'todos' ? 'default' : 'outline'}
             onClick={() => setFiltroTipo('todos')}
             className={`text-xs h-8 rounded-lg ${
-              filtroTipo === 'todos' ? 'bg-[#004A99] text-white' : ''
+              filtroTipo === 'todos' ? 'bg-[#1D3A7C] text-white' : ''
             }`}
           >
             Todos ({clientes.length})
@@ -612,7 +612,7 @@ export default function Clientes() {
             variant={filtroTipo === 'construtora' ? 'default' : 'outline'}
             onClick={() => setFiltroTipo('construtora')}
             className={`text-xs h-8 rounded-lg ${
-              filtroTipo === 'construtora' ? 'bg-[#004A99] text-white' : ''
+              filtroTipo === 'construtora' ? 'bg-[#1D3A7C] text-white' : ''
             }`}
           >
             Construtora
@@ -622,7 +622,7 @@ export default function Clientes() {
             variant={filtroTipo === 'locadora' ? 'default' : 'outline'}
             onClick={() => setFiltroTipo('locadora')}
             className={`text-xs h-8 rounded-lg ${
-              filtroTipo === 'locadora' ? 'bg-[#F48024] text-white' : ''
+              filtroTipo === 'locadora' ? 'bg-[#F48224] text-white' : ''
             }`}
           >
             Locadora
@@ -721,7 +721,7 @@ export default function Clientes() {
                           e.stopPropagation()
                           abrirModalEdicao(cli)
                         }}
-                        className="p-1.5 text-slate-400 hover:text-[#004A99] hover:bg-slate-100 rounded-lg transition-colors"
+                        className="p-1.5 text-slate-400 hover:text-[#1D3A7C] hover:bg-slate-100 rounded-lg transition-colors"
                         title="Editar empresa"
                       >
                         <Edit2 className="w-3.5 h-3.5" />
@@ -768,7 +768,7 @@ export default function Clientes() {
                   onClick={() => setTipo('construtora')}
                   className={`py-2 px-3 text-xs font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                     tipo === 'construtora'
-                      ? 'bg-[#004A99] text-white border-[#004A99]'
+                      ? 'bg-[#1D3A7C] text-white border-[#1D3A7C]'
                       : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                   }`}
                 >
@@ -780,7 +780,7 @@ export default function Clientes() {
                   onClick={() => setTipo('locadora')}
                   className={`py-2 px-3 text-xs font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                     tipo === 'locadora'
-                      ? 'bg-[#F48024] text-white border-[#F48024]'
+                      ? 'bg-[#F48224] text-white border-[#F48224]'
                       : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                   }`}
                 >
@@ -888,7 +888,7 @@ export default function Clientes() {
               <Button
                 type="submit"
                 disabled={salvando}
-                className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs"
+                className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs"
               >
                 {salvando
                   ? 'Salvando...'

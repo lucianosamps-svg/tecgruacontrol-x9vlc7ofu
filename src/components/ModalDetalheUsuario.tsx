@@ -251,11 +251,11 @@ export function ModalDetalheUsuario({
       <DialogContent className="max-w-lg">
         <DialogHeader>
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-2xl bg-[#002B49]/10 text-[#002B49] flex items-center justify-center font-black text-base shrink-0">
+            <div className="w-12 h-12 rounded-2xl bg-[#0E1B3B]/10 text-[#0E1B3B] flex items-center justify-center font-black text-base shrink-0">
               {iniciais}
             </div>
             <div>
-              <DialogTitle className="text-lg font-bold text-[#002B49] flex items-center gap-2">
+              <DialogTitle className="text-lg font-bold text-[#0E1B3B] flex items-center gap-2">
                 <span>{usuario.nome}</span>
               </DialogTitle>
               <DialogDescription className="text-xs text-slate-500">
@@ -354,7 +354,7 @@ export function ModalDetalheUsuario({
                           onOpenChange(false)
                           onAbrirConvite(usuario)
                         }}
-                        className="h-7 px-2.5 text-[11px] font-bold bg-[#EA6A1E] hover:bg-[#DD5D12] text-white gap-1.5 shadow-sm"
+                        className="h-7 px-2.5 text-[11px] font-bold bg-[#EA7A1E] hover:bg-[#DD6D12] text-white gap-1.5 shadow-sm"
                         title="Abrir convite personalizado completo (WhatsApp, PDF, cópia)"
                       >
                         <Send className="w-3 h-3 text-white" />
@@ -430,14 +430,14 @@ export function ModalDetalheUsuario({
             <div className="p-3.5 bg-amber-50/70 rounded-2xl border border-amber-200/80 space-y-2.5">
               <div className="flex items-center justify-between">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-amber-900 flex items-center gap-1.5">
-                  <Building className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                  <Building className="w-3.5 h-3.5 text-[#EA7A1E]" />
                   Construtora Vinculada
                 </span>
                 {construtoraVinculadaObj && onNavegarParaConstrutora && (
                   <button
                     type="button"
                     onClick={handleIrParaConstrutora}
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#002B49] hover:text-[#EA6A1E] hover:underline focus:outline-none focus:ring-2 focus:ring-[#002B49] rounded"
+                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#0E1B3B] hover:text-[#EA7A1E] hover:underline focus:outline-none focus:ring-2 focus:ring-[#0E1B3B] rounded"
                     title={`Abrir detalhes da construtora ${construtoraVinculadaObj.nome}`}
                   >
                     <span>Ver detalhes da construtora</span>
@@ -496,7 +496,7 @@ export function ModalDetalheUsuario({
                       size="sm"
                       variant="outline"
                       onClick={handleIrParaConstrutora}
-                      className="h-7 text-xs border-[#002B49]/30 text-[#002B49] hover:bg-[#002B49]/10 font-bold gap-1"
+                      className="h-7 text-xs border-[#0E1B3B]/30 text-[#0E1B3B] hover:bg-[#0E1B3B]/10 font-bold gap-1"
                     >
                       <span>Abrir</span>
                       <ExternalLink className="w-3 h-3" />

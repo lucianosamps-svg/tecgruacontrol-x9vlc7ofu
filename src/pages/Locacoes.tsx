@@ -176,24 +176,24 @@ export default function Locacoes() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6">
       <div className="mx-auto max-w-6xl space-y-4">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div>
-            <h1 className="text-2xl font-bold text-[#0F4C5C]">Locações</h1>
+            <h1 className="text-2xl font-bold text-[#142857]">Locações</h1>
             <p className="text-sm text-slate-500">
               Equipamento × locatária × obra × período — o vínculo que conecta a frota às obras.
             </p>
           </div>
           <Dialog open={aberto} onOpenChange={setAberto}>
             <DialogTrigger asChild>
-              <Button className="bg-[#FF8C42] hover:bg-[#e67d36] text-white">
+              <Button className="bg-[#FF9742] hover:bg-[#E68536] text-white">
                 <Plus className="w-4 h-4 mr-2" /> Nova locação
               </Button>
             </DialogTrigger>
             <DialogContent className="sm:max-w-lg">
               <DialogHeader>
-                <DialogTitle className="text-[#0F4C5C]">Nova locação</DialogTitle>
+                <DialogTitle className="text-[#142857]">Nova locação</DialogTitle>
                 <DialogDescription>
                   Um equipamento só pode ter UMA locação ativa por vez.
                 </DialogDescription>
@@ -290,7 +290,7 @@ export default function Locacoes() {
                   Cancelar
                 </Button>
                 <Button
-                  className="bg-[#FF8C42] hover:bg-[#e67d36] text-white"
+                  className="bg-[#FF9742] hover:bg-[#E68536] text-white"
                   onClick={handleCriar}
                   disabled={salvando}
                 >
@@ -318,7 +318,7 @@ export default function Locacoes() {
               </CardTitle>
             </CardHeader>
             <CardContent>
-              <div className="text-2xl font-bold text-[#0F4C5C]">
+              <div className="text-2xl font-bold text-[#142857]">
                 {equipamentosLivres < 0 ? 0 : equipamentosLivres}
               </div>
             </CardContent>
@@ -381,7 +381,7 @@ export default function Locacoes() {
                   <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="font-semibold text-[#0F4C5C]">
+                        <span className="font-semibold text-[#142857]">
                           {nomeEquipamento(l.equipamentoId)}
                         </span>
                         {(() => {

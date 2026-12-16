@@ -176,7 +176,7 @@ export const mapearAssinatura = (row: any): AssinaturaWhitelabel => ({
   dataVencimento: row.data_vencimento || new Date().toISOString().split('T')[0],
   brandNome: row.brand_nome || '',
   brandLogoUrl: row.brand_logo_url || '',
-  brandCor: row.brand_cor || '#0F4C5C',
+  brandCor: row.brand_cor || '#142857',
   chavePixAdmin: row.chave_pix_admin || 'financeiro@altgruas.com.br',
   titularPixAdmin: row.titular_pix_admin || 'AltGruas Equipamentos e Locações Ltda',
   bancoPixAdmin: row.banco_pix_admin || 'Banco do Brasil / Chave E-mail',
@@ -347,7 +347,7 @@ export const criarAssinaturaWhitelabel = async (
     data_vencimento: dataVencimento.toISOString().split('T')[0],
     brand_nome: payload.brandNome?.trim() || payload.empresaNome.trim(),
     brand_logo_url: payload.brandLogoUrl?.trim() || '',
-    brand_cor: payload.brandCor?.trim() || '#0F4C5C',
+    brand_cor: payload.brandCor?.trim() || '#142857',
     observacoes: payload.observacoes?.trim() || '',
   }
 
@@ -365,7 +365,7 @@ export const criarAssinaturaWhitelabel = async (
       await salvarBrandPortal(payload.clienteId, {
         nome: payload.brandNome?.trim() || payload.empresaNome.trim(),
         logoUrl: payload.brandLogoUrl?.trim() || '',
-        cor: payload.brandCor?.trim() || '#0F4C5C',
+        cor: payload.brandCor?.trim() || '#142857',
       })
     } catch (e) {
       console.warn('Aviso ao sincronizar marca do cliente:', e)
@@ -385,7 +385,7 @@ export const atualizarBrandingAssinatura = async (
     .update({
       brand_nome: brand.nome || '',
       brand_logo_url: brand.logoUrl || '',
-      brand_cor: brand.cor || '#0F4C5C',
+      brand_cor: brand.cor || '#142857',
       updated_at: new Date().toISOString(),
     })
     .eq('id', assinaturaId)

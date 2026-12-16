@@ -77,7 +77,7 @@ export function ModalEditarDataHoraAtendimento({
       <DialogContent className="max-w-md">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2">
-            <Clock className="h-4 w-4 text-[#004A99]" />
+            <Clock className="h-4 w-4 text-[#1D3A7C]" />
             Editar data e hora do atendimento {agendamento.codigo ? `· ${agendamento.codigo}` : ''}
           </DialogTitle>
           <DialogDescription>

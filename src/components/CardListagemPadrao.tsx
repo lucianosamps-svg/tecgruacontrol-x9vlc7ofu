@@ -63,10 +63,10 @@ export function CardListagemPadrao({
     switch (cor) {
       case 'laranja':
         return {
-          iconeBg: 'bg-[#F48024]/10 text-[#F48024]',
-          badge: 'bg-[#F48024] text-white hover:bg-[#F48024] border-none',
-          botao: 'bg-[#F48024] hover:bg-[#E06F16] text-white',
-          hoverBorder: 'hover:border-[#F48024]/50',
+          iconeBg: 'bg-[#F48224]/10 text-[#F48224]',
+          badge: 'bg-[#F48224] text-white hover:bg-[#F48224] border-none',
+          botao: 'bg-[#F48224] hover:bg-[#E07116] text-white',
+          hoverBorder: 'hover:border-[#F48224]/50',
         }
       case 'verde':
         return {
@@ -80,16 +80,16 @@ export function CardListagemPadrao({
         return {
           iconeBg: 'bg-slate-100 text-slate-700',
           badge: 'border-slate-300 text-slate-600 bg-white hover:bg-slate-50',
-          botao: 'bg-[#004A99] hover:bg-[#003875] text-white',
-          hoverBorder: 'hover:border-[#004A99]/50',
+          botao: 'bg-[#1D3A7C] hover:bg-[#162C5F] text-white',
+          hoverBorder: 'hover:border-[#1D3A7C]/50',
         }
       case 'azul':
       default:
         return {
-          iconeBg: 'bg-[#004A99]/10 text-[#004A99]',
-          badge: 'bg-[#004A99] text-white hover:bg-[#004A99] border-none',
-          botao: 'bg-[#004A99] hover:bg-[#003875] text-white',
-          hoverBorder: 'hover:border-[#004A99]/50',
+          iconeBg: 'bg-[#1D3A7C]/10 text-[#1D3A7C]',
+          badge: 'bg-[#1D3A7C] text-white hover:bg-[#1D3A7C] border-none',
+          botao: 'bg-[#1D3A7C] hover:bg-[#162C5F] text-white',
+          hoverBorder: 'hover:border-[#1D3A7C]/50',
         }
     }
   }
@@ -142,7 +142,7 @@ export function CardListagemPadrao({
           {subtitulo && (
             <div className="text-[11px] font-mono text-slate-500 font-semibold">{subtitulo}</div>
           )}
-          <CardTitle className="text-base sm:text-lg font-black text-slate-900 group-hover:text-[#004A99] transition-colors leading-tight line-clamp-1">
+          <CardTitle className="text-base sm:text-lg font-black text-slate-900 group-hover:text-[#1D3A7C] transition-colors leading-tight line-clamp-1">
             {titulo}
           </CardTitle>
         </div>

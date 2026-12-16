@@ -84,7 +84,7 @@ export default function WhitelabelConfig() {
   const [clienteId, setClienteId] = useState('')
   const [nome, setNome] = useState('')
   const [logoUrl, setLogoUrl] = useState('')
-  const [cor, setCor] = useState('#0F4C5C')
+  const [cor, setCor] = useState('#142857')
   const [salvando, setSalvando] = useState(false)
 
   // Assinantes
@@ -137,7 +137,7 @@ export default function WhitelabelConfig() {
     const m = marcas.find((x) => x.clienteId === id)
     setNome(m?.nome || '')
     setLogoUrl(m?.logoUrl || '')
-    setCor(m?.cor || '#0F4C5C')
+    setCor(m?.cor || '#142857')
   }
 
   const salvarMarca = async () => {
@@ -286,16 +286,16 @@ export default function WhitelabelConfig() {
   )
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6 space-y-6">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6 space-y-6">
       <div className="mx-auto max-w-5xl space-y-6">
         {/* Topo do Módulo */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
-              <h1 className="text-2xl font-black text-[#004A99] tracking-tight">
+              <h1 className="text-2xl font-black text-[#1D3A7C] tracking-tight">
                 Whitelabel & Licenças
               </h1>
-              <Badge className="bg-[#F48024] text-white font-bold text-xs">
+              <Badge className="bg-[#F48224] text-white font-bold text-xs">
                 {brl(590)} a {brl(2190)} / mês
               </Badge>
             </div>
@@ -307,10 +307,10 @@ export default function WhitelabelConfig() {
 
           <Button
             asChild
-            className="bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold h-10 px-4 rounded-xl shadow-sm gap-1.5 self-start sm:self-auto"
+            className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold h-10 px-4 rounded-xl shadow-sm gap-1.5 self-start sm:self-auto"
           >
             <Link to="/checkout-whitelabel">
-              <PlusCircle className="w-4 h-4 text-[#F48024]" />
+              <PlusCircle className="w-4 h-4 text-[#F48224]" />
               <span>Abrir Checkout de Licença</span>
             </Link>
           </Button>
@@ -332,7 +332,7 @@ export default function WhitelabelConfig() {
             <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
               Receita Mensal Whitelabel
             </span>
-            <div className="text-2xl font-black text-[#004A99]">
+            <div className="text-2xl font-black text-[#1D3A7C]">
               {faturamentoMensalWhitelabel.toLocaleString('pt-BR', {
                 style: 'currency',
                 currency: 'BRL',
@@ -347,7 +347,7 @@ export default function WhitelabelConfig() {
             <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
               Clientes com Marca Configurada
             </span>
-            <div className="text-2xl font-black text-[#F48024]">
+            <div className="text-2xl font-black text-[#F48224]">
               {marcas.filter((m) => m.nome).length}
             </div>
             <p className="text-[11px] text-slate-500">
@@ -363,7 +363,7 @@ export default function WhitelabelConfig() {
             variant={abaAtiva === 'assinantes' ? 'default' : 'outline'}
             onClick={() => setAbaAtiva('assinantes')}
             className={`text-xs h-9 rounded-xl font-bold ${
-              abaAtiva === 'assinantes' ? 'bg-[#004A99] text-white' : 'text-slate-700'
+              abaAtiva === 'assinantes' ? 'bg-[#1D3A7C] text-white' : 'text-slate-700'
             }`}
           >
             <CreditCard className="w-3.5 h-3.5 mr-1.5" />
@@ -375,10 +375,10 @@ export default function WhitelabelConfig() {
             variant={abaAtiva === 'marca' ? 'default' : 'outline'}
             onClick={() => setAbaAtiva('marca')}
             className={`text-xs h-9 rounded-xl font-bold ${
-              abaAtiva === 'marca' ? 'bg-[#004A99] text-white' : 'text-slate-700'
+              abaAtiva === 'marca' ? 'bg-[#1D3A7C] text-white' : 'text-slate-700'
             }`}
           >
-            <Palette className="w-3.5 h-3.5 mr-1.5 text-[#F48024]" />
+            <Palette className="w-3.5 h-3.5 mr-1.5 text-[#F48224]" />
             <span>Cadastro & Branding de Clientes</span>
           </Button>
         </div>
@@ -389,7 +389,7 @@ export default function WhitelabelConfig() {
             <CardHeader className="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <CardTitle className="text-base font-black text-slate-900 flex items-center gap-2">
-                  <Building2 className="w-4 h-4 text-[#004A99]" />
+                  <Building2 className="w-4 h-4 text-[#1D3A7C]" />
                   Empresas Licenciadas
                 </CardTitle>
                 <CardDescription className="text-xs text-slate-500">
@@ -423,7 +423,7 @@ export default function WhitelabelConfig() {
                   <Button
                     asChild
                     size="sm"
-                    className="bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold rounded-xl mt-2"
+                    className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold rounded-xl mt-2"
                   >
                     <Link to="/checkout-whitelabel">Simular Contratação no Checkout</Link>
                   </Button>
@@ -456,7 +456,7 @@ export default function WhitelabelConfig() {
                               <div className="flex items-center gap-2.5">
                                 <div
                                   className="w-3.5 h-3.5 rounded-full shrink-0 shadow-sm"
-                                  style={{ backgroundColor: ass.brandCor || '#0F4C5C' }}
+                                  style={{ backgroundColor: ass.brandCor || '#142857' }}
                                 />
                                 <div>
                                   <div className="font-bold text-slate-900">{ass.empresaNome}</div>
@@ -575,7 +575,7 @@ export default function WhitelabelConfig() {
                                     size="sm"
                                     onClick={() => abrirCobranca(ass, 'BOLETO')}
                                     disabled={emitindoCobranca === ass.id}
-                                    className="h-7 px-2 text-[11px] rounded-lg bg-[#004A99] hover:bg-[#003875] text-white font-bold"
+                                    className="h-7 px-2 text-[11px] rounded-lg bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold"
                                     title="Emitir boleto do ciclo no Asaas"
                                   >
                                     <FileText className="w-3 h-3 mr-1" />
@@ -632,8 +632,8 @@ export default function WhitelabelConfig() {
           <div className="space-y-4">
             <Card className="border border-slate-200 bg-white rounded-3xl shadow-sm">
               <CardHeader className="pb-2">
-                <CardTitle className="text-base text-[#004A99] flex items-center gap-2">
-                  <Palette className="w-4 h-4 text-[#F48024]" /> Configurar Marca de Cliente
+                <CardTitle className="text-base text-[#1D3A7C] flex items-center gap-2">
+                  <Palette className="w-4 h-4 text-[#F48224]" /> Configurar Marca de Cliente
                 </CardTitle>
                 <CardDescription className="text-xs text-slate-500">
                   Cadastre o nome, a URL do logotipo e a cor principal para que o acesso do cliente
@@ -735,7 +735,7 @@ export default function WhitelabelConfig() {
                 </div>
 
                 <Button
-                  className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-10 px-4 rounded-xl"
+                  className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-10 px-4 rounded-xl"
                   onClick={salvarMarca}
                   disabled={salvando || !clienteId}
                 >
@@ -769,7 +769,7 @@ export default function WhitelabelConfig() {
                           <div className="flex items-center gap-3 min-w-0">
                             <div
                               className="w-4 h-4 rounded-full shrink-0"
-                              style={{ background: m.cor || '#94a3b8' }}
+                              style={{ background: m.cor || '#7E96CE' }}
                             />
                             <div className="min-w-0">
                               <div className="font-bold text-slate-900 truncate">{m.nome}</div>
@@ -792,7 +792,7 @@ export default function WhitelabelConfig() {
         <Dialog open={modalPagamentoAberto} onOpenChange={setModalPagamentoAberto}>
           <DialogContent className="sm:max-w-md rounded-2xl">
             <DialogHeader>
-              <DialogTitle className="text-base font-black text-[#004A99] flex items-center gap-2">
+              <DialogTitle className="text-base font-black text-[#1D3A7C] flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5 text-emerald-600" />
                 Marcar Pagamento como Recebido
               </DialogTitle>
@@ -868,7 +868,7 @@ export default function WhitelabelConfig() {
           <DialogContent className="sm:max-w-lg rounded-2xl">
             <DialogHeader>
               <DialogTitle className="text-base font-black text-slate-900 flex items-center gap-2">
-                <History className="w-5 h-5 text-[#004A99]" />
+                <History className="w-5 h-5 text-[#1D3A7C]" />
                 Histórico de Pagamentos · {assinaturaSelecionada?.empresaNome}
               </DialogTitle>
             </DialogHeader>
@@ -945,7 +945,7 @@ export default function WhitelabelConfig() {
                   </>
                 ) : (
                   <>
-                    <FileText className="w-4 h-4 text-[#004A99]" /> Boleto emitido
+                    <FileText className="w-4 h-4 text-[#1D3A7C]" /> Boleto emitido
                   </>
                 )}
               </DialogTitle>
@@ -1018,7 +1018,7 @@ export default function WhitelabelConfig() {
                           <Button
                             asChild
                             size="sm"
-                            className="flex-1 bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold rounded-xl"
+                            className="flex-1 bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold rounded-xl"
                           >
                             <a href={cobrancaEmitida.invoiceUrl} target="_blank" rel="noreferrer">
                               <ExternalLink className="w-3.5 h-3.5 mr-1.5" /> Abrir fatura

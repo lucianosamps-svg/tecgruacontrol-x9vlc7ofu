@@ -429,11 +429,11 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
         {/* CABEÇALHO */}
         <DialogHeader className="p-6 pb-4 border-b border-slate-100 bg-slate-50/50">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#0F4C5C]/10 text-[#0F4C5C] flex items-center justify-center shrink-0">
-              <Upload className="w-5 h-5 text-[#0F4C5C]" />
+            <div className="w-10 h-10 rounded-xl bg-[#142857]/10 text-[#142857] flex items-center justify-center shrink-0">
+              <Upload className="w-5 h-5 text-[#142857]" />
             </div>
             <div>
-              <DialogTitle className="text-lg font-bold text-[#0F4C5C]">
+              <DialogTitle className="text-lg font-bold text-[#142857]">
                 Importar Relatório Auvo (OS em PDF)
               </DialogTitle>
               <DialogDescription className="text-xs text-slate-500">
@@ -450,7 +450,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
         {/* CORPO COM SCROLL */}
         <div className="flex-1 overflow-y-auto p-6 space-y-5 text-xs">
           {/* SELEÇÃO DO ARQUIVO PDF */}
-          <div className="border-2 border-dashed border-slate-200 hover:border-[#0F4C5C]/50 rounded-2xl p-5 text-center transition-colors bg-white">
+          <div className="border-2 border-dashed border-slate-200 hover:border-[#142857]/50 rounded-2xl p-5 text-center transition-colors bg-white">
             <input
               type="file"
               id="auvo-pdf-input"
@@ -465,9 +465,9 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
             >
               <div className="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-600">
                 {extraindo ? (
-                  <Loader2 className="w-6 h-6 animate-spin text-[#0F4C5C]" />
+                  <Loader2 className="w-6 h-6 animate-spin text-[#142857]" />
                 ) : (
-                  <FileText className="w-6 h-6 text-[#FF8C42]" />
+                  <FileText className="w-6 h-6 text-[#FF9742]" />
                 )}
               </div>
               <div>
@@ -494,9 +494,9 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
           {/* ESTADO DE EXTRAÇÃO EM ANDAMENTO */}
           {extraindo && (
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3">
-              <Loader2 className="w-5 h-5 text-[#0F4C5C] animate-spin shrink-0" />
+              <Loader2 className="w-5 h-5 text-[#142857] animate-spin shrink-0" />
               <div className="text-xs text-slate-700">
-                <p className="font-bold text-[#0F4C5C]">Extraindo dados do relatório Auvo...</p>
+                <p className="font-bold text-[#142857]">Extraindo dados do relatório Auvo...</p>
                 <p className="text-slate-500 text-[11px]">
                   Lendo páginas, identificando campos técnicos, checklist e pareceres operacionais.
                 </p>
@@ -565,7 +565,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
                       type="checkbox"
                       checked={confirmarDivergenciaSerie}
                       onChange={(e) => setConfirmarDivergenciaSerie(e.target.checked)}
-                      className="rounded border-amber-400 text-[#0F4C5C] focus:ring-[#0F4C5C]"
+                      className="rounded border-amber-400 text-[#142857] focus:ring-[#142857]"
                     />
                     <span>
                       Estou ciente da divergência e confirmo a importação deste relatório para esta
@@ -581,7 +581,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
           {dadosExtracao && (
             <div className="space-y-4 pt-1">
               <div className="flex items-center justify-between border-b border-slate-200 pb-2">
-                <span className="font-extrabold text-[#0F4C5C] text-sm flex items-center gap-1.5">
+                <span className="font-extrabold text-[#142857] text-sm flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                   Conferência dos Dados Extraídos
                 </span>
@@ -695,7 +695,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-3">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="font-extrabold text-[#0F4C5C] text-xs block">
+                      <span className="font-extrabold text-[#142857] text-xs block">
                         Fotos Extraídas do Relatório ({fotosExtraidas.length})
                       </span>
                       <span className="text-[11px] text-slate-500">
@@ -709,7 +709,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
                         variant="ghost"
                         size="sm"
                         onClick={() => setFotosSelecionadasIds(fotosExtraidas.map((f) => f.id))}
-                        className="text-[11px] h-7 px-2 text-[#0F4C5C] hover:bg-[#0F4C5C]/10"
+                        className="text-[11px] h-7 px-2 text-[#142857] hover:bg-[#142857]/10"
                       >
                         Selecionar todas
                       </Button>
@@ -740,7 +740,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
                           }}
                           className={`relative rounded-xl overflow-hidden border-2 cursor-pointer transition-all bg-black group flex flex-col ${
                             isSelected
-                              ? 'border-[#0F4C5C] ring-2 ring-[#0F4C5C]/30'
+                              ? 'border-[#142857] ring-2 ring-[#142857]/30'
                               : 'border-slate-300 opacity-60 hover:opacity-90'
                           }`}
                         >
@@ -758,7 +758,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
                                 type="checkbox"
                                 checked={isSelected}
                                 onChange={() => {}} // controlado pelo onClick pai
-                                className="rounded text-[#0F4C5C] focus:ring-[#0F4C5C] w-4 h-4 cursor-pointer"
+                                className="rounded text-[#142857] focus:ring-[#142857] w-4 h-4 cursor-pointer"
                               />
                             </div>
                           </div>
@@ -935,7 +935,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
               (haDivergenciaSerie && !confirmarDivergenciaSerie)
             }
             onClick={handleSalvarImportacao}
-            className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs flex items-center gap-1.5"
+            className="bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs flex items-center gap-1.5"
           >
             {salvando ? (
               <>

@@ -181,12 +181,12 @@ export function ModalVerPerfilAtual({
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-2xl w-[calc(100vw-1.5rem)] sm:w-full max-h-[90vh] overflow-y-auto p-0 border-0 rounded-2xl shadow-2xl bg-[#F0F0F0]">
-        {/* CABEÇALHO AZUL #004A99 COM LARANJA #F48024 */}
-        <div className="bg-[#004A99] p-4 sm:p-6 text-white rounded-t-2xl relative">
+        {/* CABEÇALHO AZUL #1D3A7C COM LARANJA #F48224 */}
+        <div className="bg-[#1D3A7C] p-4 sm:p-6 text-white rounded-t-2xl relative">
           <div className="flex items-center justify-between gap-3 mb-2">
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#F48024]" />
-              <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#F48024]">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#F48224]" />
+              <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#F48224]">
                 ALTGRUAS CONTROL v2
               </span>
             </div>
@@ -208,7 +208,7 @@ export function ModalVerPerfilAtual({
 
           <DialogHeader className="text-left">
             <DialogTitle className="text-xl sm:text-2xl font-black uppercase tracking-tight text-white flex items-center gap-2">
-              <Eye className="w-6 h-6 text-[#F48024] shrink-0" />
+              <Eye className="w-6 h-6 text-[#F48224] shrink-0" />
               <span>VER PERFIL ATUAL</span>
             </DialogTitle>
             <DialogDescription className="text-xs text-white/80 mt-1 font-medium">
@@ -223,8 +223,8 @@ export function ModalVerPerfilAtual({
           {/* CARD 1: DADOS DO USUÁRIO E PERFIL ATIVO */}
           <div className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
-              <span className="text-xs font-black uppercase tracking-wider text-[#004A99] flex items-center gap-2">
-                <User className="w-4 h-4 text-[#F48024]" />
+              <span className="text-xs font-black uppercase tracking-wider text-[#1D3A7C] flex items-center gap-2">
+                <User className="w-4 h-4 text-[#F48224]" />
                 DADOS DO USUÁRIO & PERFIL ATIVO
               </span>
               <span className="text-[10px] font-extrabold text-slate-400 uppercase">
@@ -259,7 +259,7 @@ export function ModalVerPerfilAtual({
                       onOpenChange(false)
                       onAbrirAlterarSenha()
                     }}
-                    className="mt-2 text-[11px] font-bold text-[#004A99] hover:text-[#EA6A1E] flex items-center gap-1 transition-colors text-left"
+                    className="mt-2 text-[11px] font-bold text-[#1D3A7C] hover:text-[#EA7A1E] flex items-center gap-1 transition-colors text-left"
                   >
                     <KeyRound className="w-3 h-3" />
                     <span>Alterar minha senha &rarr;</span>
@@ -268,15 +268,15 @@ export function ModalVerPerfilAtual({
               </div>
 
               <div className="p-3 bg-blue-50/60 rounded-lg border border-blue-100/80">
-                <span className="text-[10px] font-extrabold text-[#004A99] uppercase tracking-wide block flex items-center gap-1">
-                  <Shield className="w-3 h-3 text-[#004A99]" />
+                <span className="text-[10px] font-extrabold text-[#1D3A7C] uppercase tracking-wide block flex items-center gap-1">
+                  <Shield className="w-3 h-3 text-[#1D3A7C]" />
                   Perfil Ativo no Sistema (1 dos 9 v2)
                 </span>
                 <div className="flex items-center gap-2 mt-1">
-                  <span className="text-sm font-black text-[#004A99]">{definicaoPerfil.nome}</span>
+                  <span className="text-sm font-black text-[#1D3A7C]">{definicaoPerfil.nome}</span>
                   <Badge
                     variant="outline"
-                    className="text-[10px] font-black border-[#004A99]/40 text-[#004A99]"
+                    className="text-[10px] font-black border-[#1D3A7C]/40 text-[#1D3A7C]"
                   >
                     #{definicaoPerfil.numero}
                   </Badge>
@@ -287,8 +287,8 @@ export function ModalVerPerfilAtual({
               </div>
 
               <div className="p-3 bg-orange-50/60 rounded-lg border border-orange-100/80">
-                <span className="text-[10px] font-extrabold text-[#F48024] uppercase tracking-wide block flex items-center gap-1">
-                  <Building2 className="w-3 h-3 text-[#F48024]" />
+                <span className="text-[10px] font-extrabold text-[#F48224] uppercase tracking-wide block flex items-center gap-1">
+                  <Building2 className="w-3 h-3 text-[#F48224]" />
                   Vínculo / Empresa
                 </span>
                 <span className="text-xs font-black text-slate-900 block mt-1">
@@ -309,8 +309,8 @@ export function ModalVerPerfilAtual({
           {/* CARD 2: MÓDULOS DE ACESSO DO MENU */}
           <div className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
-              <span className="text-xs font-black uppercase tracking-wider text-[#004A99] flex items-center gap-2">
-                <Layers className="w-4 h-4 text-[#F48024]" />
+              <span className="text-xs font-black uppercase tracking-wider text-[#1D3A7C] flex items-center gap-2">
+                <Layers className="w-4 h-4 text-[#F48224]" />
                 MÓDULOS DISPONÍVEIS NO MENU ({modulosDisponiveis.length})
               </span>
               <span className="text-[10px] font-bold text-slate-400">Matriz de Acesso v2</span>
@@ -318,7 +318,7 @@ export function ModalVerPerfilAtual({
 
             <p className="text-[11px] text-slate-600 leading-relaxed">
               O menu lateral exibe apenas os módulos autorizados para o perfil{' '}
-              <strong className="text-[#004A99]">{definicaoPerfil.nome}</strong>, aplicando a regra
+              <strong className="text-[#1D3A7C]">{definicaoPerfil.nome}</strong>, aplicando a regra
               de segurança "esconder em vez de falhar":
             </p>
 
@@ -342,8 +342,8 @@ export function ModalVerPerfilAtual({
           {/* CARD 3: PRINCIPAIS FUNÇÕES E PERMISSÕES HABILITADAS */}
           <div className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
-              <span className="text-xs font-black uppercase tracking-wider text-[#004A99] flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#F48024]" />
+              <span className="text-xs font-black uppercase tracking-wider text-[#1D3A7C] flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#F48224]" />
                 FUNÇÕES PRINCIPAIS HABILITADAS ({funcoesHabilitadas.length})
               </span>
               <span className="text-[10px] font-bold text-slate-400">
@@ -364,8 +364,8 @@ export function ModalVerPerfilAtual({
                       key={funcao.id}
                       className="p-2.5 bg-slate-50/80 hover:bg-slate-50 rounded-lg border border-slate-200/70 flex items-start gap-2.5 text-xs transition-colors"
                     >
-                      <div className="w-6 h-6 rounded bg-[#004A99]/10 text-[#004A99] flex items-center justify-center shrink-0 mt-0.5">
-                        <Icone className="w-3.5 h-3.5 text-[#004A99]" />
+                      <div className="w-6 h-6 rounded bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center shrink-0 mt-0.5">
+                        <Icone className="w-3.5 h-3.5 text-[#1D3A7C]" />
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
@@ -421,16 +421,16 @@ export function ModalVerPerfilAtual({
                   onOpenChange(false)
                   onAbrirAlterarSenha()
                 }}
-                className="border-[#004A99]/30 text-[#004A99] hover:bg-[#004A99]/10 font-bold text-xs h-9 px-3.5 rounded-lg flex items-center gap-1.5"
+                className="border-[#1D3A7C]/30 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 font-bold text-xs h-9 px-3.5 rounded-lg flex items-center gap-1.5"
               >
-                <KeyRound className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                <KeyRound className="w-3.5 h-3.5 text-[#EA7A1E]" />
                 <span>Alterar Senha</span>
               </Button>
             )}
             <Button
               type="button"
               onClick={() => onOpenChange(false)}
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-5 rounded-lg shadow-sm"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-5 rounded-lg shadow-sm"
             >
               Fechar
             </Button>

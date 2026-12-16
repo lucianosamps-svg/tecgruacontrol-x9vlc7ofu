@@ -30,7 +30,7 @@ export function AcessoNegado({
           <span className="inline-block px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider rounded-full bg-amber-100 text-amber-900 border border-amber-200">
             Acesso Não Disponível
           </span>
-          <h2 className="text-xl font-black text-[#002B49] tracking-tight">
+          <h2 className="text-xl font-black text-[#0E1B3B] tracking-tight">
             {moduloNome ? `Módulo "${moduloNome}" Indisponível` : 'Área Restrita'}
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{mensagem}</p>
@@ -56,9 +56,9 @@ export function AcessoNegado({
           <Button
             type="button"
             onClick={() => navigate(homePath, { replace: true })}
-            className="w-full h-11 bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs shadow-md gap-2 rounded-xl"
+            className="w-full h-11 bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs shadow-md gap-2 rounded-xl"
           >
-            <Home className="w-4 h-4 text-[#F48024]" />
+            <Home className="w-4 h-4 text-[#F48224]" />
             <span>Voltar ao início</span>
           </Button>
         </div>

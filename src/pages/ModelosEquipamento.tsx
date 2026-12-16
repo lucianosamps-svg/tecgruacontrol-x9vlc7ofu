@@ -160,7 +160,7 @@ export function ModelosEquipamentoPage() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <Layers className="w-6 h-6 text-[#004A99]" />
+            <Layers className="w-6 h-6 text-[#1D3A7C]" />
             <h2 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               Modelos de Equipamento
             </h2>
@@ -178,7 +178,7 @@ export function ModelosEquipamentoPage() {
             variant="outline"
             className="border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold shadow-xs text-xs h-9 gap-1.5"
           >
-            <Boxes className="w-4 h-4 text-[#004A99]" />
+            <Boxes className="w-4 h-4 text-[#1D3A7C]" />
             Inventário de Materiais
             {itensAbaixoDoMinimoCount > 0 && (
               <span className="ml-1 px-1.5 py-0.2 bg-amber-500 text-white rounded-full text-[10px] font-bold">
@@ -191,7 +191,7 @@ export function ModelosEquipamentoPage() {
           {perfilAltGruas === 'admin' && (
             <Button
               onClick={handleNovoModelo}
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl shadow-xs gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl shadow-xs gap-1.5"
             >
               <Plus className="w-4 h-4" />
               Novo Modelo
@@ -279,7 +279,7 @@ export function ModelosEquipamentoPage() {
                 setFiltroTipo('todos')
                 setFiltroFabricante('todos')
               }}
-              className="text-[#004A99] hover:underline font-bold"
+              className="text-[#1D3A7C] hover:underline font-bold"
             >
               Limpar filtros
             </button>
@@ -318,7 +318,7 @@ export function ModelosEquipamentoPage() {
                   {/* Topo do card: Fabricante + Status */}
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#004A99] bg-blue-50 px-2 py-0.5 rounded-md">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#1D3A7C] bg-blue-50 px-2 py-0.5 rounded-md">
                         {m.fabricante}
                       </span>
                       <h3 className="text-base font-black text-slate-900 mt-1">
@@ -357,7 +357,7 @@ export function ModelosEquipamentoPage() {
 
                     <div className="flex items-center justify-between">
                       <span className="text-slate-500">Máquinas Físicas:</span>
-                      <span className="font-bold text-[#004A99] bg-blue-100/60 px-2 py-0.5 rounded">
+                      <span className="font-bold text-[#1D3A7C] bg-blue-100/60 px-2 py-0.5 rounded">
                         {m.equipamentosVinculadosQtd || 0} na frota
                       </span>
                     </div>
@@ -395,7 +395,7 @@ export function ModelosEquipamentoPage() {
                   {/* Resumo de Materiais */}
                   <div className="grid grid-cols-2 gap-2 text-xs">
                     <div className="p-2.5 bg-blue-50/60 border border-blue-100 rounded-xl flex items-center gap-2">
-                      <Wrench className="w-4 h-4 text-[#004A99]" />
+                      <Wrench className="w-4 h-4 text-[#1D3A7C]" />
                       <div>
                         <span className="text-[10px] text-slate-500 block">Ferramentas</span>
                         <span className="font-bold text-slate-800">
@@ -433,7 +433,7 @@ export function ModelosEquipamentoPage() {
                   <Button
                     size="sm"
                     onClick={() => handleEditarModelo(m)}
-                    className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-8 px-3 rounded-lg gap-1.5"
+                    className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-8 px-3 rounded-lg gap-1.5"
                   >
                     <Pencil className="w-3.5 h-3.5" />
                     Abrir Ficha do Modelo

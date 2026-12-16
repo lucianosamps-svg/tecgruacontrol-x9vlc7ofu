@@ -286,9 +286,9 @@ export default function Pecas() {
   }
 
   const stats = [
-    { rotulo: 'Peças no catálogo', valor: pecas.length, icone: Package, cor: 'text-[#004A99]' },
-    { rotulo: 'Fornecedores', valor: fornecedores.length, icone: Truck, cor: 'text-[#004A99]' },
-    { rotulo: 'Trocas registradas', valor: trocas.length, icone: Wrench, cor: 'text-[#004A99]' },
+    { rotulo: 'Peças no catálogo', valor: pecas.length, icone: Package, cor: 'text-[#1D3A7C]' },
+    { rotulo: 'Fornecedores', valor: fornecedores.length, icone: Truck, cor: 'text-[#1D3A7C]' },
+    { rotulo: 'Trocas registradas', valor: trocas.length, icone: Wrench, cor: 'text-[#1D3A7C]' },
     {
       rotulo: 'Peças vencidas',
       valor: vencidasDeVerdade.length,
@@ -300,11 +300,11 @@ export default function Pecas() {
   return (
     <div className="space-y-4 max-w-6xl mx-auto pb-16">
       {/* cabeçalho */}
-      <div className="bg-[#002B49] text-white p-5 sm:p-6 rounded-2xl shadow-lg">
+      <div className="bg-[#0E1B3B] text-white p-5 sm:p-6 rounded-2xl shadow-lg">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2">
-              <span className="bg-[#EA6A1E] text-white text-[10px] font-bold px-2 py-0.5 rounded tracking-wide uppercase">
+              <span className="bg-[#EA7A1E] text-white text-[10px] font-bold px-2 py-0.5 rounded tracking-wide uppercase">
                 Peças e reposição
               </span>
             </div>
@@ -337,7 +337,7 @@ export default function Pecas() {
             )}
             <Button
               onClick={() => setModalTroca(true)}
-              className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs"
+              className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs"
             >
               <Plus className="w-4 h-4 mr-1.5" />
               Registrar troca
@@ -383,7 +383,7 @@ export default function Pecas() {
             onClick={() => setAba(id)}
             className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition-all ${
               aba === id
-                ? 'border-[#004A99] bg-[#004A99] text-white'
+                ? 'border-[#1D3A7C] bg-[#1D3A7C] text-white'
                 : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
             }`}
           >
@@ -424,7 +424,7 @@ export default function Pecas() {
               onClick={() => setCategoria('todas')}
               className={`px-2.5 py-1 rounded-md text-[11px] font-bold border ${
                 categoria === 'todas'
-                  ? 'border-[#004A99] bg-[#004A99]/10 text-[#004A99]'
+                  ? 'border-[#1D3A7C] bg-[#1D3A7C]/10 text-[#1D3A7C]'
                   : 'border-slate-200 text-slate-600'
               }`}
             >
@@ -439,7 +439,7 @@ export default function Pecas() {
                   onClick={() => setCategoria(c)}
                   className={`px-2.5 py-1 rounded-md text-[11px] font-bold border ${
                     categoria === c
-                      ? 'border-[#004A99] bg-[#004A99]/10 text-[#004A99]'
+                      ? 'border-[#1D3A7C] bg-[#1D3A7C]/10 text-[#1D3A7C]'
                       : 'border-slate-200 text-slate-600'
                   }`}
                 >
@@ -485,7 +485,7 @@ export default function Pecas() {
                               <button
                                 type="button"
                                 onClick={() => abrirPeca(p)}
-                                className="p-1 rounded hover:bg-slate-100 text-slate-500 hover:text-[#004A99]"
+                                className="p-1 rounded hover:bg-slate-100 text-slate-500 hover:text-[#1D3A7C]"
                                 title="Editar peça"
                               >
                                 <Pencil className="w-3 h-3" />
@@ -538,7 +538,7 @@ export default function Pecas() {
                                       href={v.link_produto}
                                       target="_blank"
                                       rel="noopener noreferrer"
-                                      className="text-[#004A99] hover:underline"
+                                      className="text-[#1D3A7C] hover:underline"
                                       title="Abrir página do fornecedor"
                                     >
                                       <ExternalLink className="w-3 h-3" />
@@ -632,7 +632,7 @@ export default function Pecas() {
                       <button
                         type="button"
                         onClick={() => abrirFornecedor(f)}
-                        className="p-1 rounded hover:bg-slate-100 text-slate-500 hover:text-[#004A99]"
+                        className="p-1 rounded hover:bg-slate-100 text-slate-500 hover:text-[#1D3A7C]"
                         title="Editar fornecedor"
                       >
                         <Pencil className="w-3 h-3" />
@@ -658,7 +658,7 @@ export default function Pecas() {
                     href={f.site}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[11px] text-[#004A99] font-bold hover:underline inline-flex items-center gap-1"
+                    className="text-[11px] text-[#1D3A7C] font-bold hover:underline inline-flex items-center gap-1"
                   >
                     Abrir site <ExternalLink className="w-3 h-3" />
                   </a>

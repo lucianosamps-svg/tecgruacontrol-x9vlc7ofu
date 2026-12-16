@@ -36,7 +36,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       font-size: 11pt;
     }
     .header {
-      border-bottom: 3px solid #004A99;
+      border-bottom: 3px solid #1D3A7C;
       padding-bottom: 12px;
       margin-bottom: 20px;
       display: flex;
@@ -51,19 +51,19 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
     .logo-text {
       font-size: 18pt;
       font-weight: 900;
-      color: #004A99;
+      color: #1D3A7C;
       letter-spacing: -0.5px;
       margin: 0;
     }
     .sub-brand {
       font-size: 8pt;
       font-weight: 700;
-      color: #F48024;
+      color: #F48224;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
     .badge-pacote {
-      background: #004A99;
+      background: #1D3A7C;
       color: white;
       padding: 4px 10px;
       border-radius: 6px;
@@ -72,9 +72,9 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       font-family: monospace;
     }
     .capa-box {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-left: 6px solid #F48024;
+      background: #AABBE4;
+      border: 1px solid #ACBCE2;
+      border-left: 6px solid #F48224;
       padding: 16px;
       border-radius: 8px;
       margin-bottom: 24px;
@@ -82,7 +82,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
     .capa-title {
       font-size: 16pt;
       font-weight: 800;
-      color: #002B49;
+      color: #0E1B3B;
       margin: 0 0 6px 0;
     }
     .meta-grid {
@@ -93,13 +93,13 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       margin-top: 10px;
     }
     .meta-item strong {
-      color: #004A99;
+      color: #1D3A7C;
     }
     .secao-titulo {
       font-size: 12pt;
       font-weight: 800;
-      color: #004A99;
-      border-bottom: 1px solid #CBD5E1;
+      color: #1D3A7C;
+      border-bottom: 1px solid #ACBCE1;
       padding-bottom: 4px;
       margin-top: 24px;
       margin-bottom: 12px;
@@ -113,7 +113,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       margin-bottom: 16px;
     }
     th {
-      background: #004A99;
+      background: #1D3A7C;
       color: white;
       text-align: left;
       padding: 6px 8px;
@@ -123,10 +123,10 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
     }
     td {
       padding: 6px 8px;
-      border-bottom: 1px solid #E2E8F0;
+      border-bottom: 1px solid #ACBCE2;
     }
     tr:nth-child(even) td {
-      background: #F8FAFC;
+      background: #AABBE4;
     }
     .status-badge {
       display: inline-block;
@@ -141,29 +141,29 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       color: #166534;
     }
     .status-alerta {
-      background: #FEF3C7;
-      color: #92400E;
+      background: #FCA65F;
+      color: #92490E;
     }
     .status-vencido {
       background: #FEE2E2;
       color: #991B1B;
     }
     .aviso-normativo {
-      background: #FFFBEB;
-      border: 1px solid #FCD34D;
+      background: #FFA55C;
+      border: 1px solid #FC9C4D;
       border-radius: 8px;
       padding: 12px;
       font-size: 8.5pt;
-      color: #78350F;
+      color: #884711;
       margin-top: 30px;
       line-height: 1.4;
     }
     .footer {
       margin-top: 30px;
-      border-top: 1px solid #CBD5E1;
+      border-top: 1px solid #ACBCE1;
       padding-top: 10px;
       font-size: 8pt;
-      color: #64748B;
+      color: #4463AB;
       display: flex;
       justify-content: space-between;
     }
@@ -183,13 +183,13 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
     </div>
     <div style="text-align: right;">
       <div class="badge-pacote">${pacote.codigo}</div>
-      <div style="font-size: 8.5pt; color: #64748B; margin-top: 4px;">Versão do Pacote: v${pacote.versaoPacote} · Emissão: ${dataHoje}</div>
+      <div style="font-size: 8.5pt; color: #4463AB; margin-top: 4px;">Versão do Pacote: v${pacote.versaoPacote} · Emissão: ${dataHoje}</div>
     </div>
   </div>
 
   <div class="capa-box">
     <h2 class="capa-title">PACOTE DE FECHAMENTO DE CONTRATO & LIBERAÇÃO DE ACESSO À OBRA</h2>
-    <p style="margin: 0; font-size: 10pt; color: #475569;">
+    <p style="margin: 0; font-size: 10pt; color: #31487F;">
       Conjunto documental oficial composto por documentos corporativos da AltGruas, contrato assinado e certificados dos técnicos habilitados escalados para atuação no canteiro.
     </p>
 
@@ -223,7 +223,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
             <td><strong>${c.titulo}</strong></td>
             <td>Contrato Assinado</td>
             <td>${c.dataValidade ? new Date(c.dataValidade).toLocaleDateString('pt-BR') : 'Vigente'}</td>
-            <td><a href="${c.arquivoUrl}" target="_blank" style="color: #004A99; font-weight: bold; text-decoration: none;">Abrir Original &rarr;</a></td>
+            <td><a href="${c.arquivoUrl}" target="_blank" style="color: #1D3A7C; font-weight: bold; text-decoration: none;">Abrir Original &rarr;</a></td>
           </tr>
         `,
           )
@@ -237,7 +237,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
   <div class="secao-titulo">2. Biblioteca Corporativa da Empresa (AltGruas)</div>
   ${
     docsEmpresa.length === 0
-      ? '<p style="font-size: 9pt; color: #64748B;">Nenhum documento corporativo selecionado.</p>'
+      ? '<p style="font-size: 9pt; color: #4463AB;">Nenhum documento corporativo selecionado.</p>'
       : `
     <table>
       <thead>
@@ -265,7 +265,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
                     : new Date(doc.dataValidade!).toLocaleDateString('pt-BR')
                 }
               </td>
-              <td><a href="${doc.arquivoUrl}" target="_blank" style="color: #004A99; font-weight: bold; text-decoration: none;">Visualizar &rarr;</a></td>
+              <td><a href="${doc.arquivoUrl}" target="_blank" style="color: #1D3A7C; font-weight: bold; text-decoration: none;">Visualizar &rarr;</a></td>
             </tr>
           `
           })
@@ -278,7 +278,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
   <div class="secao-titulo">3. Equipe Técnica Escalada & Certificados Obrigatórios</div>
   ${
     certsTecnicos.length === 0
-      ? '<p style="font-size: 9pt; color: #64748B;">Nenhum certificado técnico incluído no pacote.</p>'
+      ? '<p style="font-size: 9pt; color: #4463AB;">Nenhum certificado técnico incluído no pacote.</p>'
       : `
     <table>
       <thead>
@@ -312,7 +312,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
                     : '<span class="status-badge status-vigente">Vigente</span>'
                 }
               </td>
-              <td><a href="${cert.arquivoUrl}" target="_blank" style="color: #004A99; font-weight: bold; text-decoration: none;">Ver Certificado &rarr;</a></td>
+              <td><a href="${cert.arquivoUrl}" target="_blank" style="color: #1D3A7C; font-weight: bold; text-decoration: none;">Ver Certificado &rarr;</a></td>
             </tr>
           `
           })

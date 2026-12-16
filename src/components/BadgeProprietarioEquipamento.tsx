@@ -67,8 +67,8 @@ export function BadgeProprietarioEquipamento({
   if (tipoNorm === 'locadora') {
     estilo = {
       bg: 'bg-amber-50 text-amber-950 border-amber-300 ring-1 ring-amber-200/70',
-      dot: 'bg-[#F48024]',
-      icone: <Truck className="w-3.5 h-3.5 text-[#F48024] shrink-0" />,
+      dot: 'bg-[#F48224]',
+      icone: <Truck className="w-3.5 h-3.5 text-[#F48224] shrink-0" />,
       labelTipo: 'Locadora',
     }
   } else if (tipoNorm === 'prestadora') {

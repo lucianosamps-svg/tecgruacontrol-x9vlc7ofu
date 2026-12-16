@@ -76,18 +76,18 @@ export default function MinhaGestao() {
   const ativas = carteira.filter((c) => c.statusComercial === 'ativo').length
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6">
       <div className="mx-auto max-w-5xl space-y-4">
         {/* Cabeçalho */}
-        <Card className="border-l-4 border-l-[#FF8C42]">
+        <Card className="border-l-4 border-l-[#FF9742]">
           <CardHeader className="pb-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <CardTitle className="text-lg font-extrabold text-[#0F4C5C] flex items-center gap-2">
+                <CardTitle className="text-lg font-extrabold text-[#142857] flex items-center gap-2">
                   {isAdmin ? (
-                    <Eye className="w-5 h-5 text-[#FF8C42]" />
+                    <Eye className="w-5 h-5 text-[#FF9742]" />
                   ) : (
-                    <MapPin className="w-5 h-5 text-[#FF8C42]" />
+                    <MapPin className="w-5 h-5 text-[#FF9742]" />
                   )}
                   {isAdmin ? 'Ver como gestor' : 'Minha gestão'}
                   {' — '}
@@ -129,7 +129,7 @@ export default function MinhaGestao() {
         {/* Aviso de modo visualização (admin vendo a carteira de outro) */}
         {isAdmin && gestorSelecionado && (
           <div className="p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-xs flex items-start gap-2">
-            <Eye className="w-4 h-4 shrink-0 mt-0.5 text-[#FF8C42]" />
+            <Eye className="w-4 h-4 shrink-0 mt-0.5 text-[#FF9742]" />
             <p>
               <strong>Modo visualização:</strong> você está vendo a carteira de{' '}
               <strong>{gestorNome}</strong> em somente leitura. O gestor continua vendo apenas o
@@ -155,7 +155,7 @@ export default function MinhaGestao() {
                 <div className="text-[11px] uppercase tracking-wide text-slate-400 font-bold flex items-center gap-1">
                   <Building2 className="w-3 h-3" /> Construtoras
                 </div>
-                <div className="text-2xl font-extrabold text-[#0F4C5C]">{carteira.length}</div>
+                <div className="text-2xl font-extrabold text-[#142857]">{carteira.length}</div>
                 <div className="text-[11px] text-slate-400">{ativas} ativa(s)</div>
               </CardContent>
             </Card>
@@ -164,7 +164,7 @@ export default function MinhaGestao() {
                 <div className="text-[11px] uppercase tracking-wide text-slate-400 font-bold flex items-center gap-1">
                   <Wallet className="w-3 h-3" /> Recorrente da carteira
                 </div>
-                <div className="text-2xl font-extrabold text-[#0F4C5C]">{formatarMoeda(mrr)}</div>
+                <div className="text-2xl font-extrabold text-[#142857]">{formatarMoeda(mrr)}</div>
                 <div className="text-[11px] text-slate-400">
                   soma do valor mensal por construtora
                 </div>
@@ -175,7 +175,7 @@ export default function MinhaGestao() {
                 <div className="text-[11px] uppercase tracking-wide text-slate-400 font-bold flex items-center gap-1">
                   <Percent className="w-3 h-3" /> Comissão do gestor
                 </div>
-                <div className="text-2xl font-extrabold text-[#FF8C42]">
+                <div className="text-2xl font-extrabold text-[#FF9742]">
                   {formatarMoeda(comissao)}
                 </div>
                 <div className="text-[11px] text-slate-400">
@@ -189,7 +189,7 @@ export default function MinhaGestao() {
         {/* Carteira */}
         <Card>
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm text-[#0F4C5C]">
+            <CardTitle className="text-sm text-[#142857]">
               {isAdmin ? `Construtoras de ${gestorNome}` : 'Minhas construtoras'}
             </CardTitle>
           </CardHeader>
@@ -214,7 +214,7 @@ export default function MinhaGestao() {
                   <tbody>
                     {carteira.map((c) => (
                       <tr key={c.clienteId} className="border-b last:border-0">
-                        <td className="py-2 pr-3 font-medium text-[#0F4C5C]">{c.razaoSocial}</td>
+                        <td className="py-2 pr-3 font-medium text-[#142857]">{c.razaoSocial}</td>
                         <td className="py-2 pr-3">{c.uf || '—'}</td>
                         <td className="py-2 pr-3">
                           <Badge
@@ -231,7 +231,7 @@ export default function MinhaGestao() {
                         <td className="py-2 pr-3 text-right">
                           {formatarMoeda(c.valorMensalServico)}
                         </td>
-                        <td className="py-2 text-right font-semibold text-[#FF8C42]">
+                        <td className="py-2 text-right font-semibold text-[#FF9742]">
                           {formatarMoeda(c.comissaoGestor)}
                         </td>
                       </tr>

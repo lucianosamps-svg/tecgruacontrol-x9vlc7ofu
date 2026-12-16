@@ -142,7 +142,7 @@ export function BlocoMateriaisNecessarios({
       {/* TÍTULO E CABEÇALHO DO BLOCO */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-100 pb-3">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-blue-50 text-[#004A99] flex items-center justify-center shrink-0">
+          <div className="w-9 h-9 rounded-xl bg-blue-50 text-[#1D3A7C] flex items-center justify-center shrink-0">
             <Layers className="w-5 h-5" />
           </div>
           <div>
@@ -170,7 +170,7 @@ export function BlocoMateriaisNecessarios({
               onClick={() => setAba('ferramentas')}
               className={`px-3 py-1.5 rounded-lg transition-all flex items-center gap-1.5 ${
                 aba === 'ferramentas'
-                  ? 'bg-white text-[#004A99] shadow-xs'
+                  ? 'bg-white text-[#1D3A7C] shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -238,7 +238,7 @@ export function BlocoMateriaisNecessarios({
                       <div
                         className={`w-6 h-6 rounded-md flex items-center justify-center shrink-0 mt-0.5 ${
                           f.obrigatoria
-                            ? 'bg-blue-100 text-[#004A99]'
+                            ? 'bg-blue-100 text-[#1D3A7C]'
                             : 'bg-slate-100 text-slate-500'
                         }`}
                       >
@@ -251,7 +251,7 @@ export function BlocoMateriaisNecessarios({
                           <span
                             className={`text-[10px] font-bold px-1.5 py-0.2 rounded ${
                               f.obrigatoria
-                                ? 'bg-blue-50 text-[#004A99] border border-blue-200'
+                                ? 'bg-blue-50 text-[#1D3A7C] border border-blue-200'
                                 : 'bg-slate-100 text-slate-600'
                             }`}
                           >
@@ -424,7 +424,7 @@ export function BlocoMateriaisNecessarios({
               disabled={registrandoCiencia}
               onClick={handleConfirmarCienciaCheckin}
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl shadow-xs gap-1.5 self-start sm:self-auto shrink-0"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl shadow-xs gap-1.5 self-start sm:self-auto shrink-0"
             >
               <PackageCheck className="w-4 h-4" />
               {registrandoCiencia ? 'Registrando...' : 'Registrar Ciência dos Materiais'}

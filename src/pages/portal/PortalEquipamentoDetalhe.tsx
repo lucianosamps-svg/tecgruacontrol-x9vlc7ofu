@@ -156,7 +156,7 @@ export default function PortalEquipamentoDetalhe() {
           asChild
           variant="ghost"
           size="sm"
-          className="text-xs font-semibold text-slate-600 hover:text-[#0F4C5C] self-start"
+          className="text-xs font-semibold text-slate-600 hover:text-[#142857] self-start"
         >
           <Link to="/portal/equipamentos">
             <ChevronLeft className="w-4 h-4 mr-1" /> Voltar para Meus Equipamentos
@@ -173,10 +173,10 @@ export default function PortalEquipamentoDetalhe() {
             size="sm"
             variant="outline"
             onClick={() => setModalQrOpen(true)}
-            className="border-[#002B49] text-[#002B49] hover:bg-[#002B49] hover:text-white font-bold text-xs h-8 shadow-sm flex items-center gap-1.5 transition-colors"
+            className="border-[#0E1B3B] text-[#0E1B3B] hover:bg-[#0E1B3B] hover:text-white font-bold text-xs h-8 shadow-sm flex items-center gap-1.5 transition-colors"
             title="Visualizar QR Code de rastreabilidade deste equipamento"
           >
-            <QrCode className="w-3.5 h-3.5 text-[#EA6A1E]" />
+            <QrCode className="w-3.5 h-3.5 text-[#EA7A1E]" />
             <span>Ver QR Code</span>
           </Button>
 
@@ -184,7 +184,7 @@ export default function PortalEquipamentoDetalhe() {
             <Button
               asChild
               size="sm"
-              className="bg-[#FF8C42] hover:bg-[#E6782E] text-white font-bold text-xs h-8 shadow-sm"
+              className="bg-[#FF9742] hover:bg-[#E6812E] text-white font-bold text-xs h-8 shadow-sm"
             >
               <Link to="/portal/solicitacoes">
                 <Wrench className="w-3.5 h-3.5 mr-1.5" /> Solicitar Serviço
@@ -200,7 +200,7 @@ export default function PortalEquipamentoDetalhe() {
               className="border-orange-300 text-orange-800 hover:bg-orange-50 font-bold text-xs h-8 shadow-sm"
             >
               <Link to="/portal/solicitacoes?tipo=orcamento">
-                <Sparkles className="w-3.5 h-3.5 mr-1.5 text-[#FF8C42]" /> Solicitar Cotação
+                <Sparkles className="w-3.5 h-3.5 mr-1.5 text-[#FF9742]" /> Solicitar Cotação
               </Link>
             </Button>
           )}
@@ -209,7 +209,7 @@ export default function PortalEquipamentoDetalhe() {
             <Button
               asChild
               size="sm"
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs h-8 shadow-sm"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs h-8 shadow-sm"
             >
               <Link to="/portal/relatorios">
                 <FileText className="w-3.5 h-3.5 mr-1.5" /> Relatório Técnico PDF
@@ -246,7 +246,7 @@ export default function PortalEquipamentoDetalhe() {
               />
             </div>
 
-            <h1 className="text-2xl md:text-3xl font-black text-[#0F4C5C] tracking-tight">
+            <h1 className="text-2xl md:text-3xl font-black text-[#142857] tracking-tight">
               {equipamento.fabricante} {equipamento.modelo}
             </h1>
             <p className="text-xs md:text-sm text-slate-500 capitalize">
@@ -265,10 +265,10 @@ export default function PortalEquipamentoDetalhe() {
               <QRCodeSVG
                 value={`https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
                 size={54}
-                fgColor="#002B49"
+                fgColor="#0E1B3B"
                 bgColor="#FFFFFF"
               />
-              <span className="text-[10px] font-bold text-[#002B49] group-hover:text-[#EA6A1E] flex items-center gap-1">
+              <span className="text-[10px] font-bold text-[#0E1B3B] group-hover:text-[#EA7A1E] flex items-center gap-1">
                 <QrCode className="w-3 h-3" /> Ver QR
               </span>
             </button>
@@ -277,7 +277,7 @@ export default function PortalEquipamentoDetalhe() {
               <span className="text-slate-400 block text-[11px] font-semibold uppercase">
                 Horímetro Atual
               </span>
-              <div className="flex items-baseline gap-1 text-xl font-extrabold text-[#0F4C5C]">
+              <div className="flex items-baseline gap-1 text-xl font-extrabold text-[#142857]">
                 <span>{equipamento.horasUso}</span>
                 <span className="text-xs font-medium text-slate-500">horas de operação</span>
               </div>
@@ -298,7 +298,7 @@ export default function PortalEquipamentoDetalhe() {
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 pt-4 border-t border-slate-100 text-xs">
           <div>
             <span className="text-slate-400 block text-[11px]">Dono / Proprietário</span>
-            <strong className="text-[#004A99] block truncate">
+            <strong className="text-[#1D3A7C] block truncate">
               {equipamento.proprietarioNome || 'AltGruas'}
             </strong>
           </div>
@@ -327,7 +327,7 @@ export default function PortalEquipamentoDetalhe() {
       {alertasDoEquipamento.length > 0 && (
         <div className="bg-amber-50 border border-amber-200/80 rounded-2xl p-4 space-y-2">
           <div className="flex items-center gap-2 text-amber-900 font-bold text-xs">
-            <AlertTriangle className="w-4 h-4 text-[#FF8C42]" />
+            <AlertTriangle className="w-4 h-4 text-[#FF9742]" />
             <span>Pendências e Prazos Relevantes a Este Equipamento</span>
           </div>
           <div className="space-y-1.5">
@@ -360,19 +360,19 @@ export default function PortalEquipamentoDetalhe() {
         <TabsList className="bg-white border border-slate-200/80 p-1 rounded-2xl h-11 w-full sm:w-auto grid grid-cols-3">
           <TabsTrigger
             value="timeline"
-            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white"
+            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#142857] data-[state=active]:text-white"
           >
             Histórico & Timeline ({eventos.length})
           </TabsTrigger>
           <TabsTrigger
             value="documentos"
-            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white"
+            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#142857] data-[state=active]:text-white"
           >
             Documentos & Laudos ({documentos.length})
           </TabsTrigger>
           <TabsTrigger
             value="fotos"
-            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#0F4C5C] data-[state=active]:text-white"
+            className="text-xs font-bold rounded-xl data-[state=active]:bg-[#142857] data-[state=active]:text-white"
           >
             Fotos & GPS ({fotos.length})
           </TabsTrigger>
@@ -409,7 +409,7 @@ export default function PortalEquipamentoDetalhe() {
                       <span>·</span>
                       <span>Horímetro: {evt.horasUso}h</span>
                       <span>·</span>
-                      <span className="text-[#0F4C5C] font-semibold">Técnico: {evt.tecnico}</span>
+                      <span className="text-[#142857] font-semibold">Técnico: {evt.tecnico}</span>
                     </div>
                   </div>
 
@@ -575,7 +575,7 @@ export default function PortalEquipamentoDetalhe() {
                   >
                     <div className="flex items-start justify-between">
                       <div className="flex items-center gap-2.5">
-                        <div className="w-10 h-10 rounded-xl bg-[#0F4C5C]/10 text-[#0F4C5C] flex items-center justify-center">
+                        <div className="w-10 h-10 rounded-xl bg-[#142857]/10 text-[#142857] flex items-center justify-center">
                           <FileText className="w-5 h-5" />
                         </div>
                         <div>
@@ -630,7 +630,7 @@ export default function PortalEquipamentoDetalhe() {
                             alert('Visualização do documento arquivado pela AltGruas.')
                           }
                         }}
-                        className="text-xs font-bold text-[#0F4C5C] hover:text-[#FF8C42] flex items-center gap-1"
+                        className="text-xs font-bold text-[#142857] hover:text-[#FF9742] flex items-center gap-1"
                       >
                         <Download className="w-3.5 h-3.5" /> Acessar Documento
                       </a>
@@ -677,10 +677,10 @@ export default function PortalEquipamentoDetalhe() {
                       {f.legenda || f.eventoTitulo || 'Registro Fotográfico'}
                     </p>
                     <p className="text-[10px] text-slate-400 flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-[#FF8C42]" /> {f.dataHora}
+                      <Clock className="w-3 h-3 text-[#FF9742]" /> {f.dataHora}
                     </p>
                     <p className="text-[10px] text-slate-400 flex items-center gap-1 truncate">
-                      <MapPin className="w-3 h-3 text-[#0F4C5C]" /> {f.local || 'Canteiro'}
+                      <MapPin className="w-3 h-3 text-[#142857]" /> {f.local || 'Canteiro'}
                     </p>
                   </div>
                 </div>
@@ -719,14 +719,14 @@ export default function PortalEquipamentoDetalhe() {
                   <div>
                     <span className="text-slate-400 block text-[10px]">Data & Hora de Captura</span>
                     <strong className="text-slate-800 flex items-center gap-1.5 mt-0.5">
-                      <Clock className="w-3.5 h-3.5 text-[#FF8C42]" />
+                      <Clock className="w-3.5 h-3.5 text-[#FF9742]" />
                       {fotoSelecionada.dataHora}
                     </strong>
                   </div>
                   <div>
                     <span className="text-slate-400 block text-[10px]">Coordenadas GPS</span>
                     <strong className="text-slate-800 flex items-center gap-1.5 mt-0.5">
-                      <MapPin className="w-3.5 h-3.5 text-[#0F4C5C]" />
+                      <MapPin className="w-3.5 h-3.5 text-[#142857]" />
                       {fotoSelecionada.latitude
                         ? `${fotoSelecionada.latitude.toFixed(5)}, ${fotoSelecionada.longitude.toFixed(5)}`
                         : 'GPS do canteiro'}
@@ -743,8 +743,8 @@ export default function PortalEquipamentoDetalhe() {
       <Dialog open={modalQrOpen} onOpenChange={setModalQrOpen}>
         <DialogContent className="max-w-sm bg-white p-6 text-center">
           <DialogHeader>
-            <DialogTitle className="text-base font-black uppercase text-[#002B49] flex items-center justify-center gap-2">
-              <QrCode className="w-5 h-5 text-[#EA6A1E]" />
+            <DialogTitle className="text-base font-black uppercase text-[#0E1B3B] flex items-center justify-center gap-2">
+              <QrCode className="w-5 h-5 text-[#EA7A1E]" />
               QR Code do Equipamento
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-500">
@@ -756,8 +756,8 @@ export default function PortalEquipamentoDetalhe() {
             <QRCodeSVG
               value={`https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
               size={180}
-              fgColor="#002B49"
-              bgColor="#F8FAFC"
+              fgColor="#0E1B3B"
+              bgColor="#AABBE4"
             />
             <div className="space-y-0.5">
               <p className="font-mono text-sm font-bold text-slate-900">
@@ -775,7 +775,7 @@ export default function PortalEquipamentoDetalhe() {
           <div className="flex items-center justify-center gap-2 pt-2">
             <Button
               asChild
-              className="bg-[#002B49] hover:bg-[#001E33] text-white font-bold text-xs h-9 px-4 rounded-lg"
+              className="bg-[#0E1B3B] hover:bg-[#0A1329] text-white font-bold text-xs h-9 px-4 rounded-lg"
             >
               <Link
                 to={`/e/${encodeURIComponent(equipamento.numeroSerie)}`}

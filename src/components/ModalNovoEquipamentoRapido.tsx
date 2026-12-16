@@ -155,7 +155,7 @@ export function ModalNovoEquipamentoRapido({
       <DialogContent className="sm:max-w-lg bg-white rounded-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="text-base font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
-            <Wrench className="w-5 h-5 text-[#004A99]" />
+            <Wrench className="w-5 h-5 text-[#1D3A7C]" />
             Cadastrar Novo Equipamento
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
@@ -166,7 +166,7 @@ export function ModalNovoEquipamentoRapido({
         <form onSubmit={handleSalvar} className="space-y-4 py-2 text-xs">
           {/* Modelo Vinculado - OBRIGATÓRIO (Regra 1) */}
           <div className="p-3 bg-blue-50/70 rounded-xl border border-blue-200">
-            <Label className="text-xs font-black text-[#004A99] flex items-center gap-1.5">
+            <Label className="text-xs font-black text-[#1D3A7C] flex items-center gap-1.5">
               <Layers className="w-3.5 h-3.5" />
               Modelo de Equipamento (Família Técnica) *
             </Label>
@@ -202,7 +202,7 @@ export function ModalNovoEquipamentoRapido({
                 onClick={() => setTipo('grua_torre_fixa')}
                 className={`py-2 px-2 text-[11px] font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                   tipo === 'grua_torre_fixa'
-                    ? 'bg-[#004A99] text-white border-[#004A99]'
+                    ? 'bg-[#1D3A7C] text-white border-[#1D3A7C]'
                     : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
               >
@@ -213,7 +213,7 @@ export function ModalNovoEquipamentoRapido({
                 onClick={() => setTipo('grua_ascensional')}
                 className={`py-2 px-2 text-[11px] font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                   tipo === 'grua_ascensional'
-                    ? 'bg-[#004A99] text-white border-[#004A99]'
+                    ? 'bg-[#1D3A7C] text-white border-[#1D3A7C]'
                     : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
               >
@@ -224,7 +224,7 @@ export function ModalNovoEquipamentoRapido({
                 onClick={() => setTipo('elevador_cremalheira')}
                 className={`py-2 px-2 text-[11px] font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                   tipo === 'elevador_cremalheira'
-                    ? 'bg-[#F48024] text-white border-[#F48024]'
+                    ? 'bg-[#F48224] text-white border-[#F48224]'
                     : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
               >
@@ -383,7 +383,7 @@ export function ModalNovoEquipamentoRapido({
               type="submit"
               disabled={salvando}
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
             >
               {salvando ? (
                 <>

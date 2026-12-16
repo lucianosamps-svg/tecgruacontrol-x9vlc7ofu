@@ -13,7 +13,7 @@ export default function Agenda() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <CalendarDays className="w-6 h-6 text-[#004A99]" />
+            <CalendarDays className="w-6 h-6 text-[#1D3A7C]" />
             <h1 className="text-xl md:text-2xl font-black uppercase text-[#1A1A1A] tracking-tight">
               Agenda de Atendimentos
             </h1>
@@ -35,7 +35,7 @@ export default function Agenda() {
             <Button
               asChild
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold gap-1.5"
             >
               <Link to="/atendimentos">
                 <Plus className="w-3.5 h-3.5" />

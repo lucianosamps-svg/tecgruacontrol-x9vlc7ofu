@@ -40,10 +40,10 @@ export default function PortalLocacoes() {
   const historico = locacoes.filter((l) => l.status !== 'ativa')
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6">
       <div className="mx-auto max-w-6xl space-y-4">
         <div>
-          <h1 className="text-2xl font-bold text-[#0F4C5C]">Equipamentos em locação</h1>
+          <h1 className="text-2xl font-bold text-[#142857]">Equipamentos em locação</h1>
           <p className="text-sm text-slate-500">
             Equipamentos alocados às obras da sua empresa, com o período de locação. Você vê somente
             o que aconteceu dentro do período de cada locação.
@@ -76,7 +76,7 @@ export default function PortalLocacoes() {
               </CardTitle>
             </CardHeader>
             <CardContent>
-              <div className="text-2xl font-bold text-[#0F4C5C]">
+              <div className="text-2xl font-bold text-[#142857]">
                 {ativas.filter((l) => !l.dataFimPrevista).length}
               </div>
             </CardContent>
@@ -96,14 +96,14 @@ export default function PortalLocacoes() {
           </Card>
         ) : (
           <>
-            <h2 className="text-lg font-bold text-[#0F4C5C]">Atuais</h2>
+            <h2 className="text-lg font-bold text-[#142857]">Atuais</h2>
             <div className="space-y-2">
               {ativas.map((l) => (
                 <Card key={l.id}>
                   <CardContent className="py-3">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <Package className="w-4 h-4 text-[#FF8C42]" />
-                      <span className="font-semibold text-[#0F4C5C]">
+                      <Package className="w-4 h-4 text-[#FF9742]" />
+                      <span className="font-semibold text-[#142857]">
                         {nomeEquipamento(l.equipamentoId)}
                       </span>
                       <Badge className={corStatus(l.status)}>
@@ -121,7 +121,7 @@ export default function PortalLocacoes() {
 
             {historico.length > 0 && (
               <>
-                <h2 className="text-lg font-bold text-[#0F4C5C]">Histórico</h2>
+                <h2 className="text-lg font-bold text-[#142857]">Histórico</h2>
                 <div className="space-y-2">
                   {historico.map((l) => (
                     <Card key={l.id}>

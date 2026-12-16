@@ -123,9 +123,9 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
   return (
     <Dialog open={open} onOpenChange={handleClose}>
       <DialogContent className="max-w-lg w-[calc(100vw-1.5rem)] sm:w-full max-h-[92vh] overflow-y-auto p-0 rounded-2xl">
-        <DialogHeader className="bg-[#002B49] text-white p-4 sm:p-5 rounded-t-2xl border-b-2 border-[#EA6A1E]">
+        <DialogHeader className="bg-[#0E1B3B] text-white p-4 sm:p-5 rounded-t-2xl border-b-2 border-[#EA7A1E]">
           <div className="flex items-center gap-2">
-            <div className="w-9 h-9 rounded-xl bg-[#EA6A1E] flex items-center justify-center text-white shadow-md">
+            <div className="w-9 h-9 rounded-xl bg-[#EA7A1E] flex items-center justify-center text-white shadow-md">
               <User className="w-5 h-5" />
             </div>
             <div>
@@ -183,7 +183,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-500">Papel pretendido:</span>
-                <span className="font-semibold text-[#002B49]">
+                <span className="font-semibold text-[#0E1B3B]">
                   {PAPEL_PRETENDIDO_ACESSO_MAP[papelPretendido]?.label || papelPretendido}
                 </span>
               </div>
@@ -191,7 +191,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
 
             {/* Contato Fixo do Plantão para urgências */}
             <div className="p-3.5 bg-slate-900 text-white rounded-xl space-y-2">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA6A1E] block">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA7A1E] block">
                 Plantão de Atendimento AltGruas (Urgências)
               </span>
               <p className="text-[11px] text-slate-300 leading-snug">
@@ -222,7 +222,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
             <Button
               type="button"
               onClick={() => handleClose(false)}
-              className="w-full bg-[#002B49] hover:bg-[#072433] text-white font-bold h-9 text-xs"
+              className="w-full bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold h-9 text-xs"
             >
               Voltar para a tela de login
             </Button>
@@ -231,8 +231,8 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
           <form onSubmit={handleSubmit} className="p-4 sm:p-5 space-y-4 text-xs">
             {/* Aviso informativo de governança e política */}
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/90 text-slate-600 space-y-1.5 leading-relaxed">
-              <div className="flex items-center gap-1.5 font-bold text-xs text-[#002B49]">
-                <Info className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+              <div className="flex items-center gap-1.5 font-bold text-xs text-[#0E1B3B]">
+                <Info className="w-4 h-4 text-[#EA7A1E] shrink-0" />
                 <span>Cadastro centralizado pela AltGruas</span>
               </div>
               <p className="text-[11px]">
@@ -387,7 +387,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
             {/* Rodapé com contatos fixos para suporte */}
             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-[11px] text-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span className="flex items-center gap-1">
-                <Building className="w-3.5 h-3.5 text-[#002B49]" />
+                <Building className="w-3.5 h-3.5 text-[#0E1B3B]" />
                 Plantão AltGruas: <strong>{CONTATO_FIXO_ALTGRUAS.telefoneFormatado}</strong>
               </span>
               <span className="font-mono text-slate-500">{CONTATO_FIXO_ALTGRUAS.email}</span>
@@ -408,9 +408,9 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
                 type="submit"
                 size="sm"
                 disabled={enviando}
-                className="bg-[#002B49] hover:bg-[#072433] text-white font-bold text-xs gap-1.5"
+                className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold text-xs gap-1.5"
               >
-                <Send className="w-3.5 h-3.5 text-[#EA6A1E]" />
+                <Send className="w-3.5 h-3.5 text-[#EA7A1E]" />
                 {enviando ? 'Enviando Pedido...' : 'Enviar Solicitação de Acesso'}
               </Button>
             </div>

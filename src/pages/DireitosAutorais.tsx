@@ -53,19 +53,19 @@ export default function DireitosAutorais() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] text-[#1D2A32] font-sans antialiased flex flex-col justify-between selection:bg-[#FF8C42]/20">
+    <div className="min-h-screen bg-[#ABBCE3] text-[#15203A] font-sans antialiased flex flex-col justify-between selection:bg-[#FF9742]/20">
       {/* Topo */}
-      <header className="bg-[#004A99] text-white shadow-md">
+      <header className="bg-[#1D3A7C] text-white shadow-md">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#F48024] flex items-center justify-center text-white shadow-md shadow-[#F48024]/30">
+              <div className="w-10 h-10 rounded-xl bg-[#F48224] flex items-center justify-center text-white shadow-md shadow-[#F48224]/30">
                 <Scale className="w-6 h-6 stroke-[2.2]" />
               </div>
               <div>
                 <div className="flex items-baseline gap-1.5">
                   <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
-                  <span className="text-[10px] uppercase tracking-widest text-[#F48024] font-bold">
+                  <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                     Control
                   </span>
                 </div>
@@ -108,7 +108,7 @@ export default function DireitosAutorais() {
             <a
               key={secao.id}
               href={`#${secao.id}`}
-              className="py-3 text-xs sm:text-sm font-semibold text-slate-500 hover:text-[#004A99] transition-colors whitespace-nowrap border-b-2 border-transparent hover:border-[#004A99]"
+              className="py-3 text-xs sm:text-sm font-semibold text-slate-500 hover:text-[#1D3A7C] transition-colors whitespace-nowrap border-b-2 border-transparent hover:border-[#1D3A7C]"
             >
               {secao.label}
             </a>
@@ -189,7 +189,7 @@ export default function DireitosAutorais() {
                   className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5"
                 >
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs uppercase tracking-wide">
-                    <item.icone className="w-4 h-4 text-[#F48024]" />
+                    <item.icone className="w-4 h-4 text-[#F48224]" />
                     <span className="text-[10px] sm:text-[11px]">{item.rotulo}</span>
                   </div>
                   <p
@@ -212,7 +212,7 @@ export default function DireitosAutorais() {
         {/* Titularidade e Direitos Autorais */}
         <section id="titularidade" className="scroll-mt-16">
           <article className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-3">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#004A99]/10 text-[#004A99] font-bold text-xs">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#1D3A7C]/10 text-[#1D3A7C] font-bold text-xs">
               <Copyright className="w-3.5 h-3.5" />
               Propriedade intelectual
             </span>
@@ -222,7 +222,7 @@ export default function DireitosAutorais() {
             <p className="text-xs sm:text-sm text-slate-500 -mt-1">
               Quem detém os direitos sobre os aplicativos e seus conteúdos.
             </p>
-            <div className="border-l-4 border-[#004A99] bg-slate-50 rounded-r-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <div className="border-l-4 border-[#1D3A7C] bg-slate-50 rounded-r-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
               <p>
                 <strong>
                   Todos os direitos autorais, patrimoniais e de propriedade intelectual
@@ -260,7 +260,7 @@ export default function DireitosAutorais() {
             </p>
             <ul className="space-y-2.5 pt-1 text-xs sm:text-sm text-slate-700 leading-relaxed">
               <li className="flex items-start gap-2.5">
-                <UserCheck className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                <UserCheck className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 <span>
                   <strong>Uso permitido:</strong> utilização pessoal ou profissional das
                   funcionalidades disponibilizadas pela {RAZAO_SOCIAL}, conforme a finalidade para a
@@ -268,7 +268,7 @@ export default function DireitosAutorais() {
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <Ban className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                <Ban className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 <span>
                   <strong>Vedação de cópia, reprodução, distribuição ou modificação:</strong> é
                   proibido copiar, reproduzir, distribuir ou modificar, total ou parcialmente,
@@ -276,14 +276,14 @@ export default function DireitosAutorais() {
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <Ban className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                <Ban className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 <span>
                   <strong>Vedação de engenharia reversa:</strong> é proibido descompilar,
                   decompilar, desmontar ou tentar obter o código-fonte dos aplicativos.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <Ban className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                <Ban className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 <span>
                   <strong>Vedação de uso comercial por terceiros:</strong> é proibida a exploração
                   comercial, a sublicença ou a cessão do acesso ou da tecnologia a terceiros sem
@@ -291,7 +291,7 @@ export default function DireitosAutorais() {
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <UserCheck className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+                <UserCheck className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
                 <span>
                   <strong>Responsabilidade pelas credenciais:</strong> o usuário é responsável pela
                   guarda, confidencialidade e uso de suas credenciais de acesso, respondendo por
@@ -322,9 +322,9 @@ export default function DireitosAutorais() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
               <a
                 href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}`}
-                className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#004A99]/40 hover:bg-slate-100/60 transition-colors"
+                className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#1D3A7C]/40 hover:bg-slate-100/60 transition-colors"
               >
-                <div className="w-8 h-8 rounded-xl bg-[#004A99]/10 text-[#004A99] flex items-center justify-center shrink-0">
+                <div className="w-8 h-8 rounded-xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center shrink-0">
                   <Mail className="w-4 h-4" />
                 </div>
                 <div className="min-w-0">
@@ -340,9 +340,9 @@ export default function DireitosAutorais() {
                 href={`https://wa.me/${CONTATO_FIXO_ALTGRUAS.whatsappRaw}`}
                 target="_blank"
                 rel="noreferrer"
-                className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#004A99]/40 hover:bg-slate-100/60 transition-colors"
+                className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#1D3A7C]/40 hover:bg-slate-100/60 transition-colors"
               >
-                <div className="w-8 h-8 rounded-xl bg-[#004A99]/10 text-[#004A99] flex items-center justify-center shrink-0">
+                <div className="w-8 h-8 rounded-xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center shrink-0">
                   <MessageCircle className="w-4 h-4" />
                 </div>
                 <div className="min-w-0">
@@ -357,7 +357,7 @@ export default function DireitosAutorais() {
             </div>
 
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 text-[11px] text-slate-600">
-              <Clock className="w-4 h-4 text-[#004A99] shrink-0 mt-0.5" />
+              <Clock className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
               <span>
                 <strong className="text-slate-800 block text-xs">
                   {CONTATO_FIXO_ALTGRUAS.nome}
@@ -389,15 +389,15 @@ export default function DireitosAutorais() {
         {/* Links complementares */}
         <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm px-6 sm:px-8 py-5 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex flex-wrap items-center gap-3">
-            <Link to="/privacidade" className="text-[#004A99] font-bold hover:underline">
+            <Link to="/privacidade" className="text-[#1D3A7C] font-bold hover:underline">
               Privacidade
             </Link>
             <span className="text-slate-300">•</span>
-            <Link to="/termos?modo=leitura" className="text-[#004A99] font-bold hover:underline">
+            <Link to="/termos?modo=leitura" className="text-[#1D3A7C] font-bold hover:underline">
               Termos de Uso
             </Link>
             <span className="text-slate-300">•</span>
-            <Link to="/lgpd" className="text-[#004A99] font-bold hover:underline">
+            <Link to="/lgpd" className="text-[#1D3A7C] font-bold hover:underline">
               LGPD
             </Link>
           </div>

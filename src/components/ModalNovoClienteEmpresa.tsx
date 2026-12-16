@@ -135,7 +135,7 @@ export function ModalNovoClienteEmpresa({
                 onClick={() => setTipo('construtora')}
                 className={`py-2 px-3 text-xs font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                   tipo === 'construtora'
-                    ? 'bg-[#004A99] text-white border-[#004A99] shadow-sm'
+                    ? 'bg-[#1D3A7C] text-white border-[#1D3A7C] shadow-sm'
                     : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
               >
@@ -147,7 +147,7 @@ export function ModalNovoClienteEmpresa({
                 onClick={() => setTipo('locadora')}
                 className={`py-2 px-3 text-xs font-bold rounded-xl border flex flex-col items-center gap-1 transition-all ${
                   tipo === 'locadora'
-                    ? 'bg-[#F48024] text-white border-[#F48024] shadow-sm'
+                    ? 'bg-[#F48224] text-white border-[#F48224] shadow-sm'
                     : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
               >
@@ -262,7 +262,7 @@ export function ModalNovoClienteEmpresa({
               type="submit"
               disabled={salvando}
               size="sm"
-              className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
+              className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl gap-1.5"
             >
               {salvando ? (
                 <>

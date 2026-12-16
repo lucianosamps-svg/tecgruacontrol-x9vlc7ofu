@@ -173,13 +173,13 @@ export default function Gestores() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F7FA] p-4 md:p-6">
+    <div className="min-h-screen bg-[#ABBCE3] p-4 md:p-6">
       <div className="mx-auto max-w-6xl space-y-4">
         {/* Cabeçalho */}
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h1 className="text-xl font-extrabold text-[#0F4C5C] flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-[#FF8C42]" /> Canais e territórios
+            <h1 className="text-xl font-extrabold text-[#142857] flex items-center gap-2">
+              <MapPin className="w-5 h-5 text-[#FF9742]" /> Canais e territórios
             </h1>
             <p className="text-sm text-slate-500">
               Quem vende o Control em cada UF, quanto cada território gera e quanto é repassado.
@@ -190,13 +190,13 @@ export default function Gestores() {
               <div className="text-[11px] uppercase tracking-wide text-slate-400 font-bold">
                 Recorrente dos territórios
               </div>
-              <div className="text-lg font-extrabold text-[#0F4C5C]">{formatarMoeda(totalMrr)}</div>
+              <div className="text-lg font-extrabold text-[#142857]">{formatarMoeda(totalMrr)}</div>
             </div>
             <div className="rounded-xl bg-white border px-4 py-2">
               <div className="text-[11px] uppercase tracking-wide text-slate-400 font-bold">
                 Repasse do mês
               </div>
-              <div className="text-lg font-extrabold text-[#FF8C42]">
+              <div className="text-lg font-extrabold text-[#FF9742]">
                 {formatarMoeda(totalRepasse)}
               </div>
             </div>
@@ -209,12 +209,12 @@ export default function Gestores() {
             <Card
               key={c.profileId}
               className="border-t-4"
-              style={{ borderTopColor: c.canalTipo === 'whitelabel' ? '#7C3AED' : '#0F4C5C' }}
+              style={{ borderTopColor: c.canalTipo === 'whitelabel' ? '#5179D6' : '#142857' }}
             >
               <CardHeader className="pb-2">
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <CardTitle className="text-sm font-bold text-[#0F4C5C] truncate">
+                    <CardTitle className="text-sm font-bold text-[#142857] truncate">
                       {c.nome}
                     </CardTitle>
                     <p className="text-[11px] text-slate-400 truncate">{c.email}</p>
@@ -252,7 +252,7 @@ export default function Gestores() {
                   </div>
                   <div className="rounded-lg bg-orange-50 p-1.5 text-center">
                     <div className="text-[10px] text-orange-400 font-bold">REPASSE</div>
-                    <div className="text-sm font-extrabold text-[#FF8C42]">
+                    <div className="text-sm font-extrabold text-[#FF9742]">
                       {c.canalTipo === 'whitelabel' ? '—' : formatarMoeda(c.repasseMensal)}
                     </div>
                   </div>
@@ -283,9 +283,9 @@ export default function Gestores() {
 
         {/* Edição do canal */}
         {editando && (
-          <Card className="border-l-4 border-l-[#FF8C42]">
+          <Card className="border-l-4 border-l-[#FF9742]">
             <CardHeader className="pb-2">
-              <CardTitle className="text-sm text-[#0F4C5C]">
+              <CardTitle className="text-sm text-[#142857]">
                 Editando canal — {editando.nome}
               </CardTitle>
             </CardHeader>
@@ -311,7 +311,7 @@ export default function Gestores() {
                           onClick={() => setUfs(on ? ufs.filter((x) => x !== u) : [...ufs, u])}
                           className={`px-1.5 py-0.5 rounded text-[11px] font-bold border transition-colors ${
                             on
-                              ? 'bg-[#0F4C5C] text-white border-[#0F4C5C]'
+                              ? 'bg-[#142857] text-white border-[#142857]'
                               : 'bg-white text-slate-500 border-slate-300'
                           }`}
                         >
@@ -364,7 +364,7 @@ export default function Gestores() {
                 <Button
                   onClick={salvar}
                   disabled={salvandoId === editando.profileId}
-                  className="bg-[#0F4C5C] hover:bg-[#0b3a47]"
+                  className="bg-[#142857] hover:bg-[#101F42]"
                 >
                   {salvandoId === editando.profileId ? (
                     <Loader2 className="w-4 h-4 mr-2 animate-spin" />
@@ -382,8 +382,8 @@ export default function Gestores() {
         {/* Construtoras sem gestor */}
         <Card>
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm text-[#0F4C5C] flex items-center gap-2">
-              <Building2 className="w-4 h-4 text-[#FF8C42]" />
+            <CardTitle className="text-sm text-[#142857] flex items-center gap-2">
+              <Building2 className="w-4 h-4 text-[#FF9742]" />
               Construtoras sem gestor vinculado ({naoVinculadas.length})
             </CardTitle>
           </CardHeader>
@@ -434,8 +434,8 @@ export default function Gestores() {
         {/* Construtoras por gestor */}
         <Card>
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm text-[#0F4C5C] flex items-center gap-2">
-              <Users className="w-4 h-4 text-[#FF8C42]" /> Carteira por construtora
+            <CardTitle className="text-sm text-[#142857] flex items-center gap-2">
+              <Users className="w-4 h-4 text-[#FF9742]" /> Carteira por construtora
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -453,7 +453,7 @@ export default function Gestores() {
                 <tbody>
                   {carteira.map((c) => (
                     <tr key={c.clienteId} className="border-b last:border-0">
-                      <td className="py-2 pr-3 font-medium text-[#0F4C5C]">{c.razaoSocial}</td>
+                      <td className="py-2 pr-3 font-medium text-[#142857]">{c.razaoSocial}</td>
                       <td className="py-2 pr-3">{c.uf || '—'}</td>
                       <td className="py-2 pr-3">
                         {c.gestorRegiao ? (
@@ -470,7 +470,7 @@ export default function Gestores() {
                       <td className="py-2 pr-3 text-right">
                         {formatarMoeda(c.valorMensalServico)}
                       </td>
-                      <td className="py-2 text-right font-semibold text-[#FF8C42]">
+                      <td className="py-2 text-right font-semibold text-[#FF9742]">
                         {c.gestorPercentual ? formatarMoeda(c.repasseCliente) : '—'}
                       </td>
                     </tr>

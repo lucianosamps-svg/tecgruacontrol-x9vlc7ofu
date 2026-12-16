@@ -161,15 +161,15 @@ export function ModalUploadDocumentoEmpresa({
     <Dialog open={aberto} onOpenChange={onClose}>
       <DialogContent className="sm:max-w-xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle className="flex items-center gap-2 text-[#002B49] text-lg font-bold">
+          <DialogTitle className="flex items-center gap-2 text-[#0E1B3B] text-lg font-bold">
             {isNovaVersao ? (
               <>
-                <History className="w-5 h-5 text-[#EA6A1E]" />
+                <History className="w-5 h-5 text-[#EA7A1E]" />
                 Substituir Documento (Versão {(documentoSubstituindo?.versao || 1) + 1})
               </>
             ) : (
               <>
-                <UploadCloud className="w-5 h-5 text-[#002B49]" />
+                <UploadCloud className="w-5 h-5 text-[#0E1B3B]" />
                 Adicionar Documento da Empresa (Biblioteca Corporativa)
               </>
             )}
@@ -297,10 +297,10 @@ export function ModalUploadDocumentoEmpresa({
               onDrop={handleDrop}
               className={`border-2 border-dashed rounded-lg p-5 text-center transition-colors cursor-pointer ${
                 arrastando
-                  ? 'border-[#EA6A1E] bg-orange-50'
+                  ? 'border-[#EA7A1E] bg-orange-50'
                   : arquivo
                     ? 'border-emerald-500 bg-emerald-50'
-                    : 'border-slate-300 hover:border-[#002B49] bg-white'
+                    : 'border-slate-300 hover:border-[#0E1B3B] bg-white'
               }`}
               onClick={() => document.getElementById('input-file-doc')?.click()}
             >
@@ -351,7 +351,7 @@ export function ModalUploadDocumentoEmpresa({
             </Button>
             <Button
               type="submit"
-              className="bg-[#002B49] hover:bg-[#072433] text-white font-bold"
+              className="bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold"
               disabled={enviando}
             >
               {enviando ? (

@@ -770,7 +770,7 @@ export function RastreabilidadeQR() {
 
   // ============================================
   // DOWNLOAD DA ETIQUETA QR EM CANVAS PNG (460x560)
-  // Paleta oficial: #002B49 e #EA6A1E
+  // Paleta oficial: #0E1B3B e #EA7A1E
   // ============================================
   const handleDownloadEtiquetaPNG = (eq: Equipamento) => {
     const url = `https://app.altgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
@@ -784,12 +784,12 @@ export function RastreabilidadeQR() {
     ctx.fillStyle = '#FFFFFF'
     ctx.fillRect(0, 0, canvas.width, canvas.height)
 
-    ctx.strokeStyle = '#002B49'
+    ctx.strokeStyle = '#0E1B3B'
     ctx.lineWidth = 14
     ctx.strokeRect(7, 7, canvas.width - 14, canvas.height - 14)
 
     // Barra superior institucional
-    ctx.fillStyle = '#002B49'
+    ctx.fillStyle = '#0E1B3B'
     ctx.fillRect(14, 14, canvas.width - 28, 75)
 
     // Título institucional
@@ -799,16 +799,16 @@ export function RastreabilidadeQR() {
     ctx.fillText('▲ ALTGRUAS CONTROL', canvas.width / 2, 48)
 
     ctx.font = '12px system-ui, -apple-system, sans-serif'
-    ctx.fillStyle = '#EA6A1E'
+    ctx.fillStyle = '#EA7A1E'
     ctx.fillText('RASTREABILIDADE DE EQUIPAMENTO', canvas.width / 2, 70)
 
     // Código do Equipamento em destaque
-    ctx.fillStyle = '#002B49'
+    ctx.fillStyle = '#0E1B3B'
     ctx.font = 'bold 36px monospace'
     ctx.fillText(eq.numeroSerie, canvas.width / 2, 138)
 
     // Tipo do Equipamento
-    ctx.fillStyle = '#334155'
+    ctx.fillStyle = '#243764'
     ctx.font = '600 14px system-ui, -apple-system, sans-serif'
     ctx.fillText(formatTipoEquipamento(eq.tipo).toUpperCase(), canvas.width / 2, 162)
 
@@ -824,7 +824,7 @@ export function RastreabilidadeQR() {
       }
 
       // Local / Obra
-      ctx.fillStyle = '#0F172A'
+      ctx.fillStyle = '#0D162C'
       ctx.font = 'bold 14px system-ui, -apple-system, sans-serif'
       const obraTxt = getObraNome(eq.obraId)
       ctx.fillText(
@@ -834,12 +834,12 @@ export function RastreabilidadeQR() {
       )
 
       // URL de Acesso
-      ctx.fillStyle = '#64748B'
+      ctx.fillStyle = '#4463AB'
       ctx.font = '11px monospace'
       ctx.fillText(url, canvas.width / 2, 458)
 
-      // Faixa de segurança inferior (laranja do gancho #EA6A1E)
-      ctx.fillStyle = '#EA6A1E'
+      // Faixa de segurança inferior (laranja do gancho #EA7A1E)
+      ctx.fillStyle = '#EA7A1E'
       ctx.fillRect(14, 482, canvas.width - 28, 36)
       ctx.fillStyle = '#FFFFFF'
       ctx.font = 'bold 12px system-ui, -apple-system, sans-serif'
@@ -904,10 +904,10 @@ export function RastreabilidadeQR() {
   return (
     <div className="space-y-6">
       {/* Top Banner & Header de Ação */}
-      <div className="bg-gradient-to-r from-[#002B49] to-[#001E33] rounded-2xl p-6 text-white shadow-lg border border-[#001E33] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div className="bg-gradient-to-r from-[#0E1B3B] to-[#0A1329] rounded-2xl p-6 text-white shadow-lg border border-[#0A1329] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-lg bg-[#EA6A1E] text-white flex items-center justify-center font-black text-sm shadow">
+            <span className="w-8 h-8 rounded-lg bg-[#EA7A1E] text-white flex items-center justify-center font-black text-sm shadow">
               ▲
             </span>
             <h2 className="text-xl md:text-2xl font-black tracking-tight uppercase">
@@ -951,7 +951,7 @@ export function RastreabilidadeQR() {
           {/* Botão Escanear QR */}
           <Button
             onClick={() => setModalScannerAberto(true)}
-            className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-4 rounded-full shadow-md flex items-center gap-2"
+            className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-4 rounded-full shadow-md flex items-center gap-2"
           >
             <QrCode className="w-4 h-4" />
             <span>Escanear QR</span>
@@ -961,9 +961,9 @@ export function RastreabilidadeQR() {
 
       {/* Aviso quando modo offline ativado */}
       {modoOfflineSimulado && (
-        <div className="bg-amber-50 border-l-4 border-[#EA6A1E] p-3.5 rounded-xl text-amber-900 text-xs font-semibold flex items-center justify-between shadow-sm">
+        <div className="bg-amber-50 border-l-4 border-[#EA7A1E] p-3.5 rounded-xl text-amber-900 text-xs font-semibold flex items-center justify-between shadow-sm">
           <div className="flex items-center gap-2">
-            <AlertTriangle className="w-4 h-4 text-[#EA6A1E] shrink-0" />
+            <AlertTriangle className="w-4 h-4 text-[#EA7A1E] shrink-0" />
             <span>
               <strong>Modo Offline Ativo:</strong> Obra sem sinal de internet. Check-in, checklist e
               check-out ficam salvos localmente e serão sincronizados automaticamente ao reconectar
@@ -982,7 +982,7 @@ export function RastreabilidadeQR() {
           onClick={() => setTabAtiva('equipamentos')}
           className={`flex items-center gap-2.5 px-5 py-3 rounded-lg text-sm font-bold transition-all whitespace-nowrap ${
             tabAtiva === 'equipamentos'
-              ? 'bg-[#002B49] text-white shadow-sm'
+              ? 'bg-[#0E1B3B] text-white shadow-sm'
               : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
           }`}
         >
@@ -991,7 +991,7 @@ export function RastreabilidadeQR() {
           <span
             className={`px-2 py-0.5 text-xs font-black rounded-full ${
               tabAtiva === 'equipamentos'
-                ? 'bg-[#EA6A1E] text-white'
+                ? 'bg-[#EA7A1E] text-white'
                 : 'bg-slate-200 text-slate-700'
             }`}
           >
@@ -1003,7 +1003,7 @@ export function RastreabilidadeQR() {
           onClick={() => setTabAtiva('agenda')}
           className={`flex items-center gap-2.5 px-5 py-3 rounded-lg text-sm font-bold transition-all whitespace-nowrap ${
             tabAtiva === 'agenda'
-              ? 'bg-[#002B49] text-white shadow-sm'
+              ? 'bg-[#0E1B3B] text-white shadow-sm'
               : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
           }`}
         >
@@ -1011,7 +1011,7 @@ export function RastreabilidadeQR() {
           <span>Agenda de Serviços</span>
           <span
             className={`px-2 py-0.5 text-xs font-black rounded-full ${
-              tabAtiva === 'agenda' ? 'bg-[#EA6A1E] text-white' : 'bg-slate-200 text-slate-700'
+              tabAtiva === 'agenda' ? 'bg-[#EA7A1E] text-white' : 'bg-slate-200 text-slate-700'
             }`}
           >
             {agendamentos.length}
@@ -1022,7 +1022,7 @@ export function RastreabilidadeQR() {
           onClick={() => setTabAtiva('relatorios')}
           className={`flex items-center gap-2.5 px-5 py-3 rounded-lg text-sm font-bold transition-all whitespace-nowrap ${
             tabAtiva === 'relatorios'
-              ? 'bg-[#002B49] text-white shadow-sm'
+              ? 'bg-[#0E1B3B] text-white shadow-sm'
               : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
           }`}
         >
@@ -1030,7 +1030,7 @@ export function RastreabilidadeQR() {
           <span>Relatórios de Atendimento</span>
           <span
             className={`px-2 py-0.5 text-xs font-black rounded-full ${
-              tabAtiva === 'relatorios' ? 'bg-[#EA6A1E] text-white' : 'bg-slate-200 text-slate-700'
+              tabAtiva === 'relatorios' ? 'bg-[#EA7A1E] text-white' : 'bg-slate-200 text-slate-700'
             }`}
           >
             {relatorios.length}
@@ -1045,12 +1045,12 @@ export function RastreabilidadeQR() {
         <div className="space-y-6">
           {/* KPIs */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div className="bg-white border-l-4 border-[#002B49] p-4 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
+            <div className="bg-white border-l-4 border-[#0E1B3B] p-4 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
               <div>
                 <p className="text-xs uppercase font-bold text-slate-500">Total de Equipamentos</p>
                 <p className="text-2xl font-black font-mono text-slate-900 mt-1">{kpis.total}</p>
               </div>
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#002B49] flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0E1B3B] flex items-center justify-center font-bold">
                 <Wrench className="w-5 h-5" />
               </div>
             </div>
@@ -1065,14 +1065,14 @@ export function RastreabilidadeQR() {
               </div>
             </div>
 
-            <div className="bg-white border-l-4 border-[#EA6A1E] p-4 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
+            <div className="bg-white border-l-4 border-[#EA7A1E] p-4 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
               <div>
                 <p className="text-xs uppercase font-bold text-slate-500">Manutenções Próximas</p>
-                <p className="text-2xl font-black font-mono text-[#EA6A1E] mt-1">
+                <p className="text-2xl font-black font-mono text-[#EA7A1E] mt-1">
                   {kpis.manutencao}
                 </p>
               </div>
-              <div className="w-10 h-10 rounded-xl bg-orange-50 text-[#EA6A1E] flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-orange-50 text-[#EA7A1E] flex items-center justify-center font-bold">
                 <Clock className="w-5 h-5" />
               </div>
             </div>
@@ -1116,7 +1116,7 @@ export function RastreabilidadeQR() {
                 Code de rastreabilidade.
               </p>
               {canManageFleet && (
-                <p className="text-xs text-[#002B49] font-semibold mt-2">
+                <p className="text-xs text-[#0E1B3B] font-semibold mt-2">
                   Para cadastrar novos equipamentos na frota, acesse a{' '}
                   <strong>Central de Cadastros</strong>.
                 </p>
@@ -1138,7 +1138,7 @@ export function RastreabilidadeQR() {
                       {/* Topo do card: Código, Tipo e Badge de Status */}
                       <div className="flex items-start justify-between pb-3 border-b border-slate-100">
                         <div>
-                          <span className="font-mono text-lg font-black text-[#002B49]">
+                          <span className="font-mono text-lg font-black text-[#0E1B3B]">
                             {eq.numeroSerie}
                           </span>
                           <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">
@@ -1161,10 +1161,10 @@ export function RastreabilidadeQR() {
                           onClick={() => setModalEtiquetaEquipamento(eq)}
                           id={`etiqueta-qr-svg-${eq.numeroSerie}`}
                           title="Clique para ampliar e baixar etiqueta"
-                          className="bg-white p-2 border border-slate-200 rounded-lg shrink-0 cursor-pointer hover:border-[#002B49] transition-colors relative group"
+                          className="bg-white p-2 border border-slate-200 rounded-lg shrink-0 cursor-pointer hover:border-[#0E1B3B] transition-colors relative group"
                         >
-                          <QRCodeSVG value={urlTag} size={84} fgColor="#002B49" bgColor="#FFFFFF" />
-                          <span className="absolute inset-0 bg-[#002B49]/80 text-white text-[9px] font-bold rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                          <QRCodeSVG value={urlTag} size={84} fgColor="#0E1B3B" bgColor="#FFFFFF" />
+                          <span className="absolute inset-0 bg-[#0E1B3B]/80 text-white text-[9px] font-bold rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                             Ampliar
                           </span>
                         </div>
@@ -1198,7 +1198,7 @@ export function RastreabilidadeQR() {
                             <span className="text-[10px] uppercase font-bold text-slate-400 block">
                               Próxima Manutenção
                             </span>
-                            <span className="font-bold text-[#002B49] text-[11px]">
+                            <span className="font-bold text-[#0E1B3B] text-[11px]">
                               {eq.status === 'em_manutencao' ? 'Em andamento' : 'Em 30 dias'}
                             </span>
                           </div>
@@ -1212,14 +1212,14 @@ export function RastreabilidadeQR() {
                         variant="outline"
                         size="sm"
                         onClick={() => setModalFichaEquipamentoId(eq.id)}
-                        className="text-xs font-bold text-[#002B49] border-[#002B49]/30 hover:bg-slate-50"
+                        className="text-xs font-bold text-[#0E1B3B] border-[#0E1B3B]/30 hover:bg-slate-50"
                       >
                         📜 Ficha
                       </Button>
                       <Button
                         size="sm"
                         onClick={() => setModalEtiquetaEquipamento(eq)}
-                        className="text-xs font-bold bg-[#EA6A1E] hover:bg-[#DD5D12] text-white shadow-sm"
+                        className="text-xs font-bold bg-[#EA7A1E] hover:bg-[#DD6D12] text-white shadow-sm"
                       >
                         🏷️ Etiqueta
                       </Button>
@@ -1268,7 +1268,7 @@ export function RastreabilidadeQR() {
             {canRegistrarEventos && (
               <Button
                 onClick={() => setModalNovoAgendamentoAberto(true)}
-                className="w-full sm:w-auto bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow-sm flex items-center gap-1.5"
+                className="w-full sm:w-auto bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow-sm flex items-center gap-1.5"
               >
                 <Plus className="w-4 h-4" />
                 <span>Novo Agendamento</span>
@@ -1290,7 +1290,7 @@ export function RastreabilidadeQR() {
               {canRegistrarEventos && (
                 <Button
                   onClick={() => setModalNovoAgendamentoAberto(true)}
-                  className="bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold"
+                  className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold"
                 >
                   <Plus className="w-4 h-4 mr-1.5" /> Novo agendamento
                 </Button>
@@ -1303,7 +1303,7 @@ export function RastreabilidadeQR() {
                 return (
                   <div key={grupo.key} className="space-y-3">
                     <div className="flex items-center gap-3">
-                      <span className="text-xs font-black uppercase text-[#002B49] tracking-wider">
+                      <span className="text-xs font-black uppercase text-[#0E1B3B] tracking-wider">
                         📅 {grupo.titulo} ({grupo.itens.length})
                       </span>
                       <div className="flex-1 h-px bg-slate-200" />
@@ -1322,7 +1322,7 @@ export function RastreabilidadeQR() {
                             <div className="flex items-start md:items-center gap-4">
                               {/* Caixa de horário */}
                               <div className="border-r border-slate-100 pr-4 shrink-0 min-w-[90px]">
-                                <span className="font-mono text-xl font-black text-[#002B49] block leading-none">
+                                <span className="font-mono text-xl font-black text-[#0E1B3B] block leading-none">
                                   {apt.horario}
                                 </span>
                                 <span className="text-[11px] font-semibold text-slate-500 mt-1 block">
@@ -1336,19 +1336,19 @@ export function RastreabilidadeQR() {
                                   <span className="font-bold text-slate-900 text-sm">
                                     {apt.tipoServico}
                                   </span>
-                                  <Badge className="bg-slate-100 text-[#002B49] font-mono font-bold text-xs hover:bg-slate-200 border border-slate-200">
+                                  <Badge className="bg-slate-100 text-[#0E1B3B] font-mono font-bold text-xs hover:bg-slate-200 border border-slate-200">
                                     {apt.equipamentoCodigo}
                                   </Badge>
 
                                   <Badge
                                     className={`text-[10px] font-bold ${
                                       apt.status === 'Em execução'
-                                        ? 'bg-[#EA6A1E] text-white animate-pulse'
+                                        ? 'bg-[#EA7A1E] text-white animate-pulse'
                                         : apt.status === 'Concluído'
                                           ? 'bg-emerald-100 text-emerald-800'
                                           : apt.status === 'Pendente de sincronização'
                                             ? 'bg-amber-100 text-amber-800'
-                                            : 'bg-blue-100 text-[#002B49]'
+                                            : 'bg-blue-100 text-[#0E1B3B]'
                                     }`}
                                   >
                                     {apt.status}
@@ -1372,7 +1372,7 @@ export function RastreabilidadeQR() {
                                 canCheckinCheckoutRelatorio && (
                                   <Button
                                     onClick={() => handleFazerCheckin(apt)}
-                                    className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
+                                    className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
                                   >
                                     <MapPin className="w-3.5 h-3.5 mr-1.5" /> Fazer check-in
                                   </Button>
@@ -1381,7 +1381,7 @@ export function RastreabilidadeQR() {
                               {apt.status === 'Em execução' && canCheckinCheckoutRelatorio && (
                                 <Button
                                   onClick={() => abrirModalExecucao(apt)}
-                                  className="bg-[#DD5D12] hover:bg-[#C2410C] text-white font-bold text-xs h-9 px-4 rounded-lg shadow animate-pulse"
+                                  className="bg-[#DD6D12] hover:bg-[#C25E0C] text-white font-bold text-xs h-9 px-4 rounded-lg shadow animate-pulse"
                                 >
                                   <Clock className="w-3.5 h-3.5 mr-1.5" /> Continuar / Check-out
                                 </Button>
@@ -1400,7 +1400,7 @@ export function RastreabilidadeQR() {
                                         toast.info('Relatório associado não encontrado.')
                                       }
                                     }}
-                                    className="text-xs font-bold text-[#002B49] border-[#002B49]/30"
+                                    className="text-xs font-bold text-[#0E1B3B] border-[#0E1B3B]/30"
                                   >
                                     <FileText className="w-3.5 h-3.5 mr-1.5" /> Ver Relatório
                                   </Button>
@@ -1476,7 +1476,7 @@ export function RastreabilidadeQR() {
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="font-mono text-base font-black text-[#002B49]">
+                        <span className="font-mono text-base font-black text-[#0E1B3B]">
                           {rep.id}
                         </span>
                         <Badge className="bg-emerald-100 text-emerald-800 text-[10px] font-bold">
@@ -1491,7 +1491,7 @@ export function RastreabilidadeQR() {
 
                       <p className="text-sm font-bold text-slate-800">
                         {rep.tipoServico} •{' '}
-                        <span className="font-mono text-[#002B49]">{rep.equipamentoCodigo}</span>
+                        <span className="font-mono text-[#0E1B3B]">{rep.equipamentoCodigo}</span>
                       </p>
 
                       <p className="text-xs text-slate-600">
@@ -1507,7 +1507,7 @@ export function RastreabilidadeQR() {
                     <div className="flex items-center gap-2">
                       <Button
                         onClick={() => setModalRelatorioDetalhe(rep)}
-                        className="bg-[#002B49] hover:bg-[#001E33] text-white font-bold text-xs h-9 px-4 rounded-lg shadow-sm"
+                        className="bg-[#0E1B3B] hover:bg-[#0A1329] text-white font-bold text-xs h-9 px-4 rounded-lg shadow-sm"
                       >
                         🔍 Ver Detalhes
                       </Button>
@@ -1520,7 +1520,7 @@ export function RastreabilidadeQR() {
                           )
                           if (eq) setModalFichaEquipamentoId(eq.id)
                         }}
-                        className="text-xs font-bold text-[#002B49] border-[#002B49]/30 h-9"
+                        className="text-xs font-bold text-[#0E1B3B] border-[#0E1B3B]/30 h-9"
                       >
                         📜 Ver na Ficha
                       </Button>
@@ -1539,7 +1539,7 @@ export function RastreabilidadeQR() {
       <Dialog open={modalNovoEquipamentoAberto} onOpenChange={setModalNovoEquipamentoAberto}>
         <DialogContent className="max-w-md bg-white p-6">
           <DialogHeader>
-            <DialogTitle className="text-lg font-black uppercase text-[#002B49]">
+            <DialogTitle className="text-lg font-black uppercase text-[#0E1B3B]">
               Cadastrar Novo Equipamento
             </DialogTitle>
           </DialogHeader>
@@ -1639,7 +1639,7 @@ export function RastreabilidadeQR() {
               </Button>
               <Button
                 type="submit"
-                className="bg-[#002B49] hover:bg-[#001E33] text-white font-bold"
+                className="bg-[#0E1B3B] hover:bg-[#0A1329] text-white font-bold"
               >
                 Salvar & Gerar QR Code
               </Button>
@@ -1659,7 +1659,7 @@ export function RastreabilidadeQR() {
           {equipFichaSelecionado && (
             <div className="space-y-5">
               <DialogHeader>
-                <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+                <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
                   Ficha do Equipamento — Rastreabilidade
                 </DialogTitle>
               </DialogHeader>
@@ -1667,7 +1667,7 @@ export function RastreabilidadeQR() {
               {/* Banner com código, tipo, obra e URL de acesso */}
               <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
                 <div>
-                  <span className="font-mono text-2xl font-black text-[#002B49]">
+                  <span className="font-mono text-2xl font-black text-[#0E1B3B]">
                     {equipFichaSelecionado.numeroSerie}
                   </span>
                   <p className="text-xs font-bold text-slate-800">
@@ -1688,7 +1688,7 @@ export function RastreabilidadeQR() {
                     {formatStatusEquipamento(equipFichaSelecionado.status)}
                   </Badge>
                   <span className="text-[11px] text-slate-400 mt-2 block">URL de Acesso:</span>
-                  <span className="font-mono text-[11px] text-[#002B49] font-bold">
+                  <span className="font-mono text-[11px] text-[#0E1B3B] font-bold">
                     app.altgruas.com.br/e/{equipFichaSelecionado.numeroSerie}
                   </span>
                 </div>
@@ -1702,7 +1702,7 @@ export function RastreabilidadeQR() {
                 <Button
                   size="sm"
                   onClick={() => setBoxAddEventoAberto(!boxAddEventoAberto)}
-                  className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white text-xs font-bold h-8"
+                  className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white text-xs font-bold h-8"
                 >
                   + Adicionar Evento
                 </Button>
@@ -1711,7 +1711,7 @@ export function RastreabilidadeQR() {
               {/* Formulário inline para adicionar evento */}
               {boxAddEventoAberto && (
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3">
-                  <p className="text-xs font-bold text-[#002B49] uppercase">
+                  <p className="text-xs font-bold text-[#0E1B3B] uppercase">
                     Novo Registro de Evento na Ficha
                   </p>
                   <div className="grid grid-cols-2 gap-2">
@@ -1769,7 +1769,7 @@ export function RastreabilidadeQR() {
                     <Button
                       size="sm"
                       onClick={handleAdicionarEventoInline}
-                      className="bg-[#002B49] text-white font-bold text-xs h-8"
+                      className="bg-[#0E1B3B] text-white font-bold text-xs h-8"
                     >
                       Salvar na Ficha
                     </Button>
@@ -1798,15 +1798,15 @@ export function RastreabilidadeQR() {
                             isVencido
                               ? 'bg-rose-600 ring-2 ring-rose-400'
                               : isAndamento
-                                ? 'bg-[#EA6A1E] ring-2 ring-[#EA6A1E]/40'
-                                : 'bg-[#002B49] ring-2 ring-[#002B49]/40'
+                                ? 'bg-[#EA7A1E] ring-2 ring-[#EA7A1E]/40'
+                                : 'bg-[#0E1B3B] ring-2 ring-[#0E1B3B]/40'
                           }`}
                         />
 
                         {/* Card do evento */}
                         <div className="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs space-y-1">
                           <div className="flex items-center justify-between">
-                            <span className="font-bold text-[#002B49] uppercase">
+                            <span className="font-bold text-[#0E1B3B] uppercase">
                               {ev.titulo || ev.tipo}
                             </span>
                             <span className="text-[11px] text-slate-500 font-mono font-semibold">
@@ -1838,7 +1838,7 @@ export function RastreabilidadeQR() {
                 <Button
                   variant="outline"
                   onClick={() => window.print()}
-                  className="text-xs font-bold text-[#002B49]"
+                  className="text-xs font-bold text-[#0E1B3B]"
                 >
                   <Printer className="w-3.5 h-3.5 mr-1.5" /> Imprimir Ficha
                 </Button>
@@ -1859,7 +1859,7 @@ export function RastreabilidadeQR() {
           {modalEtiquetaEquipamento && (
             <div className="space-y-4">
               <DialogHeader>
-                <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+                <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
                   Etiqueta de Rastreabilidade
                 </DialogTitle>
               </DialogHeader>
@@ -1872,18 +1872,18 @@ export function RastreabilidadeQR() {
               {/* Card da Etiqueta com design oficial */}
               <div
                 id="etiqueta-preview-box"
-                className="max-w-[280px] mx-auto bg-white border-4 border-[#002B49] rounded-xl overflow-hidden shadow-xl"
+                className="max-w-[280px] mx-auto bg-white border-4 border-[#0E1B3B] rounded-xl overflow-hidden shadow-xl"
               >
                 {/* Faixa Superior Azul Marinho */}
-                <div className="bg-[#002B49] text-white py-2.5 px-3 text-center">
+                <div className="bg-[#0E1B3B] text-white py-2.5 px-3 text-center">
                   <p className="font-black text-xs tracking-wider">▲ ALTGRUAS CONTROL</p>
-                  <p className="text-[9px] text-[#EA6A1E] font-bold uppercase tracking-tight">
+                  <p className="text-[9px] text-[#EA7A1E] font-bold uppercase tracking-tight">
                     Rastreabilidade de Equipamento
                   </p>
                 </div>
 
                 <div className="p-4 space-y-2">
-                  <p className="font-mono text-2xl font-black text-[#002B49] leading-none">
+                  <p className="font-mono text-2xl font-black text-[#0E1B3B] leading-none">
                     {modalEtiquetaEquipamento.numeroSerie}
                   </p>
                   <p className="text-[10px] font-bold text-slate-600 uppercase">
@@ -1896,7 +1896,7 @@ export function RastreabilidadeQR() {
                         modalEtiquetaEquipamento.numeroSerie,
                       )}`}
                       size={140}
-                      fgColor="#002B49"
+                      fgColor="#0E1B3B"
                       bgColor="#FFFFFF"
                     />
                   </div>
@@ -1910,7 +1910,7 @@ export function RastreabilidadeQR() {
                 </div>
 
                 {/* Faixa Inferior Laranja de Segurança */}
-                <div className="bg-[#EA6A1E] text-white py-1.5 px-2 text-[10px] font-black uppercase tracking-wider">
+                <div className="bg-[#EA7A1E] text-white py-1.5 px-2 text-[10px] font-black uppercase tracking-wider">
                   USO OBRIGATÓRIO NR-18 • NÃO REMOVER
                 </div>
               </div>
@@ -1919,14 +1919,14 @@ export function RastreabilidadeQR() {
               <div className="flex items-center justify-center gap-2 pt-2">
                 <Button
                   onClick={() => handleDownloadEtiquetaPNG(modalEtiquetaEquipamento)}
-                  className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
+                  className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-9 px-4 rounded-lg shadow"
                 >
                   <Download className="w-4 h-4 mr-1.5" /> Baixar Etiqueta PNG
                 </Button>
                 <Button
                   variant="outline"
                   onClick={() => window.print()}
-                  className="text-xs font-bold text-[#002B49]"
+                  className="text-xs font-bold text-[#0E1B3B]"
                 >
                   <Printer className="w-4 h-4 mr-1.5" /> Imprimir
                 </Button>
@@ -1942,7 +1942,7 @@ export function RastreabilidadeQR() {
       <Dialog open={modalScannerAberto} onOpenChange={setModalScannerAberto}>
         <DialogContent className="max-w-md bg-white p-6 text-center">
           <DialogHeader>
-            <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+            <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
               Simulador de Leitura QR Code
             </DialogTitle>
           </DialogHeader>
@@ -1953,8 +1953,8 @@ export function RastreabilidadeQR() {
           </p>
 
           {/* Viewfinder animado com laser */}
-          <div className="w-56 h-56 mx-auto my-3 rounded-2xl bg-[#001E33] border-4 border-dashed border-[#002B49] relative overflow-hidden flex items-center justify-center shadow-inner">
-            <div className="w-full h-0.5 bg-[#EA6A1E] shadow-[0_0_12px_#EA6A1E] absolute top-1/4 animate-bounce" />
+          <div className="w-56 h-56 mx-auto my-3 rounded-2xl bg-[#0A1329] border-4 border-dashed border-[#0E1B3B] relative overflow-hidden flex items-center justify-center shadow-inner">
+            <div className="w-full h-0.5 bg-[#EA7A1E] shadow-[0_0_12px_#EA7A1E] absolute top-1/4 animate-bounce" />
             <div className="text-center space-y-1">
               <Camera className="w-8 h-8 text-white/40 mx-auto" />
               <span className="font-mono text-[10px] text-white/60 tracking-wider">
@@ -1983,7 +1983,7 @@ export function RastreabilidadeQR() {
           <DialogFooter className="pt-2">
             <Button
               onClick={handleReconhecerTagScanner}
-              className="w-full bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-10 shadow"
+              className="w-full bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-10 shadow"
             >
               ⚡ Reconhecer Tag & Acessar Ficha
             </Button>
@@ -1997,7 +1997,7 @@ export function RastreabilidadeQR() {
       <Dialog open={modalNovoAgendamentoAberto} onOpenChange={setModalNovoAgendamentoAberto}>
         <DialogContent className="max-w-md bg-white p-6">
           <DialogHeader>
-            <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+            <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
               Novo Agendamento de Serviço
             </DialogTitle>
           </DialogHeader>
@@ -2118,7 +2118,7 @@ export function RastreabilidadeQR() {
               </Button>
               <Button
                 type="submit"
-                className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold"
+                className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold"
               >
                 Salvar Agendamento
               </Button>
@@ -2138,7 +2138,7 @@ export function RastreabilidadeQR() {
           {modalExecucaoAgendamento && (
             <div className="space-y-4">
               <DialogHeader>
-                <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+                <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
                   Execução em Obra & Checklist
                 </DialogTitle>
               </DialogHeader>
@@ -2146,7 +2146,7 @@ export function RastreabilidadeQR() {
               {/* Banner de Check-in e Cronômetro */}
               <div className="bg-orange-50 border border-orange-200 rounded-xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div className="space-y-0.5">
-                  <span className="text-[10px] font-black uppercase text-[#EA6A1E] tracking-wider block">
+                  <span className="text-[10px] font-black uppercase text-[#EA7A1E] tracking-wider block">
                     Check-in Confirmado
                   </span>
                   <p className="font-bold text-slate-900 text-sm">
@@ -2164,7 +2164,7 @@ export function RastreabilidadeQR() {
                   <span className="text-[10px] uppercase font-bold text-slate-500 block">
                     Tempo em Execução
                   </span>
-                  <div className="font-mono text-2xl font-black text-[#EA6A1E] bg-white px-3 py-1 rounded-lg border border-orange-200 inline-block shadow-sm">
+                  <div className="font-mono text-2xl font-black text-[#EA7A1E] bg-white px-3 py-1 rounded-lg border border-orange-200 inline-block shadow-sm">
                     {formatTimer(tempoDecorridoSec)}
                   </div>
                 </div>
@@ -2179,7 +2179,7 @@ export function RastreabilidadeQR() {
                   <button
                     type="button"
                     onClick={handleMarcarTodosChecklist}
-                    className="text-xs font-bold text-[#002B49] hover:underline"
+                    className="text-xs font-bold text-[#0E1B3B] hover:underline"
                   >
                     Marcar todos
                   </button>
@@ -2192,12 +2192,12 @@ export function RastreabilidadeQR() {
                       onClick={() => toggleChecklistItem(item)}
                       className={`flex items-center gap-2.5 p-2 rounded-lg border text-xs font-semibold cursor-pointer transition-colors ${
                         execChecklist[item]
-                          ? 'bg-white border-[#002B49] text-slate-900 shadow-sm'
+                          ? 'bg-white border-[#0E1B3B] text-slate-900 shadow-sm'
                           : 'bg-white border-slate-200 text-slate-500'
                       }`}
                     >
                       {execChecklist[item] ? (
-                        <CheckSquare className="w-4 h-4 text-[#002B49] shrink-0" />
+                        <CheckSquare className="w-4 h-4 text-[#0E1B3B] shrink-0" />
                       ) : (
                         <Square className="w-4 h-4 text-slate-400 shrink-0" />
                       )}
@@ -2215,10 +2215,10 @@ export function RastreabilidadeQR() {
 
                 <div
                   onClick={() => fileInputRef.current?.click()}
-                  className="border-2 border-dashed border-slate-300 rounded-xl p-4 text-center cursor-pointer hover:border-[#002B49] hover:bg-slate-50 transition-colors"
+                  className="border-2 border-dashed border-slate-300 rounded-xl p-4 text-center cursor-pointer hover:border-[#0E1B3B] hover:bg-slate-50 transition-colors"
                 >
-                  <Camera className="w-6 h-6 text-[#002B49] mx-auto mb-1" />
-                  <p className="font-bold text-xs text-[#002B49]">
+                  <Camera className="w-6 h-6 text-[#0E1B3B] mx-auto mb-1" />
+                  <p className="font-bold text-xs text-[#0E1B3B]">
                     + Anexar Foto da Obra (Câmera / Arquivo)
                   </p>
                   <p className="text-[11px] text-slate-500">
@@ -2314,7 +2314,7 @@ export function RastreabilidadeQR() {
                 {canCheckinCheckoutRelatorio && (
                   <Button
                     onClick={handleFazerCheckout}
-                    className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-10 px-5 rounded-lg shadow"
+                    className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-10 px-5 rounded-lg shadow"
                   >
                     🏁 Fazer Check-out & Gerar Relatório
                   </Button>
@@ -2336,7 +2336,7 @@ export function RastreabilidadeQR() {
           {modalRelatorioDetalhe && (
             <div className="space-y-4">
               <DialogHeader>
-                <DialogTitle className="text-base font-black uppercase text-[#002B49]">
+                <DialogTitle className="text-base font-black uppercase text-[#0E1B3B]">
                   Relatório de Atendimento Técnico
                 </DialogTitle>
               </DialogHeader>
@@ -2347,9 +2347,9 @@ export function RastreabilidadeQR() {
                 className="bg-white border border-slate-200 rounded-xl p-6 space-y-4 shadow-sm"
               >
                 {/* Header oficial */}
-                <div className="flex items-start justify-between border-b-2 border-[#002B49] pb-3">
+                <div className="flex items-start justify-between border-b-2 border-[#0E1B3B] pb-3">
                   <div>
-                    <span className="font-black text-lg text-[#002B49] tracking-tight block">
+                    <span className="font-black text-lg text-[#0E1B3B] tracking-tight block">
                       ▲ ALTGRUAS CONTROL
                     </span>
                     <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">
@@ -2372,7 +2372,7 @@ export function RastreabilidadeQR() {
                     <span className="text-[10px] uppercase font-bold text-slate-500 block">
                       Equipamento
                     </span>
-                    <span className="font-mono font-bold text-sm text-[#002B49] block">
+                    <span className="font-mono font-bold text-sm text-[#0E1B3B] block">
                       {modalRelatorioDetalhe.equipamentoCodigo}
                     </span>
                     <span className="text-slate-600 block mt-0.5">
@@ -2415,7 +2415,7 @@ export function RastreabilidadeQR() {
                     <span className="text-[10px] uppercase font-bold text-slate-500 block">
                       Duração
                     </span>
-                    <span className="font-mono font-bold text-[#002B49]">
+                    <span className="font-mono font-bold text-[#0E1B3B]">
                       {modalRelatorioDetalhe.duracao}
                     </span>
                   </div>
@@ -2459,7 +2459,7 @@ export function RastreabilidadeQR() {
                   <h5 className="font-black text-xs uppercase text-slate-800 mb-1">
                     Observações & Ocorrências Registradas
                   </h5>
-                  <div className="bg-amber-50/60 border-l-4 border-[#EA6A1E] p-3 rounded-r-lg text-xs text-slate-800">
+                  <div className="bg-amber-50/60 border-l-4 border-[#EA7A1E] p-3 rounded-r-lg text-xs text-slate-800">
                     {modalRelatorioDetalhe.observacoes}
                   </div>
                 </div>
@@ -2537,7 +2537,7 @@ export function RastreabilidadeQR() {
                             setModalRelatorioDetalhe(relAtualizado)
                             toast.success('Recebimento do serviço assinado com sucesso!')
                           }}
-                          className="mt-1.5 px-2.5 py-1 rounded-lg bg-[#004A99] hover:bg-[#003875] text-white font-bold text-[10px] transition-colors shadow-sm"
+                          className="mt-1.5 px-2.5 py-1 rounded-lg bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-[10px] transition-colors shadow-sm"
                         >
                           Assinar Recebimento
                         </button>
@@ -2580,7 +2580,7 @@ export function RastreabilidadeQR() {
                           setModalRelatorioDetalhe(relAtualizado)
                           toast.success('Validação técnica registrada com sucesso!')
                         }}
-                        className="bg-[#004A99] hover:bg-[#003875] text-white font-bold text-xs shrink-0"
+                        className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs shrink-0"
                       >
                         Validar Relatório
                       </Button>
@@ -2610,7 +2610,7 @@ export function RastreabilidadeQR() {
                       setModalFichaEquipamentoId(eq.id)
                     }
                   }}
-                  className="text-xs font-bold text-[#002B49]"
+                  className="text-xs font-bold text-[#0E1B3B]"
                 >
                   📜 Ver na Ficha
                 </Button>
@@ -2625,7 +2625,7 @@ export function RastreabilidadeQR() {
                   </Button>
                   <Button
                     onClick={() => window.print()}
-                    className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs"
+                    className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs"
                   >
                     <Printer className="w-4 h-4 mr-1.5" /> Baixar / Imprimir Relatório
                   </Button>

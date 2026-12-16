@@ -193,17 +193,17 @@ export const STATUS_SOLICITACAO_ACESSO_MAP: Record<
 > = {
   pendente: {
     label: 'Pendente',
-    cor: '#D97706',
+    cor: '#D96506',
     badgeClass: 'bg-amber-100 text-amber-900 border-amber-300',
   },
   aprovada: {
     label: 'Aprovada / Convite Enviado',
-    cor: '#0284C7',
+    cor: '#264CA3',
     badgeClass: 'bg-blue-100 text-blue-900 border-blue-300',
   },
   convertida: {
     label: 'Convertida em Usuário',
-    cor: '#059669',
+    cor: '#1D3A7E',
     badgeClass: 'bg-emerald-100 text-emerald-900 border-emerald-300',
   },
   recusada: {

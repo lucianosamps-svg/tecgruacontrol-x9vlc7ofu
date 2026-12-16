@@ -85,12 +85,12 @@ export function CardInstalacaoApp() {
       : 'manual'
 
   return (
-    <div className="rounded-3xl border border-[#002B49]/20 bg-gradient-to-br from-[#002B49] via-[#003D7A] to-[#004A99] p-5 sm:p-6 text-white shadow-sm">
+    <div className="rounded-3xl border border-[#0E1B3B]/20 bg-gradient-to-br from-[#0E1B3B] via-[#172E63] to-[#1D3A7C] p-5 sm:p-6 text-white shadow-sm">
       <div className="flex flex-col sm:flex-row sm:items-center gap-4">
         <img
           src="/icones-v36/icon-192.png"
           alt="AltGruas Control"
-          className="w-12 h-12 rounded-xl object-contain shrink-0 bg-[#001E33] border border-white/20 shadow-md"
+          className="w-12 h-12 rounded-xl object-contain shrink-0 bg-[#0A1329] border border-white/20 shadow-md"
         />
 
         <div className="flex-1 min-w-0 space-y-1">
@@ -116,7 +116,7 @@ export function CardInstalacaoApp() {
             <Button
               onClick={instalarAgora}
               disabled={aguardandoResposta}
-              className="bg-[#EA6A1E] hover:bg-[#DD5D12] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md gap-2 w-full sm:w-auto"
+              className="bg-[#EA7A1E] hover:bg-[#DD6D12] text-white font-bold text-xs h-10 px-4 rounded-xl shadow-md gap-2 w-full sm:w-auto"
             >
               <Download className="w-4 h-4" />
               <span>{isIOS ? 'Ver como instalar' : 'Instalar agora'}</span>
@@ -161,7 +161,7 @@ export function CardInstalacaoApp() {
             }`}
           >
             <div className="flex items-center gap-2 font-bold text-white">
-              <Share2 className="w-4 h-4 text-[#FF8C42]" />
+              <Share2 className="w-4 h-4 text-[#FF9742]" />
               <span>iPhone / iPad (Safari)</span>
             </div>
             <ol className="list-decimal list-inside text-white/80 space-y-0.5">
@@ -183,7 +183,7 @@ export function CardInstalacaoApp() {
             }`}
           >
             <div className="flex items-center gap-2 font-bold text-white">
-              <Smartphone className="w-4 h-4 text-[#FF8C42]" />
+              <Smartphone className="w-4 h-4 text-[#FF9742]" />
               <span>Android (Chrome)</span>
             </div>
             <ol className="list-decimal list-inside text-white/80 space-y-0.5">
@@ -202,7 +202,7 @@ export function CardInstalacaoApp() {
 
           <div className="p-3 rounded-2xl bg-white/10 border border-white/10 space-y-1.5">
             <div className="flex items-center gap-2 font-bold text-white">
-              <Monitor className="w-4 h-4 text-[#FF8C42]" />
+              <Monitor className="w-4 h-4 text-[#FF9742]" />
               <span>Computador (Chrome / Edge)</span>
             </div>
             <ol className="list-decimal list-inside text-white/80 space-y-0.5">

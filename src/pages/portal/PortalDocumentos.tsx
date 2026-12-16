@@ -185,7 +185,7 @@ export function PortalDocumentos() {
   if (carregando) {
     return (
       <div className="flex flex-col items-center justify-center p-12 text-slate-500">
-        <Loader2 className="w-8 h-8 animate-spin text-[#004A99] mb-3" />
+        <Loader2 className="w-8 h-8 animate-spin text-[#1D3A7C] mb-3" />
         <p className="text-xs font-bold">Carregando acervo de documentos e contratos...</p>
       </div>
     )
@@ -227,7 +227,7 @@ export function PortalDocumentos() {
             href="https://wa.me/5547999990000"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#004A99] hover:bg-[#003875] text-white text-xs font-bold shadow-md transition-colors"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold shadow-md transition-colors"
           >
             Falar com a Equipe Comercial AltGruas
           </a>
@@ -239,10 +239,10 @@ export function PortalDocumentos() {
   return (
     <div className="space-y-6 animate-fade-in pb-12">
       {/* HEADER DA ÁREA DA CONSTRUTORA */}
-      <div className="bg-[#002B49] rounded-2xl p-5 sm:p-6 text-white shadow-lg border border-[#001D33] flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#0E1B3B] rounded-2xl p-5 sm:p-6 text-white shadow-lg border border-[#0A1329] flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-white text-xs font-bold uppercase tracking-wider border border-white/20">
-            <Building2 className="w-3.5 h-3.5 text-[#EA6A1E]" />
+            <Building2 className="w-3.5 h-3.5 text-[#EA7A1E]" />
             Área da Construtora Cliente
           </div>
           <h2 className="text-xl sm:text-2xl font-black tracking-tight text-white">
@@ -276,15 +276,15 @@ export function PortalDocumentos() {
         <TabsList className="bg-white border border-slate-200 p-1 rounded-xl h-auto flex flex-wrap gap-1 shadow-sm">
           <TabsTrigger
             value="pacotes"
-            className="text-xs font-bold data-[state=active]:bg-[#004A99] data-[state=active]:text-white rounded-lg px-3 py-2"
+            className="text-xs font-bold data-[state=active]:bg-[#1D3A7C] data-[state=active]:text-white rounded-lg px-3 py-2"
           >
-            <Package className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+            <Package className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
             Pacotes de Fechamento de Obra ({meusPacotes.length})
           </TabsTrigger>
 
           <TabsTrigger
             value="contratos"
-            className="text-xs font-bold data-[state=active]:bg-[#004A99] data-[state=active]:text-white rounded-lg px-3 py-2"
+            className="text-xs font-bold data-[state=active]:bg-[#1D3A7C] data-[state=active]:text-white rounded-lg px-3 py-2"
           >
             <FileCheck className="w-3.5 h-3.5 mr-1.5" />
             Meu Contrato & Aditivos ({meusContratos.length})
@@ -292,7 +292,7 @@ export function PortalDocumentos() {
 
           <TabsTrigger
             value="documentos"
-            className="text-xs font-bold data-[state=active]:bg-[#004A99] data-[state=active]:text-white rounded-lg px-3 py-2"
+            className="text-xs font-bold data-[state=active]:bg-[#1D3A7C] data-[state=active]:text-white rounded-lg px-3 py-2"
           >
             <FileText className="w-3.5 h-3.5 mr-1.5" />
             Documentos da AltGruas ({documentosLiberados.length})
@@ -300,7 +300,7 @@ export function PortalDocumentos() {
 
           <TabsTrigger
             value="tecnicos"
-            className="text-xs font-bold data-[state=active]:bg-[#004A99] data-[state=active]:text-white rounded-lg px-3 py-2"
+            className="text-xs font-bold data-[state=active]:bg-[#1D3A7C] data-[state=active]:text-white rounded-lg px-3 py-2"
           >
             <Users className="w-3.5 h-3.5 mr-1.5" />
             Técnicos da Obra ({meusTecnicos.length})
@@ -334,7 +334,7 @@ export function PortalDocumentos() {
                     <div className="flex items-center justify-between gap-2">
                       <Badge
                         variant="outline"
-                        className="font-mono text-xs text-[#002B49] border-[#002B49]/40 bg-blue-50/60 font-bold"
+                        className="font-mono text-xs text-[#0E1B3B] border-[#0E1B3B]/40 bg-blue-50/60 font-bold"
                       >
                         {pacote.codigo}
                       </Badge>
@@ -356,7 +356,7 @@ export function PortalDocumentos() {
                     <div className="bg-slate-50 p-2.5 rounded-lg border border-slate-100 space-y-1 text-[11px]">
                       <div className="flex justify-between">
                         <span className="text-slate-500">Versão:</span>
-                        <span className="font-bold text-[#002B49] font-mono">
+                        <span className="font-bold text-[#0E1B3B] font-mono">
                           v{pacote.versaoPacote}
                         </span>
                       </div>
@@ -377,10 +377,10 @@ export function PortalDocumentos() {
                     <div className="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
                       <Button
                         size="sm"
-                        className="w-full bg-[#002B49] hover:bg-[#072433] text-white font-bold text-xs h-8 shadow-sm"
+                        className="w-full bg-[#0E1B3B] hover:bg-[#0B162F] text-white font-bold text-xs h-8 shadow-sm"
                         onClick={() => handleAcessarPacote(pacote)}
                       >
-                        <Printer className="w-3.5 h-3.5 mr-1.5 text-[#EA6A1E]" />
+                        <Printer className="w-3.5 h-3.5 mr-1.5 text-[#EA7A1E]" />
                         Abrir Dossiê Consolidado (PDF)
                       </Button>
 
@@ -412,7 +412,7 @@ export function PortalDocumentos() {
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-xs font-black text-[#004A99]">
+                      <span className="font-mono text-xs font-black text-[#1D3A7C]">
                         {contrato.numeroContrato}
                       </span>
                       <Badge className="bg-emerald-600 text-white text-[10px] font-black">
@@ -441,7 +441,7 @@ export function PortalDocumentos() {
                           'visualizou',
                         )
                       }
-                      className="h-8 text-xs font-bold text-[#004A99]"
+                      className="h-8 text-xs font-bold text-[#1D3A7C]"
                     >
                       <Eye className="w-3.5 h-3.5 mr-1" /> Visualizar
                     </Button>
@@ -456,7 +456,7 @@ export function PortalDocumentos() {
                           'baixou',
                         )
                       }
-                      className="h-8 text-xs font-bold bg-[#004A99] hover:bg-[#003875] text-white"
+                      className="h-8 text-xs font-bold bg-[#1D3A7C] hover:bg-[#162C5F] text-white"
                     >
                       <Download className="w-3.5 h-3.5 mr-1" /> Baixar PDF
                     </Button>
@@ -500,7 +500,7 @@ export function PortalDocumentos() {
                                 'baixou',
                               )
                             }
-                            className="h-7 text-xs font-bold text-[#004A99]"
+                            className="h-7 text-xs font-bold text-[#1D3A7C]"
                           >
                             <Download className="w-3 h-3 mr-1" /> Baixar
                           </Button>
@@ -544,7 +544,7 @@ export function PortalDocumentos() {
                         {doc.categoria}
                       </Badge>
                       <div className="flex items-center gap-1">
-                        <span className="font-mono text-[10px] text-[#002B49] font-bold">
+                        <span className="font-mono text-[10px] text-[#0E1B3B] font-bold">
                           v{doc.versao || 1}
                         </span>
                         <Badge
@@ -597,7 +597,7 @@ export function PortalDocumentos() {
                           'visualizou',
                         )
                       }
-                      className="w-1/2 h-8 text-xs font-bold text-[#004A99]"
+                      className="w-1/2 h-8 text-xs font-bold text-[#1D3A7C]"
                     >
                       <Eye className="w-3.5 h-3.5 mr-1" /> Ver
                     </Button>
@@ -612,7 +612,7 @@ export function PortalDocumentos() {
                           'baixou',
                         )
                       }
-                      className="w-1/2 h-8 text-xs font-bold bg-[#004A99] hover:bg-[#003875] text-white"
+                      className="w-1/2 h-8 text-xs font-bold bg-[#1D3A7C] hover:bg-[#162C5F] text-white"
                     >
                       <Download className="w-3.5 h-3.5 mr-1" /> Baixar
                     </Button>
@@ -650,7 +650,7 @@ export function PortalDocumentos() {
                     </div>
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-1.5">
-                        <Badge className="bg-[#004A99] text-white text-[10px] font-bold capitalize">
+                        <Badge className="bg-[#1D3A7C] text-white text-[10px] font-bold capitalize">
                           {tec.funcao}
                         </Badge>
                         {!validacao.apto ? (
@@ -715,7 +715,7 @@ export function PortalDocumentos() {
                                     'baixou',
                                   )
                                 }
-                                className="text-[11px] font-bold text-[#004A99] hover:underline shrink-0"
+                                className="text-[11px] font-bold text-[#1D3A7C] hover:underline shrink-0"
                               >
                                 Baixar
                               </button>

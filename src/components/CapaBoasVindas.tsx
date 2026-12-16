@@ -198,9 +198,9 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#002B49] via-[#003875] to-[#001E33] text-white flex flex-col justify-between selection:bg-[#F48024]/30">
+    <div className="min-h-screen bg-gradient-to-b from-[#0E1B3B] via-[#162C5F] to-[#0A1329] text-white flex flex-col justify-between selection:bg-[#F48224]/30">
       {/* Topo / Barra de Identidade */}
-      <header className="border-b border-white/10 bg-[#001E33]/60 backdrop-blur-md px-4 sm:px-8 py-3.5 sticky top-0 z-20">
+      <header className="border-b border-white/10 bg-[#0A1329]/60 backdrop-blur-md px-4 sm:px-8 py-3.5 sticky top-0 z-20">
         <div className="max-w-6xl mx-auto flex items-center justify-between gap-3">
           {/* Logo e Nome (ou Marca do Licenciado Whitelabel) */}
           <div className="flex items-center gap-3">
@@ -229,7 +229,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                   {brandLicenciado?.nome || 'ALTGRUAS'}
                 </span>
                 {!brandLicenciado?.nome && (
-                  <span className="text-[10px] uppercase tracking-wider text-[#F48024] font-bold">
+                  <span className="text-[10px] uppercase tracking-wider text-[#F48224] font-bold">
                     CONTROL
                   </span>
                 )}
@@ -263,7 +263,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
 
             <Button
               onClick={handleAvancar}
-              className="bg-[#F48024] hover:bg-[#E06F16] text-white font-bold text-xs h-9 px-3.5 sm:px-4 rounded-xl shadow-lg gap-1.5 shrink-0"
+              className="bg-[#F48224] hover:bg-[#E07116] text-white font-bold text-xs h-9 px-3.5 sm:px-4 rounded-xl shadow-lg gap-1.5 shrink-0"
             >
               <span>Entrar no Painel</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -276,12 +276,12 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-8 py-8 sm:py-12 space-y-8">
         {/* Banner de Boas-vindas Personalizado */}
         <section className="bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-8 backdrop-blur-md shadow-2xl relative overflow-hidden">
-          <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48024]/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-80 h-80 bg-[#F48224]/10 rounded-full blur-3xl pointer-events-none" />
 
           <div className="relative z-10 space-y-3">
             <div className="flex flex-wrap items-center gap-2 text-xs text-white/70">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 text-white font-semibold">
-                <Calendar className="w-3.5 h-3.5 text-[#F48024]" />
+                <Calendar className="w-3.5 h-3.5 text-[#F48224]" />
                 {dataExtenso}
               </span>
               <span className="text-white/40">•</span>
@@ -293,7 +293,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                 Olá, {nomeUsuario}! 👋
               </h1>
               <div className="flex flex-wrap items-center gap-2 pt-1">
-                <Badge className="bg-[#F48024] text-white hover:bg-[#F48024] border-none font-bold text-xs px-3 py-0.5 uppercase tracking-wide">
+                <Badge className="bg-[#F48224] text-white hover:bg-[#F48224] border-none font-bold text-xs px-3 py-0.5 uppercase tracking-wide">
                   {papelFormatado}
                 </Badge>
                 {vinculoEmpresa && (
@@ -316,7 +316,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
             {canSolicitarCotacao && (
               <div className="mt-3 p-3.5 rounded-2xl bg-white/10 border border-white/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-lg bg-[#F48024] text-white flex items-center justify-center font-bold shrink-0">
+                  <div className="w-7 h-7 rounded-lg bg-[#F48224] text-white flex items-center justify-center font-bold shrink-0">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <span className="text-white/90">
@@ -335,7 +335,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                 ) : (
                   <Link
                     to="/portal/solicitacoes?tipo=orcamento"
-                    className="shrink-0 px-3 py-1.5 rounded-xl bg-[#F48024] hover:bg-[#E06F16] text-white font-bold text-[11px] transition-colors"
+                    className="shrink-0 px-3 py-1.5 rounded-xl bg-[#F48224] hover:bg-[#E07116] text-white font-bold text-[11px] transition-colors"
                   >
                     Solicitar Cotação &rarr;
                   </Link>
@@ -350,7 +350,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                   id="pular-capa"
                   checked={naoMostrarNovamente}
                   onCheckedChange={(checked) => setNaoMostrarNovamente(Boolean(checked))}
-                  className="border-white/40 data-[state=checked]:bg-[#F48024] data-[state=checked]:border-[#F48024]"
+                  className="border-white/40 data-[state=checked]:bg-[#F48224] data-[state=checked]:border-[#F48224]"
                 />
                 <Label
                   htmlFor="pular-capa"
@@ -367,7 +367,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                   type="button"
                   onClick={handleIrParaOrcamento}
                   size="lg"
-                  className="bg-[#F48024] hover:bg-[#E06F16] text-white font-black text-sm h-11 px-6 rounded-2xl shadow-xl gap-2 transition-transform active:scale-95 border-2 border-[#F48024] shrink-0"
+                  className="bg-[#F48224] hover:bg-[#E07116] text-white font-black text-sm h-11 px-6 rounded-2xl shadow-xl gap-2 transition-transform active:scale-95 border-2 border-[#F48224] shrink-0"
                 >
                   <Calculator className="w-4 h-4 text-white" />
                   <span>Solicitar Orçamento</span>
@@ -389,10 +389,10 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
             <div className="pt-2 flex justify-center">
               <a
                 href="#secao-atalhos-capa"
-                className="inline-flex items-center gap-1 text-[11px] font-semibold text-white/60 hover:text-[#F48024] transition-colors py-1 px-3 rounded-full hover:bg-white/5"
+                className="inline-flex items-center gap-1 text-[11px] font-semibold text-white/60 hover:text-[#F48224] transition-colors py-1 px-3 rounded-full hover:bg-white/5"
               >
                 <span>Mais recursos e indicadores abaixo</span>
-                <ArrowRight className="w-3 h-3 rotate-90 text-[#F48024] animate-bounce" />
+                <ArrowRight className="w-3 h-3 rotate-90 text-[#F48224] animate-bounce" />
               </a>
             </div>
           </div>
@@ -406,10 +406,10 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
           {canManageUsers ? (
             <div
               onClick={() => setModalConviteAberto(true)}
-              className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48024] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
+              className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48224] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
             >
               <div className="flex items-center justify-between">
-                <div className="w-10 h-10 rounded-xl bg-[#F48024]/20 text-[#F48024] flex items-center justify-center group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-[#F48224]/20 text-[#F48224] flex items-center justify-center group-hover:scale-105 transition-transform">
                   <UserPlus className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] uppercase font-bold text-white/50 tracking-wider">
@@ -417,24 +417,24 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                 </span>
               </div>
               <div>
-                <h3 className="font-bold text-sm text-white group-hover:text-[#F48024] transition-colors">
+                <h3 className="font-bold text-sm text-white group-hover:text-[#F48224] transition-colors">
                   Convidar / Gerar Convite
                 </h3>
                 <p className="text-xs text-white/70 mt-1">
                   Gere mensagem personalizada com instruções de primeiro acesso e link oficial.
                 </p>
               </div>
-              <span className="text-xs font-bold text-[#F48024] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              <span className="text-xs font-bold text-[#F48224] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                 Abrir convite &rarr;
               </span>
             </div>
           ) : (
             <Link
               to={isLadoCliente ? '/portal/solicitacoes' : '/solicitacoes'}
-              className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48024] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
+              className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48224] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
             >
               <div className="flex items-center justify-between">
-                <div className="w-10 h-10 rounded-xl bg-[#F48024]/20 text-[#F48024] flex items-center justify-center group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-[#F48224]/20 text-[#F48224] flex items-center justify-center group-hover:scale-105 transition-transform">
                   <HardHat className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] uppercase font-bold text-white/50 tracking-wider">
@@ -442,14 +442,14 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
                 </span>
               </div>
               <div>
-                <h3 className="font-bold text-sm text-white group-hover:text-[#F48024] transition-colors">
+                <h3 className="font-bold text-sm text-white group-hover:text-[#F48224] transition-colors">
                   Solicitações & Chamados
                 </h3>
                 <p className="text-xs text-white/70 mt-1">
                   Acompanhe ordens de serviço, manutenções preventivas e corretivas em tempo real.
                 </p>
               </div>
-              <span className="text-xs font-bold text-[#F48024] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              <span className="text-xs font-bold text-[#F48224] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                 Ver chamados &rarr;
               </span>
             </Link>
@@ -458,7 +458,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
           {/* Card Tutorial */}
           <div
             onClick={() => abrirTutorial()}
-            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48024] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
+            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48224] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
           >
             <div className="flex items-center justify-between">
               <div className="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center group-hover:scale-105 transition-transform">
@@ -484,7 +484,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
           {/* Card FAQ */}
           <Link
             to="/ajuda-faq"
-            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48024] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
+            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48224] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
           >
             <div className="flex items-center justify-between">
               <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center group-hover:scale-105 transition-transform">
@@ -510,7 +510,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
           {/* Card Compartilhar */}
           <div
             onClick={handleCompartilhar}
-            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48024] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
+            className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#F48224] hover:bg-white/10 transition-all cursor-pointer group flex flex-col justify-between space-y-3"
           >
             <div className="flex items-center justify-between">
               <div className="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center group-hover:scale-105 transition-transform">
@@ -538,7 +538,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
         <section className="bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-7 space-y-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <TrendingUp className="w-5 h-5 text-[#F48024]" />
+              <TrendingUp className="w-5 h-5 text-[#F48224]" />
               <h2 className="text-base sm:text-lg font-black text-white uppercase tracking-tight">
                 Indicadores de Referência — Construção Civil & Elevação de Cargas
               </h2>
@@ -560,7 +560,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
               <span className="text-[11px] font-bold text-slate-300 uppercase tracking-wider block">
                 Disponibilidade Mecânica Alvo
               </span>
-              <div className="text-2xl font-black text-[#F48024]">≥ 95%</div>
+              <div className="text-2xl font-black text-[#F48224]">≥ 95%</div>
               <p className="text-[11px] text-white/60">
                 Padrão recomendado para gruas fixas e ascensionais em ciclo contínuo de obra.
               </p>
@@ -592,7 +592,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
         {/* Disclaimer NeRo */}
         <div className="rounded-2xl bg-black/20 border border-white/10 p-4 text-xs text-white/70 space-y-1">
           <p className="font-semibold text-white flex items-center gap-1.5">
-            <ShieldCheck className="w-4 h-4 text-[#F48024]" />
+            <ShieldCheck className="w-4 h-4 text-[#F48224]" />
             Apoio à Rastreabilidade e Organização de Controles (NR-18 / NR-35)
           </p>
           <p className="leading-relaxed text-[11px]">
@@ -605,7 +605,7 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
       </main>
 
       {/* Rodapé da Capa: Links Institucionais (Privacidade, Termos, LGPD, Direitos Autorais) */}
-      <footer className="border-t border-white/10 bg-[#001726]/80 px-4 sm:px-8 py-5 mt-6">
+      <footer className="border-t border-white/10 bg-[#080F21]/80 px-4 sm:px-8 py-5 mt-6">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/70">
           <div className="text-center md:text-left">
             <p className="font-bold text-white">© {new Date().getFullYear()} AltGruas Control</p>
@@ -617,28 +617,28 @@ export function CapaBoasVindas({ onContinuar }: CapaBoasVindasProps) {
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
             <Link
               to="/privacidade"
-              className="text-white/80 hover:text-[#F48024] hover:underline transition-colors"
+              className="text-white/80 hover:text-[#F48224] hover:underline transition-colors"
             >
               Privacidade
             </Link>
             <span className="text-white/30">•</span>
             <Link
               to="/termos?modo=leitura"
-              className="text-white/80 hover:text-[#F48024] hover:underline transition-colors"
+              className="text-white/80 hover:text-[#F48224] hover:underline transition-colors"
             >
               Termos de Uso
             </Link>
             <span className="text-white/30">•</span>
             <Link
               to="/lgpd"
-              className="text-white/80 hover:text-[#F48024] hover:underline transition-colors"
+              className="text-white/80 hover:text-[#F48224] hover:underline transition-colors"
             >
               LGPD
             </Link>
             <span className="text-white/30">•</span>
             <Link
               to="/direitos-autorais"
-              className="text-white/80 hover:text-[#F48024] hover:underline transition-colors"
+              className="text-white/80 hover:text-[#F48224] hover:underline transition-colors"
             >
               Direitos Autorais
             </Link>

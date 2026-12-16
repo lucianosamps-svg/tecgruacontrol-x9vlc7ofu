@@ -210,7 +210,7 @@ export default function Relatorios() {
       <div className="print:hidden space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-extrabold text-[#0F4C5C] tracking-tight">
+            <h2 className="text-2xl font-extrabold text-[#142857] tracking-tight">
               Gerador de Relatórios Técnicos
             </h2>
             <p className="text-xs md:text-sm text-slate-500">
@@ -221,7 +221,7 @@ export default function Relatorios() {
           <div className="flex items-center gap-2">
             <Button
               onClick={handleImprimir}
-              className="bg-[#0F4C5C] hover:bg-[#0C3E4B] text-white font-bold text-xs h-9 shadow-md flex items-center gap-1.5"
+              className="bg-[#142857] hover:bg-[#112146] text-white font-bold text-xs h-9 shadow-md flex items-center gap-1.5"
             >
               <Printer className="w-4 h-4" /> Baixar / Imprimir PDF
             </Button>
@@ -230,7 +230,7 @@ export default function Relatorios() {
               variant="outline"
               className="border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-semibold h-9 flex items-center gap-1.5"
             >
-              <Send className="w-3.5 h-3.5 text-[#FF8C42]" /> Enviar ao Cliente
+              <Send className="w-3.5 h-3.5 text-[#FF9742]" /> Enviar ao Cliente
             </Button>
           </div>
         </div>
@@ -309,7 +309,7 @@ export default function Relatorios() {
       {/* SE FROTA VAZIA */}
       {equipamentos.length === 0 ? (
         <div className="bg-white p-12 text-center rounded-2xl border border-slate-200 shadow-sm space-y-3 max-w-xl mx-auto">
-          <div className="w-12 h-12 rounded-full bg-[#004A99]/10 text-[#004A99] flex items-center justify-center mx-auto">
+          <div className="w-12 h-12 rounded-full bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center mx-auto">
             <FileText className="w-6 h-6" />
           </div>
           <h3 className="text-base font-bold text-slate-800">
@@ -324,13 +324,13 @@ export default function Relatorios() {
         /* PRÉ-VISUALIZAÇÃO DO RELATÓRIO FORMATADO (Esta área é impressa perfeitamente em A4) */
         <div className="bg-white border border-slate-300 shadow-xl rounded-2xl p-6 md:p-10 max-w-4xl mx-auto space-y-8 text-slate-900 print:shadow-none print:border-none print:p-0 print:max-w-none">
           {/* CABEÇALHO OFICIAL DO RELATÓRIO */}
-          <div className="border-b-2 border-[#0F4C5C] pb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div className="border-b-2 border-[#142857] pb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-[#0F4C5C] text-white flex items-center justify-center font-black text-xl shadow-md">
-                <ShieldCheck className="w-7 h-7 text-[#FF8C42]" />
+              <div className="w-12 h-12 rounded-xl bg-[#142857] text-white flex items-center justify-center font-black text-xl shadow-md">
+                <ShieldCheck className="w-7 h-7 text-[#FF9742]" />
               </div>
               <div>
-                <h1 className="text-2xl font-black text-[#0F4C5C] tracking-tight">
+                <h1 className="text-2xl font-black text-[#142857] tracking-tight">
                   AltGruas Control
                 </h1>
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
@@ -366,14 +366,14 @@ export default function Relatorios() {
 
           {/* TÍTULO DO RELATÓRIO */}
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center space-y-1">
-            <span className="text-xs uppercase font-extrabold text-[#FF8C42] tracking-wider block">
+            <span className="text-xs uppercase font-extrabold text-[#FF9742] tracking-wider block">
               {tipoRelatorio === 'conformidade_nr'
                 ? 'Relatório Técnico de Controles & Rastreabilidade NR-18 / NR-35'
                 : tipoRelatorio === 'inspecao_servico'
                   ? 'Relatório Técnico de Serviços & Inspeção Periódica'
                   : 'Histórico Consolidado de Intervenções & Manutenções'}
             </span>
-            <h2 className="text-lg md:text-xl font-bold text-[#0F4C5C]">
+            <h2 className="text-lg md:text-xl font-bold text-[#142857]">
               {equipamentoSelecionado?.fabricante} {equipamentoSelecionado?.modelo} — Série{' '}
               {equipamentoSelecionado?.numeroSerie}
             </h2>
@@ -385,7 +385,7 @@ export default function Relatorios() {
 
           {/* DADOS CADASTRAIS DO EQUIPAMENTO E DA OBRA */}
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-[#0F4C5C] uppercase tracking-wider border-b border-slate-200 pb-1">
+            <h3 className="text-sm font-bold text-[#142857] uppercase tracking-wider border-b border-slate-200 pb-1">
               1. Identificação Técnica do Equipamento e Canteiro
             </h3>
 
@@ -446,7 +446,7 @@ export default function Relatorios() {
           {/* CHECKLIST DE CONFORMIDADE NR-18 / NR-35 */}
           <div className="space-y-3">
             <div className="flex items-center justify-between border-b border-slate-200 pb-1">
-              <h3 className="text-sm font-bold text-[#0F4C5C] uppercase tracking-wider">
+              <h3 className="text-sm font-bold text-[#142857] uppercase tracking-wider">
                 2. Checklist de Itens Normativos (NR-18 e NR-35)
               </h3>
               <span className="text-xs font-semibold text-slate-500">
@@ -493,7 +493,7 @@ export default function Relatorios() {
 
           {/* EVENTOS E SERVIÇOS DO PERÍODO */}
           <div className="space-y-3">
-            <h3 className="text-sm font-bold text-[#0F4C5C] uppercase tracking-wider border-b border-slate-200 pb-1">
+            <h3 className="text-sm font-bold text-[#142857] uppercase tracking-wider border-b border-slate-200 pb-1">
               3. Registro Cronológico de Eventos e Manutenções ({eventosPeriodo.length})
             </h3>
 
@@ -515,7 +515,7 @@ export default function Relatorios() {
                           {evt.tipo}
                         </span>
                         {evt.tipoRegistroNeRo && (
-                          <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-[#0F4C5C]/10 text-[#0F4C5C]">
+                          <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-[#142857]/10 text-[#142857]">
                             {evt.tipoRegistroNeRo}
                           </span>
                         )}
@@ -544,7 +544,7 @@ export default function Relatorios() {
 
                     {/* POPs NeRo associados com controle de versão documental */}
                     {evt.popsAssociados && evt.popsAssociados.length > 0 && (
-                      <div className="text-[11px] text-[#0F4C5C] bg-[#0F4C5C]/5 p-2 rounded-lg border border-[#0F4C5C]/15 flex items-start gap-1.5">
+                      <div className="text-[11px] text-[#142857] bg-[#142857]/5 p-2 rounded-lg border border-[#142857]/15 flex items-start gap-1.5">
                         <strong className="shrink-0 font-bold">
                           POPs NeRo associados (vigência/versão):
                         </strong>
@@ -592,7 +592,7 @@ export default function Relatorios() {
           {/* EVIDÊNCIAS FOTOGRÁFICAS COM METADADOS */}
           {fotosPeriodo.length > 0 && (
             <div className="space-y-3">
-              <h3 className="text-sm font-bold text-[#0F4C5C] uppercase tracking-wider border-b border-slate-200 pb-1">
+              <h3 className="text-sm font-bold text-[#142857] uppercase tracking-wider border-b border-slate-200 pb-1">
                 4. Evidências Fotográficas com Prova Digital (Data, Hora & GPS)
               </h3>
 
@@ -606,10 +606,10 @@ export default function Relatorios() {
                     <div className="p-2 space-y-0.5">
                       <p className="font-bold text-slate-800 line-clamp-1">{f.legenda || 'Foto'}</p>
                       <p className="text-slate-500 text-[10px] flex items-center gap-1">
-                        <Clock className="w-3 h-3 text-[#FF8C42]" /> {f.dataHora}
+                        <Clock className="w-3 h-3 text-[#FF9742]" /> {f.dataHora}
                       </p>
                       <p className="text-slate-500 text-[10px] flex items-center gap-1 line-clamp-1">
-                        <MapPin className="w-3 h-3 text-[#FF8C42] shrink-0" /> {f.local}
+                        <MapPin className="w-3 h-3 text-[#FF9742] shrink-0" /> {f.local}
                       </p>
                     </div>
                   </div>
@@ -621,7 +621,7 @@ export default function Relatorios() {
           {/* CADEIA DE ASSINATURA — RELATÓRIOS NR 18/35 (Item 7 do Prompt v2) */}
           <div className="pt-8 border-t-2 border-slate-300 space-y-4">
             <div className="text-center space-y-1">
-              <span className="text-[10px] font-black tracking-widest text-[#F48024] uppercase">
+              <span className="text-[10px] font-black tracking-widest text-[#F48224] uppercase">
                 FLUXO DE ASSINATURA CONFORME ITEM 7
               </span>
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-800">
@@ -636,7 +636,7 @@ export default function Relatorios() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center text-xs pt-4">
               {/* Etapa 1: Técnico AltGruas */}
               <div className="p-3 bg-slate-50 rounded-xl border border-slate-200 space-y-1.5">
-                <Badge className="bg-[#004A99] text-white border-none text-[9px] uppercase px-1.5 py-0">
+                <Badge className="bg-[#1D3A7C] text-white border-none text-[9px] uppercase px-1.5 py-0">
                   1. Execução em Campo
                 </Badge>
                 <div className="w-full border-b border-slate-300 h-6" />

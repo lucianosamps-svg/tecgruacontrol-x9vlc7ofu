@@ -20,18 +20,18 @@ import { APP_VERSION } from '@/config/version'
 
 export default function Privacidade() {
   return (
-    <div className="min-h-screen bg-[#F5F7FA] text-[#1D2A32] font-sans antialiased flex flex-col justify-between selection:bg-[#FF8C42]/20">
+    <div className="min-h-screen bg-[#ABBCE3] text-[#15203A] font-sans antialiased flex flex-col justify-between selection:bg-[#FF9742]/20">
       {/* Topo Institucional */}
-      <header className="sticky top-0 z-30 bg-[#004A99] text-white shadow-md">
+      <header className="sticky top-0 z-30 bg-[#1D3A7C] text-white shadow-md">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#F48024] flex items-center justify-center text-white shadow-md shadow-[#F48024]/30">
+            <div className="w-10 h-10 rounded-xl bg-[#F48224] flex items-center justify-center text-white shadow-md shadow-[#F48224]/30">
               <ShieldCheck className="w-6 h-6 stroke-[2.2]" />
             </div>
             <div>
               <div className="flex items-baseline gap-1.5">
                 <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
-                <span className="text-[10px] uppercase tracking-widest text-[#F48024] font-bold">
+                <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                   Control
                 </span>
               </div>
@@ -59,7 +59,7 @@ export default function Privacidade() {
         <article className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 md:p-10 space-y-7">
           <div className="border-b border-slate-200 pb-5">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#004A99]/10 text-[#004A99] font-bold text-xs">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#1D3A7C]/10 text-[#1D3A7C] font-bold text-xs">
                 <Lock className="w-3.5 h-3.5" />
                 Política de Privacidade Integral
               </span>
@@ -78,7 +78,7 @@ export default function Privacidade() {
           <div className="space-y-6 text-xs sm:text-sm text-slate-700 leading-relaxed">
             {/* Seção 1 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 1. Visão Geral e Compromisso de Privacidade
               </h2>
               <p>
@@ -98,7 +98,7 @@ export default function Privacidade() {
 
             {/* Seção 2 */}
             <section className="space-y-3">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 2. Quais Dados Coletamos
               </h2>
               <p>
@@ -110,7 +110,7 @@ export default function Privacidade() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
                 <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs">
-                    <UserCheck className="w-4 h-4 text-[#004A99]" />
+                    <UserCheck className="w-4 h-4 text-[#1D3A7C]" />
                     <span>Dados de Cadastro de Usuários</span>
                   </div>
                   <p className="text-slate-600 text-[11px] leading-relaxed">
@@ -122,7 +122,7 @@ export default function Privacidade() {
 
                 <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs">
-                    <HardHat className="w-4 h-4 text-[#F48024]" />
+                    <HardHat className="w-4 h-4 text-[#F48224]" />
                     <span>Dados de Equipamentos e Obras</span>
                   </div>
                   <p className="text-slate-600 text-[11px] leading-relaxed">
@@ -134,7 +134,7 @@ export default function Privacidade() {
 
                 <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs">
-                    <Camera className="w-4 h-4 text-[#004A99]" />
+                    <Camera className="w-4 h-4 text-[#1D3A7C]" />
                     <span>Fotos, Data, Hora e Geolocalização</span>
                   </div>
                   <p className="text-slate-600 text-[11px] leading-relaxed">
@@ -146,7 +146,7 @@ export default function Privacidade() {
 
                 <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs">
-                    <FileText className="w-4 h-4 text-[#F48024]" />
+                    <FileText className="w-4 h-4 text-[#F48224]" />
                     <span>Documentos Técnicos e Certificados</span>
                   </div>
                   <p className="text-slate-600 text-[11px] leading-relaxed">
@@ -171,7 +171,7 @@ export default function Privacidade() {
 
             {/* Seção 3 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 3. Finalidades do Tratamento e Bases Legais (LGPD)
               </h2>
               <p>
@@ -206,7 +206,7 @@ export default function Privacidade() {
 
             {/* Seção 4 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 4. Compartilhamento Restrito de Informações
               </h2>
               <p>
@@ -241,7 +241,7 @@ export default function Privacidade() {
 
             {/* Seção 5 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 5. Retenção e Descarte de Dados
               </h2>
               <p>
@@ -262,7 +262,7 @@ export default function Privacidade() {
 
             {/* Seção 6 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 6. Segurança da Informação e Armazenamento Local
               </h2>
               <p>
@@ -289,7 +289,7 @@ export default function Privacidade() {
 
             {/* Seção 7 */}
             <section className="space-y-2">
-              <h2 className="text-base font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
                 7. Direitos do Titular de Dados
               </h2>
               <p>
@@ -303,7 +303,7 @@ export default function Privacidade() {
                 Para exercer qualquer desses direitos, consulte a página específica de{' '}
                 <Link
                   to="/lgpd"
-                  className="text-[#004A99] font-bold underline hover:text-[#F48024]"
+                  className="text-[#1D3A7C] font-bold underline hover:text-[#F48224]"
                 >
                   LGPD & Direitos do Titular
                 </Link>{' '}
@@ -313,7 +313,7 @@ export default function Privacidade() {
 
             {/* Seção 8 */}
             <section className="space-y-2 p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <h2 className="text-sm font-bold text-[#004A99] flex items-center gap-2">
+              <h2 className="text-sm font-bold text-[#1D3A7C] flex items-center gap-2">
                 8. Canal de Contato do Responsável pelo Tratamento (Encarregado / DPO)
               </h2>
               <p className="text-xs text-slate-700 leading-relaxed">
@@ -344,15 +344,15 @@ export default function Privacidade() {
           {/* Links complementares */}
           <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
             <div className="flex items-center gap-3">
-              <Link to="/termos?modo=leitura" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/termos?modo=leitura" className="text-[#1D3A7C] font-bold hover:underline">
                 Termos de Uso
               </Link>
               <span className="text-slate-300">•</span>
-              <Link to="/lgpd" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/lgpd" className="text-[#1D3A7C] font-bold hover:underline">
                 LGPD & Direitos do Titular
               </Link>
               <span className="text-slate-300">•</span>
-              <Link to="/direitos-autorais" className="text-[#004A99] font-bold hover:underline">
+              <Link to="/direitos-autorais" className="text-[#1D3A7C] font-bold hover:underline">
                 Direitos Autorais
               </Link>
             </div>

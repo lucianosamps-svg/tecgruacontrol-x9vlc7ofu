@@ -113,7 +113,7 @@ export function PortalAtendimentos() {
   return (
     <div className="space-y-5">
       <div>
-        <h1 className="text-xl font-bold text-[#002B49]">Relatórios de atendimento</h1>
+        <h1 className="text-xl font-bold text-[#0E1B3B]">Relatórios de atendimento</h1>
         <p className="text-sm text-slate-600 mt-1">
           O comprovante de cada manutenção realizada nos seus equipamentos, com checklist, fotos e
           assinatura de quem recebeu na obra.
@@ -124,7 +124,7 @@ export function PortalAtendimentos() {
         <Card>
           <CardContent className="p-4">
             <p className="text-xs text-slate-500 uppercase font-medium">Atendimentos</p>
-            <p className="text-2xl font-bold text-[#002B49] mt-1">{relatorios.length}</p>
+            <p className="text-2xl font-bold text-[#0E1B3B] mt-1">{relatorios.length}</p>
           </CardContent>
         </Card>
         <Card className={totalNaoConformes > 0 ? 'border-amber-300' : undefined}>
@@ -207,10 +207,10 @@ export function PortalAtendimentos() {
               onClick={() => setSelecionado(rel)}
               className="w-full text-left"
             >
-              <Card className="hover:border-[#F48024] hover:shadow-sm transition-all">
+              <Card className="hover:border-[#F48224] hover:shadow-sm transition-all">
                 <CardContent className="p-4 flex items-start gap-3">
                   <div className="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center shrink-0">
-                    <Wrench className="w-5 h-5 text-[#002B49]" />
+                    <Wrench className="w-5 h-5 text-[#0E1B3B]" />
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-start justify-between gap-2 flex-wrap">
@@ -297,7 +297,7 @@ function DetalheRelatorio({ rel, ag, onVoltar }: DetalheProps) {
           <ChevronLeft className="h-5 w-5" />
         </Button>
         <div className="flex-1">
-          <h1 className="text-lg font-bold text-[#002B49]">{rel.tipoServico}</h1>
+          <h1 className="text-lg font-bold text-[#0E1B3B]">{rel.tipoServico}</h1>
           <p className="text-sm text-slate-600">
             {formatarData(rel.data)} · {rel.obraNome || '—'}
           </p>
@@ -380,7 +380,7 @@ function DetalheRelatorio({ rel, ag, onVoltar }: DetalheProps) {
             </div>
             <div className="text-center">
               <p className="text-xs text-slate-500 uppercase font-medium">Tempo no local</p>
-              <p className="text-2xl font-bold text-[#004A99]">
+              <p className="text-2xl font-bold text-[#1D3A7C]">
                 {rel.duracao || calcularDuracao(rel.checkinHora, rel.checkoutHora)}
               </p>
             </div>
@@ -463,7 +463,7 @@ function DetalheRelatorio({ rel, ag, onVoltar }: DetalheProps) {
         <Card>
           <CardHeader className="pb-3">
             <CardTitle className="text-base flex items-center gap-2">
-              <Camera className="h-4 w-4 text-[#004A99]" />
+              <Camera className="h-4 w-4 text-[#1D3A7C]" />
               Fotos ({rel.qtdFotos || rel.fotos.length})
             </CardTitle>
           </CardHeader>
