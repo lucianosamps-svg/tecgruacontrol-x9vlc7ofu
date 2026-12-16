@@ -183,6 +183,8 @@ export default function Gestores() {
             </h1>
             <p className="text-sm text-slate-500">
               Quem vende o Control em cada UF, quanto cada território gera e quanto é repassado.
+              Painel exclusivo da administração tecgruas — o gestor de canal tem a própria página em
+              "Minha gestão" (aba "Área Comercial").
             </p>
           </div>
           <div className="flex gap-2">

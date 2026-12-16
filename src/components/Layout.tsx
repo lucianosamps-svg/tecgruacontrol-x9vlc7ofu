@@ -249,14 +249,23 @@ export default function Layout({ children }: LayoutProps) {
       path: '/clientes',
       icon: Building2,
     },
-    {
-      // Painel do administrador: um cartão por território e a carteira de cada um.
-      // Nome de matriz próprio para não colidir com 'Área Comercial' do gestor.
-      label: 'Canais e territórios',
-      nomeMatriz: 'Canais e territórios',
-      path: '/gestores',
-      icon: MapPin,
-    },
+    // Pedido do usuário: a aba "Canais e territórios" sai do menu do GESTOR
+    // (perfil 'gestor'). Ela nunca foi funcional para ele — a matriz de permissões
+    // já devolve 'sem_acesso' — então aqui ela é simplesmente omitida, em vez de
+    // aparecer travada. O administrador continua com a aba e a rota /gestores
+    // intactos (o painel é exclusivo do admin).
+    ...(perfilReal !== 'gestor'
+      ? [
+          {
+            // Painel do administrador: um cartão por território e a carteira de cada um.
+            // Nome de matriz próprio para não colidir com 'Área Comercial' do gestor.
+            label: 'Canais e territórios',
+            nomeMatriz: 'Canais e territórios',
+            path: '/gestores',
+            icon: MapPin,
+          },
+        ]
+      : []),
     {
       // Página do gestor: só o território dele. Para o ADMIN, a mesma rota abre
       // em modo "ver como gestor" (seletor + somente-leitura) — então o rótulo
