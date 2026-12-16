@@ -265,14 +265,7 @@ function ModelosEquipamentoRoute({ children }: { children: React.ReactElement })
   return children
 }
 
-// Guard para rota da Matriz POP NeRo (exclusivo para administrador AltGruas)
-//
-// 03/12/2026 — DECISÃO DO SAMPS: o NeRo virou produto vendido separadamente,
-// com ferramenta própria. As telas de POPs NeRo e Matriz POP NeRo não fazem mais
-// parte do produto AltGruas Control. As páginas continuam no repositório (nada
-// foi apagado), mas nenhum perfil — nem o admin — as abre pelo menu. Quem chega
-// pela URL é levado à aba de apresentação do projeto.
-function MatrizPopRoute({ children }: { children: React.ReactElement }) {
+: { children: React.ReactElement }) {
   const { isLadoCliente, hasProfile, loading } = useAuth()
 
   if (loading) return null
@@ -347,7 +340,11 @@ function DocumentosAdminRoute({ children }: { children: React.ReactElement }) {
   return children
 }
 
-: {
+// Construtora pode acessar /portal/solicitacoes; equipe interna autorizada acessa /solicitacoes
+function SolicitacoesRoute({
+  children,
+  tipoPortal = false,
+}: {
   children: React.ReactElement
   tipoPortal?: boolean
 }) {
