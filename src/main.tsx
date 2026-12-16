@@ -2,7 +2,7 @@
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import './main.css'
-import { registerServiceWorker } from './registerSW'
+import { registerServiceWorker, skipWaitingAndReload } from './registerSW'
 import { toast } from 'sonner'
 
 import { iniciarVerificacaoVersao } from './services/appUpdateService'
@@ -11,10 +11,11 @@ import { iniciarVerificacaoVersao } from './services/appUpdateService'
 if (import.meta.env.PROD || window.location.protocol === 'https:') {
   registerServiceWorker({
     onNeedRefresh: () => {
+      // Notificado pelo serviço e exibido pelo banner flutuante universal
       console.log('[PWA] Nova versão disponível para atualização.')
     },
     onOfflineReady: () => {
-      toast.success('TecGrua Control pronto para uso offline!', {
+      toast.success('AltGruas pronto para uso offline!', {
         description: 'Recursos essenciais baixados para acesso em campo.',
       })
     },

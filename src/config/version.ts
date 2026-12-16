@@ -1,4 +1,4 @@
-// Configuração de versão centralizada do TecGrua Control
+// Configuração de versão centralizada do AltGruas Control
 //
 // FONTE ÚNICA DE VERDADE:
 // - src/versao/notas.ts (código TypeScript com histórico e notas em português)
@@ -38,8 +38,8 @@ export const APP_VERSION_INFO: VersaoInfo = versionInfo as VersaoInfo
 
 // Prioriza VERSAO_ATUAL de src/versao/notas.ts para garantir alinhamento perfeito
 export const APP_VERSION = VERSAO_ATUAL || APP_VERSION_INFO.version
-export const APP_BUILD_DATE = APP_VERSION_INFO.buildDate || '07/12/2026'
-export const APP_TITLE = 'TecGrua Control'
+export const APP_BUILD_DATE = APP_VERSION_INFO.buildDate || '10/11/2026'
+export const APP_TITLE = 'AltGruas Control'
 
 const notaAtual = obterNotasVersaoAtual(APP_VERSION)
 export const APP_VERSION_HIGHLIGHTS = notaAtual?.mudancas || APP_VERSION_INFO.highlights || []
