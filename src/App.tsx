@@ -67,6 +67,7 @@ import AdminPainel from '@/pages/AdminPainel'
 import SolicitarAcesso from '@/pages/SolicitarAcesso'
 import Solicitacoes from '@/pages/Solicitacoes'
 import ApresentacaoComercial from '@/pages/ApresentacaoComercial'
+import MeuPerfilTecnico from '@/pages/MeuPerfilTecnico'
 
 import { OnboardingProvider } from '@/context/OnboardingContext'
 import { ShieldCheck, Loader2, RefreshCw } from 'lucide-react'
@@ -790,6 +791,19 @@ const App = () => (
                 <SolicitacoesRoute>
                   <Solicitacoes />
                 </SolicitacoesRoute>
+              }
+            />
+
+            {/* Página do item de menu "Meu Perfil Técnico": antes sem rota —
+                o técnico clicava e caía no 404 ("meu perfil técnico não está
+                aparecendo"). O estado do módulo aplica a regra da matriz
+                (técnico/admin/gestor: funcional; outros: mensagem de acesso). */}
+            <Route
+              path="/meu-perfil-tecnico"
+              element={
+                <InternoRoute modulo="Meu Perfil Técnico">
+                  <MeuPerfilTecnico />
+                </InternoRoute>
               }
             />
 
