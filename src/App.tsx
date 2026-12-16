@@ -65,6 +65,7 @@ import MinhaGestao from '@/pages/MinhaGestao'
 import AdminLogin, { AdminAcessoNegado } from '@/pages/AdminLogin'
 import AdminPainel from '@/pages/AdminPainel'
 import SolicitarAcesso from '@/pages/SolicitarAcesso'
+import Solicitacoes from '@/pages/Solicitacoes'
 import ApresentacaoComercial from '@/pages/ApresentacaoComercial'
 
 import { OnboardingProvider } from '@/context/OnboardingContext'
@@ -778,6 +779,17 @@ const App = () => (
                 <ManageUsersRoute>
                   <Usuarios />
                 </ManageUsersRoute>
+              }
+            />
+            {/* Painel interno de Solicitações (equipe tecgruas). O item do menu,
+                o sino de alertas e a notificação do Layout apontam para cá; o
+                guard troca lado cliente por /portal/solicitacoes. */}
+            <Route
+              path="/solicitacoes"
+              element={
+                <SolicitacoesRoute>
+                  <Solicitacoes />
+                </SolicitacoesRoute>
               }
             />
 

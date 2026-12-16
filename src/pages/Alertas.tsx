@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import {
   Bell,
   AlertTriangle,
@@ -266,7 +266,7 @@ export default function Alertas() {
               variant="outline"
               className="text-xs font-bold border-[#0E1B3B]/30 text-[#0E1B3B] hover:bg-[#0E1B3B]/5 h-9"
             >
-              <a href="/solicitacoes">Ver Solicitações de Serviço &rarr;</a>
+              <Link to="/solicitacoes">Ver Solicitações de Serviço &rarr;</Link>
             </Button>
           )}
         </div>
