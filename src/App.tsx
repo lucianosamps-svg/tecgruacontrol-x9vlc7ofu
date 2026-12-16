@@ -265,34 +265,6 @@ function ModelosEquipamentoRoute({ children }: { children: React.ReactElement })
   return children
 }
 
-: { children: React.ReactElement }) {
-  const { isLadoCliente, hasProfile, loading } = useAuth()
-
-  if (loading) return null
-
-  if (!hasProfile) {
-    return <TelaSemPerfil />
-  }
-
-  if (isLadoCliente) {
-    return <Navigate to="/projeto-nero" replace />
-  }
-
-  return <Navigate to="/projeto-nero" replace />
-}
-
-: { children: React.ReactElement }) {
-  const { hasProfile, loading } = useAuth()
-
-  if (loading) return null
-
-  if (!hasProfile) {
-    return <TelaSemPerfil />
-  }
-
-  return <Navigate to="/projeto-nero" replace />
-}
-
 // Guard da CONTRATAÇÃO de licença (/checkout-whitelabel).
 // É uma rota do lado cliente: quem contrata é a construtora/locadora.
 // Antes a rota estava sem guard nenhum e o cliente era expulso dela pelo
@@ -325,17 +297,6 @@ function DocumentosAdminRoute({ children }: { children: React.ReactElement }) {
   if (isLadoCliente) return <Navigate to="/portal" replace />
   if (!canAcessarDocumentosContratos) {
     return <AcessoNegado moduloNome="Documentos e Contratos" />
-  }
-  return children
-}
-
-: { children: React.ReactElement }) {
-  const { canAcessarMeuPerfilTecnico, isLadoCliente, hasProfile, loading } = useAuth()
-  if (loading) return null
-  if (!hasProfile) return <TelaSemPerfil />
-  if (isLadoCliente) return <Navigate to="/portal" replace />
-  if (!canAcessarMeuPerfilTecnico) {
-    return <AcessoNegado moduloNome="Meu Perfil Técnico" />
   }
   return children
 }
@@ -558,12 +519,10 @@ const App = () => (
 
           {/* Rota pública da ferramenta nativa de orçamento (sem login obrigatório, gerador de leads) */}
 
-
           {/* Rota pública de leitura de tag QR afixada na máquina: https://app.altgruas.com.br/e/:codigo */}
           <Route path="/e/:codigo" element={<EquipamentoTagPublica />} />
 
           {/* Rota da Apresentação Comercial: fora da sidebar/menu do app, acesso direto por link, restrito ao Admin */}
-
 
           {/* Rotas protegidas dentro do Layout */}
           <Route element={<ProtectedLayout />}>
@@ -774,9 +733,6 @@ const App = () => (
 
             {/* Rotas antigas do NeRo: mantidas para não quebrar link salvo, mas
                 trancadas. Qualquer perfil cai na apresentação do projeto. */}
-
-
-
 
             <Route path="/ajuda-faq" element={<AjudaFaq />} />
             <Route path="/suporte" element={<Suporte />} />
