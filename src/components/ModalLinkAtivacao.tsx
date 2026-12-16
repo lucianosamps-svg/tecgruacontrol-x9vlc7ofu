@@ -42,7 +42,7 @@ export function ModalLinkAtivacao({
 
   const getPapelBadge = (papel: PapelUsuario) => {
     switch (papel) {
-      // 3 AltGruas
+      // 3 tecgruas
       case 'admin':
         return (
           <Badge className="bg-purple-100 text-purple-800 border-purple-200 font-bold text-[11px] gap-1">
@@ -62,7 +62,7 @@ export function ModalLinkAtivacao({
             <Shield className="w-3 h-3 text-cyan-600" /> Técnico de diagnóstico e avaliação de risco
           </Badge>
         )
-      // 2 Gestor (AltGruas, legado de papel)
+      // 2 Gestor (tecgruas, legado de papel)
       case 'gestor':
         return (
           <Badge className="bg-sky-100 text-sky-800 border-sky-200 font-bold text-[11px] gap-1">
@@ -169,7 +169,7 @@ export function ModalLinkAtivacao({
                 </Button>
               </div>
               <p className="text-[11px] text-slate-500">
-                O usuário pode clicar neste link direto para confirmar o e-mail e acessar o AltGruas
+                O usuário pode clicar neste link direto para confirmar o e-mail e acessar o tecgruas
                 Control sem depender da fila de entrega do e-mail.
               </p>
             </div>

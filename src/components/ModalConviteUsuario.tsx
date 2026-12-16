@@ -22,7 +22,7 @@ import {
 } from 'lucide-react'
 import { PerfilUsuario, PapelUsuario, Construtora } from '@/types/prontuario'
 import { APP_PUBLIC_URL } from '@/components/CompartilharAppCard'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { QRCodeSVG } from '@/components/QRCodeSVG'
 import { confirmarUsuarioPeloAdmin } from '@/services/adminUsersService'
 import { Button } from '@/components/ui/button'
@@ -65,7 +65,7 @@ export interface ModalConviteUsuarioProps {
 export function formatarPapelParaConvite(papel?: PapelUsuario | null): string {
   if (!papel) return 'Sem perfil definido'
   switch (papel) {
-    // Perfis AltGruas
+    // Perfis tecgruas
     case 'admin':
       return 'Administrador'
     case 'gestor':
@@ -111,8 +111,8 @@ export function ModalConviteUsuario({
   const [copiadoAtivacao, setCopiadoAtivacao] = useState(false)
   const [confirmando, setConfirmando] = useState(false)
   const [telefoneDestino, setTelefoneDestino] = useState('')
-  const [contatoSuporte, setContatoSuporte] = useState(CONTATO_FIXO_ALTGRUAS.email)
-  const [telefoneSuporte, setTelefoneSuporte] = useState(CONTATO_FIXO_ALTGRUAS.telefoneFormatado)
+  const [contatoSuporte, setContatoSuporte] = useState(CONTATO_FIXO_TECGRUAS.email)
+  const [telefoneSuporte, setTelefoneSuporte] = useState(CONTATO_FIXO_TECGRUAS.telefoneFormatado)
 
   const printableId = useId()
 
@@ -120,8 +120,8 @@ export function ModalConviteUsuario({
   React.useEffect(() => {
     if (usuario) {
       // Se o modal for aberto para o usuário, garante dados de suporte oficiais caso estejam vazios
-      if (!contatoSuporte) setContatoSuporte(CONTATO_FIXO_ALTGRUAS.email)
-      if (!telefoneSuporte) setTelefoneSuporte(CONTATO_FIXO_ALTGRUAS.telefoneFormatado)
+      if (!contatoSuporte) setContatoSuporte(CONTATO_FIXO_TECGRUAS.email)
+      if (!telefoneSuporte) setTelefoneSuporte(CONTATO_FIXO_TECGRUAS.telefoneFormatado)
 
       // Se tiver telefone na construtora vinculada ou no perfil, usa como ponto de partida
       let tel = usuario.telefone || ''
@@ -150,7 +150,7 @@ export function ModalConviteUsuario({
   // Gera o texto personalizado completo do convite
   const gerarTextoConvite = (): string => {
     const saudacao = `Olá, ${usuario.nome}!`
-    const introConvite = `Você foi convidado(a) para acessar o *AltGruas Control* como *${papelFormatado}*${
+    const introConvite = `Você foi convidado(a) para acessar o *tecgruas control* como *${papelFormatado}*${
       nomeConstrutora ? ` vinculado(a) à *${nomeConstrutora}*` : ''
     }.`
     const descricaoOficial = `Gestão de frota, gruas e elevadores de cremalheira. Rastreabilidade, controles, compliance, diagnóstico de risco e implantação de POPs (apoio à rastreabilidade e organização de controles conforme NR-18/NR-35).`
@@ -169,11 +169,11 @@ export function ModalConviteUsuario({
     // Passo 2
     if (precisaConfirmacao && !linkAtivacaoDisponivel) {
       passos.push(
-        `2️⃣ *Entre com sua conta:*\n   E-mail: *${usuario.email}*\n   Senha padrão inicial: *123456*\n   ⚠️ Seu e-mail precisa de confirmação: verifique a mensagem enviada pelo AltGruas Control na sua caixa de entrada antes ou durante o primeiro login (ou solicite ativação direta ao gestor da AltGruas).`,
+        `2️⃣ *Entre com sua conta:*\n   E-mail: *${usuario.email}*\n   Senha padrão inicial: *123456*\n   ⚠️ Seu e-mail precisa de confirmação: verifique a mensagem enviada pelo tecgruas control na sua caixa de entrada antes ou durante o primeiro login (ou solicite ativação direta ao gestor da tecgruas).`,
       )
     } else {
       passos.push(
-        `2️⃣ *Entre com sua conta:*\n   E-mail: *${usuario.email}*\n   Senha padrão inicial: *123456* (ou a senha combinada com a equipe AltGruas).`,
+        `2️⃣ *Entre com sua conta:*\n   E-mail: *${usuario.email}*\n   Senha padrão inicial: *123456* (ou a senha combinada com a equipe tecgruas).`,
       )
     }
 
@@ -187,10 +187,10 @@ export function ModalConviteUsuario({
       `4️⃣ *Instale no seu dispositivo (PWA):*\n   • No celular Android (Chrome): abra o link, toque no menu ⋮ e selecione "Instalar aplicativo".\n   • No iPhone (Safari): toque no botão Compartilhar ⎋ e selecione "Adicionar à Tela de Início".\n   • No computador (Chrome/Edge): clique no ícone de instalação na barra de endereço.`,
     )
 
-    const rodapeSuporte = `Dúvidas ou suporte AltGruas:\n📧 ${contatoSuporte}${telefoneSuporte ? ` | 📞 ${telefoneSuporte}` : ''}`
+    const rodapeSuporte = `Dúvidas ou suporte tecgruas:\n📧 ${contatoSuporte}${telefoneSuporte ? ` | 📞 ${telefoneSuporte}` : ''}`
 
     return [
-      `🏗️ *ALTGRUAS CONTROL — CONVITE DE ACESSO*`,
+      `🏗️ *TECGRUAS CONTROL — CONVITE DE ACESSO*`,
       saudacao,
       introConvite,
       `\n📌 *Sobre a plataforma:*`,
@@ -258,8 +258,8 @@ export function ModalConviteUsuario({
       const ddiNumero = numerosApenas.startsWith('55') ? numerosApenas : `55${numerosApenas}`
       url = `https://wa.me/${ddiNumero}?text=${textoCodificado}`
     } else {
-      // Fallback padrão para o canal oficial de atendimento/plantão AltGruas (5547996755038)
-      url = `https://wa.me/${CONTATO_FIXO_ALTGRUAS.whatsappRaw}?text=${textoCodificado}`
+      // Fallback padrão para o canal oficial de atendimento/plantão tecgruas (5547996755038)
+      url = `https://wa.me/${CONTATO_FIXO_TECGRUAS.whatsappRaw}?text=${textoCodificado}`
     }
     window.open(url, '_blank', 'noopener,noreferrer')
   }
@@ -282,7 +282,7 @@ export function ModalConviteUsuario({
       <html lang="pt-BR">
       <head>
         <meta charset="UTF-8">
-        <title>Convite AltGruas Control — ${usuario.nome}</title>
+        <title>Convite tecgruas control — ${usuario.nome}</title>
         <style>
           * { box-sizing: border-box; margin: 0; padding: 0; }
           body {
@@ -403,14 +403,14 @@ export function ModalConviteUsuario({
         <div class="card">
           <div class="header">
             <div>
-              <h1>AltGruas <span>Control</span></h1>
+              <h1>tecgruas <span>Control</span></h1>
               <p>Gestão de Frota, Gruas e Elevadores de Cremalheira</p>
             </div>
             <div class="badge">Convite Oficial</div>
           </div>
           <div class="content">
             <div class="saudacao">Olá, ${usuario.nome}!</div>
-            <p>Você foi convidado(a) para acessar o <strong>AltGruas Control</strong> com credenciais autorizadas pela AltGruas.</p>
+            <p>Você foi convidado(a) para acessar o <strong>tecgruas control</strong> com credenciais autorizadas pela tecgruas.</p>
 
             <div class="cargo-box">
               <div>
@@ -446,7 +446,7 @@ export function ModalConviteUsuario({
               </div>
               <div class="passo">
                 <span class="passo-num">2. Entre com suas Credenciais:</span><br>
-                Informe o e-mail <strong>${usuario.email}</strong> e a senha inicial <strong>123456</strong> (senha padrão AltGruas).
+                Informe o e-mail <strong>${usuario.email}</strong> e a senha inicial <strong>123456</strong> (senha padrão tecgruas).
                 ${
                   precisaConfirmacao
                     ? '<br><span style="color: #B45609; font-size: 11px;">⚠️ E-mail com confirmação pendente: utilize o link de ativação ou confirme sua caixa de entrada.</span>'
@@ -468,19 +468,19 @@ export function ModalConviteUsuario({
             <div class="qr-section">
               <div>
                 <div style="font-weight: 700; color: #166534; font-size: 13px;">Acesse direto pelo Celular</div>
-                <p style="font-size: 11px; color: #166534; margin-top: 2px;">Aponte a câmera para o QR Code ao lado para abrir o AltGruas Control instantaneamente.</p>
+                <p style="font-size: 11px; color: #166534; margin-top: 2px;">Aponte a câmera para o QR Code ao lado para abrir o tecgruas control instantaneamente.</p>
               </div>
               <div>${cardPrint.querySelector('#convite-qr-svg-wrapper')?.innerHTML || ''}</div>
             </div>
           </div>
 
           <div class="disclaimer">
-            <strong>Nota NeRo / Responsabilidade Técnica:</strong> O AltGruas Control é ferramenta de apoio à rastreabilidade e organização de controles operacionais e de manutenção conforme NR-18 e NR-35. O app não aprova operações nem substitui inspeções e laudos emitidos por profissionais legalmente habilitados.
+            <strong>Nota NeRo / Responsabilidade Técnica:</strong> O tecgruas control é ferramenta de apoio à rastreabilidade e organização de controles operacionais e de manutenção conforme NR-18 e NR-35. O app não aprova operações nem substitui inspeções e laudos emitidos por profissionais legalmente habilitados.
           </div>
 
           <div class="suporte">
             <div>Dúvidas: <strong>${contatoSuporte}</strong></div>
-            <div>${telefoneSuporte ? `Suporte AltGruas: <strong>${telefoneSuporte}</strong>` : ''}</div>
+            <div>${telefoneSuporte ? `Suporte tecgruas: <strong>${telefoneSuporte}</strong>` : ''}</div>
           </div>
         </div>
         <script>
@@ -525,7 +525,7 @@ export function ModalConviteUsuario({
 
   const getPapelBadge = (p: PapelUsuario) => {
     switch (p) {
-      // 3 AltGruas
+      // 3 tecgruas
       case 'admin':
         return (
           <Badge className="bg-purple-100 text-purple-800 border-purple-200 font-bold text-[11px] gap-1">
@@ -545,7 +545,7 @@ export function ModalConviteUsuario({
             <Layers className="w-3 h-3 text-cyan-600" /> Técnico de diagnóstico e avaliação de risco
           </Badge>
         )
-      // 2 Gestor (AltGruas, legado de papel)
+      // 2 Gestor (tecgruas, legado de papel)
       case 'gestor':
         return (
           <Badge className="bg-sky-100 text-sky-800 border-sky-200 font-bold text-[11px] gap-1">
@@ -611,7 +611,7 @@ export function ModalConviteUsuario({
                 <span className="text-xs text-white/70">Produção Oficial</span>
               </div>
               <DialogTitle className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center gap-2">
-                AltGruas <span className="text-[#EA7A1E] font-bold">Control</span>
+                tecgruas <span className="text-[#EA7A1E] font-bold">Control</span>
               </DialogTitle>
               <DialogDescription className="text-xs text-white/80 max-w-xl">
                 Gere e compartilhe as credenciais e o passo a passo com o destinatário por WhatsApp,
@@ -732,12 +732,12 @@ export function ModalConviteUsuario({
             </div>
           )}
 
-          {/* CARD VISUAL PRINCIPAL DO CONVITE (ESTILO ALTGRUAS CONTROL) */}
+          {/* CARD VISUAL PRINCIPAL DO CONVITE (ESTILO TECGRUAS CONTROL) */}
           <div
             id={`convite-print-area-${printableId}`}
             className="bg-white rounded-2xl border-2 border-slate-200 overflow-hidden shadow-sm"
           >
-            {/* Faixa superior do card com identidade visual AltGruas */}
+            {/* Faixa superior do card com identidade visual tecgruas */}
             <div className="bg-gradient-to-r from-[#0E1B3B] to-[#0B162F] p-4 text-white flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-[#EA7A1E] text-white flex items-center justify-center font-bold shrink-0 shadow-sm">
@@ -745,7 +745,7 @@ export function ModalConviteUsuario({
                 </div>
                 <div>
                   <h3 className="font-extrabold text-sm sm:text-base tracking-tight text-white flex items-center gap-1.5">
-                    AltGruas <span className="text-[#EA7A1E]">Control</span>
+                    tecgruas <span className="text-[#EA7A1E]">Control</span>
                   </h3>
                   <p className="text-[11px] text-cyan-100">
                     Gestão de Frota, Gruas & Elevadores de Cremalheira
@@ -769,7 +769,7 @@ export function ModalConviteUsuario({
                     Olá, {usuario.nome}!
                   </div>
                   <p className="text-xs text-slate-600 mt-0.5">
-                    Você foi convidado(a) para acessar o <strong>AltGruas Control</strong> com a
+                    Você foi convidado(a) para acessar o <strong>tecgruas control</strong> com a
                     conta{' '}
                     <span className="font-mono font-semibold text-slate-800">{usuario.email}</span>.
                   </p>
@@ -788,7 +788,7 @@ export function ModalConviteUsuario({
               {/* Apresentação oficial e NeRo */}
               <div className="p-3 bg-cyan-50/70 rounded-xl border border-cyan-200/80 text-cyan-950 space-y-1">
                 <span className="text-[11px] font-bold text-[#0E1B3B] uppercase tracking-wider block">
-                  Sobre o AltGruas Control:
+                  Sobre o tecgruas control:
                 </span>
                 <p className="text-xs leading-relaxed text-slate-700">
                   Gestão de frota, gruas e elevadores de cremalheira. Rastreabilidade, controles,
@@ -859,13 +859,13 @@ export function ModalConviteUsuario({
                         <strong className="font-mono text-slate-900 bg-amber-100 px-1 py-0.5 rounded">
                           123456
                         </strong>{' '}
-                        (ou a senha definida pela equipe AltGruas).
+                        (ou a senha definida pela equipe tecgruas).
                       </p>
                       {precisaConfirmacao && (
                         <div className="p-2 bg-amber-100/70 border border-amber-200 rounded-lg text-[11px] text-amber-900 font-medium">
                           ⚠️ <strong>Importante:</strong> Seu e-mail precisa de confirmação antes ou
                           durante o primeiro login. Se a mensagem não estiver na caixa de entrada,
-                          solicite confirmação direta à administração da AltGruas.
+                          solicite confirmação direta à administração da tecgruas.
                         </div>
                       )}
                     </div>
@@ -881,7 +881,7 @@ export function ModalConviteUsuario({
                         Leia e aceite os Termos de Uso & Confidencialidade
                       </span>
                       <p className="text-[11px] text-slate-600">
-                        O AltGruas Control exige o aceite formal das diretrizes de segurança e
+                        O tecgruas control exige o aceite formal das diretrizes de segurança e
                         confidencialidade. O acesso às fichas e ordens de serviço é liberado
                         automaticamente após o aceite.
                       </p>
@@ -931,7 +931,7 @@ export function ModalConviteUsuario({
                     </Badge>
                   </div>
                   <p className="text-[11px] text-slate-600 max-w-sm">
-                    Aponte a câmera do celular para este código para abrir o AltGruas Control
+                    Aponte a câmera do celular para este código para abrir o tecgruas control
                     diretamente na obra ou escritório.
                   </p>
                   <p className="font-mono text-[10px] text-slate-500 pt-0.5">
@@ -953,12 +953,12 @@ export function ModalConviteUsuario({
                 </div>
               </div>
 
-              {/* Suporte da AltGruas editável */}
+              {/* Suporte da tecgruas editável */}
               <div className="p-3 bg-slate-100/80 rounded-xl border border-slate-200 text-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <Info className="w-4 h-4 text-[#0E1B3B] shrink-0" />
                   <span className="text-[11px] font-bold text-slate-800">
-                    Suporte & Contato AltGruas:
+                    Suporte & Contato tecgruas:
                   </span>
                 </div>
                 <div className="flex items-center gap-3 text-[11px] text-slate-700 font-medium">
@@ -1002,14 +1002,14 @@ export function ModalConviteUsuario({
 
               <div>
                 <Label className="text-[11px] font-semibold text-slate-700">
-                  E-mail de Suporte da AltGruas
+                  E-mail de Suporte da tecgruas
                 </Label>
                 <div className="relative mt-1">
                   <Mail className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
                   <Input
                     value={contatoSuporte}
                     onChange={(e) => setContatoSuporte(e.target.value)}
-                    placeholder="suporte@altgruas.com.br"
+                    placeholder="suporte@tecgruas.com.br"
                     className="pl-8 text-xs h-8"
                   />
                 </div>

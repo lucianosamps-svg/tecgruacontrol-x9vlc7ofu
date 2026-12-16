@@ -18,7 +18,7 @@ export function formatarTipoProprietario(tipo?: string | null): string {
       return 'Locadora'
     case 'prestadora':
       return 'Prestadora de Serviço'
-    case 'altgruas':
+    case 'tecgruas':
     default:
       return '—'
   }
@@ -32,8 +32,8 @@ export function BadgeProprietarioEquipamento({
 }: BadgeProprietarioEquipamentoProps) {
   const tipoNorm = tipo || null
 
-  // Se for registro antigo marcado como altgruas ou nulo, exibir "—" conforme diretriz
-  if (!tipoNorm || tipoNorm === 'altgruas') {
+  // Se for registro antigo marcado como tecgruas ou nulo, exibir "—" conforme diretriz
+  if (!tipoNorm || tipoNorm === 'tecgruas') {
     const tamanhoClasses =
       tamanho === 'sm'
         ? 'text-[10px] px-2 py-0.5 gap-1'

@@ -121,7 +121,7 @@ export function ModalNovoClienteEmpresa({
             {getTituloPorTipo()}
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
-            Cadastre uma nova empresa parceira no ecossistema do AltGruas Control.
+            Cadastre uma nova empresa parceira no ecossistema do tecgruas control.
           </DialogDescription>
         </DialogHeader>
 

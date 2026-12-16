@@ -6,8 +6,8 @@ import {
   normalizarFotos,
 } from '@/types/rastreabilidade'
 
-const STORAGE_AGENDA_KEY = 'altgruas_offline_agenda_v1'
-const STORAGE_RELATORIOS_KEY = 'altgruas_offline_relatorios_v1'
+const STORAGE_AGENDA_KEY = 'tecgruas_offline_agenda_v1'
+const STORAGE_RELATORIOS_KEY = 'tecgruas_offline_relatorios_v1'
 
 // ============================================
 // AGENDAMENTOS

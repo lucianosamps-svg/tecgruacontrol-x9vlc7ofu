@@ -337,7 +337,7 @@ export default function Clientes() {
               </h1>
             </div>
             <p className="text-xs text-slate-600 mt-1">
-              Construtoras e canteiros vinculados aos seus atendimentos e agenda técnica AltGruas.
+              Construtoras e canteiros vinculados aos seus atendimentos e agenda técnica tecgruas.
             </p>
           </div>
 
@@ -381,7 +381,7 @@ export default function Clientes() {
             <p className="text-xs text-slate-500 max-w-md mx-auto">
               {busca
                 ? 'Tente pesquisar por outro termo ou limpe o campo de busca.'
-                : 'Quando a gestão AltGruas agendar atendimentos ou vincular você a um canteiro de obras, a construtora, o endereço e os equipamentos aparecerão aqui automaticamente.'}
+                : 'Quando a gestão tecgruas agendar atendimentos ou vincular você a um canteiro de obras, a construtora, o endereço e os equipamentos aparecerão aqui automaticamente.'}
             </p>
           </div>
         ) : (
@@ -511,7 +511,7 @@ export default function Clientes() {
           </div>
           <p className="text-xs text-slate-600 mt-1">
             Módulo dedicado de empresas clientes: Construtoras, Locadoras e Prestadoras de serviço
-            vinculadas à operação AltGruas.
+            vinculadas à operação tecgruas.
           </p>
         </div>
       </div>

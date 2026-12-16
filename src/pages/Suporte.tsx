@@ -22,7 +22,7 @@ import {
 } from 'lucide-react'
 
 /**
- * Suporte — AltGruas Control.
+ * Suporte — tecgruas control.
  *
  * Pedido do Samps (22/11): uma aba em todos os apps onde o usuário descreve o
  * que deu errado, sugere uma melhoria ou relata qualquer coisa relevante para
@@ -247,7 +247,7 @@ export default function Suporte() {
               Como podemos ajudar?
             </h1>
             <p className="text-xs md:text-sm text-white/90 mt-1.5 leading-relaxed max-w-lg">
-              Este é o canal direto com a equipe do <strong>AltGruas Control</strong>. Use para{' '}
+              Este é o canal direto com a equipe do <strong>tecgruas control</strong>. Use para{' '}
               <strong>tirar dúvidas</strong> de uso, <strong>reportar um problema</strong> (erro,
               tela travada, equipamento ou dado errado) ou <strong>enviar uma sugestão</strong> do
               que falta no dia a dia da operação. A gente lê tudo.

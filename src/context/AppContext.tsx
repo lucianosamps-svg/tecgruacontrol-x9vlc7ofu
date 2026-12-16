@@ -178,7 +178,7 @@ interface AppContextType {
   }[]
 }
 
-const STORAGE_KEY_PREFIX = 'altgruas_session_'
+const STORAGE_KEY_PREFIX = 'tecgruas_session_'
 
 const AppContext = createContext<AppContextType | null>(null)
 
@@ -198,7 +198,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [carregando, setCarregando] = useState<boolean>(true)
 
   // Escopo de acesso (vazamento corrigido): representante_legal só vê a própria
-  // construtora. Papéis internos AltGruas continuam vendo tudo.
+  // construtora. Papéis internos tecgruas continuam vendo tudo.
   // Usa o perfil REAL do usuário (perfilReal, não o efetivo do seletor), para
   // que a simulação de perfis do admin continue vendo tudo.
   const { profile, perfilReal, user, isGestorParceiroReal } = useAuth()

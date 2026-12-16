@@ -15,7 +15,7 @@ if (import.meta.env.PROD || window.location.protocol === 'https:') {
       console.log('[PWA] Nova versão disponível para atualização.')
     },
     onOfflineReady: () => {
-      toast.success('AltGruas pronto para uso offline!', {
+      toast.success('tecgruas pronto para uso offline!', {
         description: 'Recursos essenciais baixados para acesso em campo.',
       })
     },

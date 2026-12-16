@@ -21,7 +21,7 @@ import {
 import { Button } from '@/components/ui/button'
 import { useToast } from '@/hooks/use-toast'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { APP_VERSION } from '@/config/version'
 
 const CNPJ_TITULAR = '26.639.736/0001-06'
@@ -64,7 +64,7 @@ export default function DireitosAutorais() {
               </div>
               <div>
                 <div className="flex items-baseline gap-1.5">
-                  <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
+                  <span className="font-extrabold text-lg text-white leading-none">tecgruas</span>
                   <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                     Control
                   </span>
@@ -134,7 +134,7 @@ export default function DireitosAutorais() {
                 Esta página estabelece a titularidade e as condições de uso dos aplicativos e
                 sistemas web desenvolvidos para a {RAZAO_SOCIAL}, reunindo, em um único documento,
                 as informações legais que regem o acesso e a utilização das ferramentas
-                disponibilizadas pela empresa — incluindo o <strong>AltGruas Control</strong>,
+                disponibilizadas pela empresa — incluindo o <strong>tecgruas control</strong>,
                 plataforma de apoio à rastreabilidade e organização de controles de frota, gruas e
                 elevadores de cremalheira conforme NR-18/NR-35.
               </p>
@@ -203,7 +203,7 @@ export default function DireitosAutorais() {
               ))}
             </dl>
             <p className="text-[11px] text-slate-500 pt-1">
-              Aplicativo de referência: <strong className="text-slate-700">AltGruas Control</strong>{' '}
+              Aplicativo de referência: <strong className="text-slate-700">tecgruas control</strong>{' '}
               (v{APP_VERSION}) — Gestão de Frota, Gruas e Elevadores de Cremalheira.
             </p>
           </article>
@@ -321,7 +321,7 @@ export default function DireitosAutorais() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
               <a
-                href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}`}
+                href={`mailto:${CONTATO_FIXO_TECGRUAS.email}`}
                 className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#1D3A7C]/40 hover:bg-slate-100/60 transition-colors"
               >
                 <div className="w-8 h-8 rounded-xl bg-[#1D3A7C]/10 text-[#1D3A7C] flex items-center justify-center shrink-0">
@@ -332,12 +332,12 @@ export default function DireitosAutorais() {
                     E-mail
                   </p>
                   <p className="text-xs font-semibold text-slate-800 break-all">
-                    {CONTATO_FIXO_ALTGRUAS.email}
+                    {CONTATO_FIXO_TECGRUAS.email}
                   </p>
                 </div>
               </a>
               <a
-                href={`https://wa.me/${CONTATO_FIXO_ALTGRUAS.whatsappRaw}`}
+                href={`https://wa.me/${CONTATO_FIXO_TECGRUAS.whatsappRaw}`}
                 target="_blank"
                 rel="noreferrer"
                 className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 hover:border-[#1D3A7C]/40 hover:bg-slate-100/60 transition-colors"
@@ -350,7 +350,7 @@ export default function DireitosAutorais() {
                     WhatsApp / Telefone
                   </p>
                   <p className="text-xs font-semibold text-slate-800">
-                    {CONTATO_FIXO_ALTGRUAS.whatsappFormatado}
+                    {CONTATO_FIXO_TECGRUAS.whatsappFormatado}
                   </p>
                 </div>
               </a>
@@ -360,9 +360,9 @@ export default function DireitosAutorais() {
               <Clock className="w-4 h-4 text-[#1D3A7C] shrink-0 mt-0.5" />
               <span>
                 <strong className="text-slate-800 block text-xs">
-                  {CONTATO_FIXO_ALTGRUAS.nome}
+                  {CONTATO_FIXO_TECGRUAS.nome}
                 </strong>
-                {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
+                {CONTATO_FIXO_TECGRUAS.horarioAtendimento}
               </span>
             </div>
 

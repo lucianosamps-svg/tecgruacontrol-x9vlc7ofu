@@ -140,7 +140,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
       // Se for cliente base/NeRo (gratuidade na política)
       if (cli.clienteBase || cli.clienteNero) {
         clientesBaseNeroGratis++
-        // Valor monetário direto da assinatura = R$ 0,00 (benefício contratual AltGruas)
+        // Valor monetário direto da assinatura = R$ 0,00 (benefício contratual tecgruas)
       } else {
         // Cliente terceiro / pagante
         clientesPagantes++
@@ -193,7 +193,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             <Badge className="bg-[#F48224] text-white hover:bg-[#F48224] border-none font-bold text-xs uppercase tracking-wider px-2.5 py-0.5">
               Painel do Administrador
             </Badge>
-            <span className="text-xs text-white/80">AltGruas Control · Gestão Central</span>
+            <span className="text-xs text-white/80">tecgruas control · Gestão Central</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
             Visão Geral de Clientes & Faturamento
@@ -339,7 +339,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
                 </div>
                 <CardDescription className="text-xs text-slate-500 mt-0.5">
                   Previsão de receita mensal calculada conforme a política de precificação vigente
-                  do AltGruas Control
+                  do tecgruas control
                 </CardDescription>
               </div>
             </div>
@@ -361,7 +361,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
         <CardContent className="p-6 space-y-6">
           {/* Métricas do Faturamento */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {/* Clientes da Base AltGruas (Grátis) */}
+            {/* Clientes da Base tecgruas (Grátis) */}
             <div className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm space-y-1">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Clientes Base / NeRo
@@ -462,7 +462,7 @@ export function DashboardAdmin({ onAbrirCadastro }: DashboardAdminProps) {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1 border-t border-slate-200">
               <p className="text-[11px] text-slate-500 italic">
                 * Nota: A cobrança no piloto é operada de forma manual pela administração da
-                AltGruas (PIX/transferência com conciliação manual).
+                tecgruas (PIX/transferência com conciliação manual).
               </p>
               <Link
                 to="/whitelabel"

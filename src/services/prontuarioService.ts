@@ -263,7 +263,7 @@ export async function uploadArquivoSupabase(
 ): Promise<{ url: string; error: any }> {
   try {
     const cleanName = file.name.replace(/[^a-zA-Z0-9.-]/g, '_')
-    const bucket = pasta === 'fotos' ? 'fotos' : 'altgruas-arquivos'
+    const bucket = pasta === 'fotos' ? 'fotos' : 'tecgruas-arquivos'
     const fileName = `${pasta}/${Date.now()}_${cleanName}`
 
     const { error: uploadError } = await supabase.storage.from(bucket).upload(fileName, file, {
@@ -446,9 +446,9 @@ export async function carregarEquipamentos(): Promise<Equipamento[]> {
     horasUso: Number(e.horas_uso) || 0,
     modeloId: e.modelo_id || undefined,
     dataAquisicao: e.data_aquisicao || undefined,
-    proprietarioTipo: e.proprietario_tipo || 'altgruas',
+    proprietarioTipo: e.proprietario_tipo || 'tecgruas',
     proprietarioClienteId: e.proprietario_cliente_id || undefined,
-    proprietarioNome: e.proprietario_nome || 'AltGruas',
+    proprietarioNome: e.proprietario_nome || 'tecgruas',
     localizacaoTipo: e.localizacao_tipo || 'obra',
     localizacaoDetalhe: e.localizacao_detalhe || '',
   }))
@@ -543,10 +543,10 @@ export async function salvarEquipamento(
     responsavel_tecnico: eq.responsavelTecnico || '',
     horas_uso: Number(eq.horasUso) || 0,
     data_aquisicao: eq.dataAquisicao || null,
-    proprietario_tipo: eq.proprietarioTipo || 'altgruas',
+    proprietario_tipo: eq.proprietarioTipo || 'tecgruas',
     proprietario_cliente_id: eq.proprietarioClienteId || null,
     modelo_id: eq.modeloId ? eq.modeloId : null,
-    proprietario_nome: eq.proprietarioNome || 'AltGruas',
+    proprietario_nome: eq.proprietarioNome || 'tecgruas',
     localizacao_tipo: eq.localizacaoTipo || 'obra',
     localizacao_detalhe: eq.localizacaoDetalhe || '',
     updated_at: new Date().toISOString(),
@@ -590,10 +590,10 @@ export async function salvarEquipamento(
     responsavelTecnico: data.responsavel_tecnico || '',
     horasUso: Number(data.horas_uso) || 0,
     dataAquisicao: data.data_aquisicao || undefined,
-    proprietarioTipo: data.proprietario_tipo || 'altgruas',
+    proprietarioTipo: data.proprietario_tipo || 'tecgruas',
     proprietarioClienteId: data.proprietario_cliente_id || undefined,
     modeloId: data.modelo_id || undefined,
-    proprietarioNome: data.proprietario_nome || 'AltGruas',
+    proprietarioNome: data.proprietario_nome || 'tecgruas',
     localizacaoTipo: data.localizacao_tipo || 'obra',
     localizacaoDetalhe: data.localizacao_detalhe || '',
   }

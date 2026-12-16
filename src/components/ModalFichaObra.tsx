@@ -138,7 +138,7 @@ export function ModalFichaObra({
       construtoraId: editConstrutoraId || undefined,
       endereco: editEndereco.trim() || 'São Paulo - SP',
       contato: editContato.trim() || '(11) 98000-0000',
-      responsavelTecnico: editResponsavelTecnico.trim() || 'AltGruas Gestão',
+      responsavelTecnico: editResponsavelTecnico.trim() || 'tecgruas Gestão',
       dataInicio: editDataInicio || obra.dataInicio,
     }
 

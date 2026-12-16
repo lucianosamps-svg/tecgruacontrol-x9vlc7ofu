@@ -2,7 +2,7 @@
  * Especificação técnica da cotação comercial (wizard de orçamento do portal).
  *
  * Trazida do projeto "Portal de Orçamentos e Propostas" e adaptada ao modelo do
- * AltGruas Control. É gravada em `solicitacoes_servico.especificacao_tecnica`
+ * tecgruas control. É gravada em `solicitacoes_servico.especificacao_tecnica`
  * (JSONB) e é o que permite ao comercial montar a proposta sem pedir tudo de
  * novo ao cliente.
  *

@@ -209,7 +209,7 @@ export default function Locacoes() {
                       {equipamentos.map((e) => (
                         <SelectItem key={e.id} value={e.id}>
                           {e.fabricante} {e.modelo} · {e.numeroSerie}
-                          {e.proprietarioTipo && e.proprietarioTipo !== 'altgruas'
+                          {e.proprietarioTipo && e.proprietarioTipo !== 'tecgruas'
                             ? ` (${e.proprietarioNome || e.proprietarioTipo})`
                             : ''}
                         </SelectItem>
@@ -412,7 +412,7 @@ export default function Locacoes() {
                               variant="outline"
                               className="text-slate-600 border-slate-200 bg-slate-50 text-[11px]"
                             >
-                              AltGruas Frota
+                              tecgruas Frota
                             </Badge>
                           )
                         })()}

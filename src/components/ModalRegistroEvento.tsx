@@ -111,7 +111,7 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
   const { dispararDicaContextual } = useOnboarding()
 
   // Nome do usuário logado como responsável padrão
-  const usuarioLogadoNome = profile?.nome || 'Técnico AltGruas'
+  const usuarioLogadoNome = profile?.nome || 'Técnico tecgruas'
 
   // Determina tipos de eventos permitidos para o papel atual
   // - Admin, Gestor, Técnico de Manutenção: todos os tipos
@@ -171,7 +171,7 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
   const [etapa, setEtapa] = useState<1 | 2 | 3>(1)
 
   // Chave do rascunho automático em localStorage
-  const DRAFT_KEY = 'altgruas_registro_draft_v1'
+  const DRAFT_KEY = 'tecgruas_registro_draft_v1'
 
   // Estado do formulário
   const [equipamentoId, setEquipamentoId] = useState<string>(equipamentoIdInicial || '')
@@ -558,7 +558,7 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
     const nowStr = new Date().toLocaleString('pt-BR')
     const localTexto = selectedObra
       ? `${selectedObra.nome} - Canteiro`
-      : 'Canteiro da Obra AltGruas'
+      : 'Canteiro da Obra tecgruas'
     const lat = -23.5505 + (Math.random() - 0.5) * 0.05
     const lng = -46.6333 + (Math.random() - 0.5) * 0.05
 
@@ -664,7 +664,7 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
     const nowStr = new Date().toLocaleString('pt-BR')
     const localTexto = selectedObra
       ? `${selectedObra.nome} - Canteiro`
-      : 'Canteiro da Obra AltGruas'
+      : 'Canteiro da Obra tecgruas'
     const lat = -23.5505 + (Math.random() - 0.5) * 0.05
     const lng = -46.6333 + (Math.random() - 0.5) * 0.05
     const videoId =
@@ -821,12 +821,12 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
         const listaConstrutoras = await carregarConstrutoras()
         const constrObra = listaConstrutoras.find((c) => c.id === selectedObra.construtoraId)
         if (constrObra) {
-          const { avaliarStatusConstrutora, CONTATO_PLANTAO_ALTGRUAS } =
+          const { avaliarStatusConstrutora, CONTATO_PLANTAO_TECGRUAS } =
             await import('@/services/politicaUsoService')
           const status = avaliarStatusConstrutora(constrObra)
           if (!status.permiteNovosRegistros) {
             toast.error(
-              `Período de demonstração encerrado: esta conta está em consulta e exportação permanentes. Novos registros estão bloqueados. Para retomar os registros, contrate a manutenção da AltGruas, um pacote NeRo ou fale com o ${CONTATO_PLANTAO_ALTGRUAS.textoContato}.`,
+              `Período de demonstração encerrado: esta conta está em consulta e exportação permanentes. Novos registros estão bloqueados. Para retomar os registros, contrate a manutenção da tecgruas, um pacote NeRo ou fale com o ${CONTATO_PLANTAO_TECGRUAS.textoContato}.`,
               { duration: 8000 },
             )
             return
@@ -902,7 +902,7 @@ export const ModalRegistroEvento: React.FC<ModalRegistroEventoProps> = ({
           titulo: tituloFinal,
           data,
           descricao: descricaoFinal,
-          tecnico: tecnico.trim() || usuarioLogadoNome || 'Técnico AltGruas',
+          tecnico: tecnico.trim() || usuarioLogadoNome || 'Técnico tecgruas',
           horasUso: Number(horasUso) || (selectedEquipamento?.horasUso ?? 0),
           custo: Number(custo) || 0,
           problema: problema.trim() || undefined,

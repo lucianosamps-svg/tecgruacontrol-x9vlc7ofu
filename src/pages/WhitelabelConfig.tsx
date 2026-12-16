@@ -755,7 +755,7 @@ export default function WhitelabelConfig() {
                 {marcas.filter((m) => m.nome).length === 0 ? (
                   <p className="text-xs text-slate-500 py-4 text-center">
                     Nenhum cliente com marca cadastrada — o app roda com a identidade padrão
-                    AltGruas Control.
+                    tecgruas control.
                   </p>
                 ) : (
                   <div className="space-y-2">
@@ -1119,7 +1119,7 @@ export default function WhitelabelConfig() {
 
         {/* Disclaimer NeRo */}
         <p className="text-[11px] text-slate-400 pb-4 text-center">
-          O AltGruas Control oferece apoio à rastreabilidade e à organização de controles conforme
+          O tecgruas control oferece apoio à rastreabilidade e à organização de controles conforme
           as diretrizes NR-18 e NR-35. Não emite conformidade nem aprova operações: a liberação do
           equipamento depende de avaliação e responsabilidade de profissional legalmente habilitado.
         </p>

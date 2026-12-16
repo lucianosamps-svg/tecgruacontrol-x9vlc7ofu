@@ -28,7 +28,7 @@ interface ModalRedefinirSenhaProps {
 }
 
 /**
- * Modal para o Admin/Gestor da AltGruas definir uma nova senha para um usuário.
+ * Modal para o Admin/Gestor da tecgruas definir uma nova senha para um usuário.
  * A senha atual nunca é exibida — apenas a nova é definida (via Edge Function admin).
  */
 export function ModalRedefinirSenha({ open, onOpenChange, usuario }: ModalRedefinirSenhaProps) {

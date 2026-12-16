@@ -2,10 +2,10 @@
  * Regras de amarração entre Alcance da Lança e Capacidades de Carga.
  *
  * Trazidas do projeto "Portal de Orçamentos e Propostas" para dentro do
- * AltGruas Control, para que a cotação feita no portal da construtora use a
+ * tecgruas control, para que a cotação feita no portal da construtora use a
  * MESMA regra de engenharia da proposta comercial — sem duas fontes de verdade.
  *
- * Regras (definidas pelo comercial da Fator 4 / AltGruas):
+ * Regras (definidas pelo comercial da Fator 4 / tecgruas):
  * 1. Lança de 9, 12 ou 15 m  -> ponta FIXA em 800 kg e total FIXO em 2.000 kg.
  * 2. Lança de 24 ou 30 m     -> ponta 1.000 / 2.000 / 3.000 kg:
  *      - ponta 1.000 kg -> total 2.500 kg

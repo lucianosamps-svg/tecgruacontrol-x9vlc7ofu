@@ -331,7 +331,7 @@ export default function Relatorios() {
               </div>
               <div>
                 <h1 className="text-2xl font-black text-[#142857] tracking-tight">
-                  AltGruas Control
+                  tecgruas control
                 </h1>
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                   Gestão Técnica · NR-18 & NR-35 · Rastreabilidade Operacional
@@ -628,23 +628,23 @@ export default function Relatorios() {
                 Cadeia de Assinatura e Validação NR-18 / NR-35
               </h4>
               <p className="text-[11px] text-slate-500 max-w-xl mx-auto">
-                1. Criado em campo pelo Técnico AltGruas → 2. Validado/assinado pelo Engenheiro RT →
+                1. Criado em campo pelo Técnico tecgruas → 2. Validado/assinado pelo Engenheiro RT →
                 3. Acompanhado pelo Técnico SST → 4. Recebido e assinado pelo Mestre de Obra.
               </p>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center text-xs pt-4">
-              {/* Etapa 1: Técnico AltGruas */}
+              {/* Etapa 1: Técnico tecgruas */}
               <div className="p-3 bg-slate-50 rounded-xl border border-slate-200 space-y-1.5">
                 <Badge className="bg-[#1D3A7C] text-white border-none text-[9px] uppercase px-1.5 py-0">
                   1. Execução em Campo
                 </Badge>
                 <div className="w-full border-b border-slate-300 h-6" />
                 <p className="font-black text-slate-900 text-[11px] line-clamp-1">
-                  {eventosPeriodo[0]?.tecnico || 'Técnico Especialista AltGruas'}
+                  {eventosPeriodo[0]?.tecnico || 'Técnico Especialista tecgruas'}
                 </p>
                 <p className="text-slate-500 text-[10px] uppercase font-bold">
-                  Técnico AltGruas (Check-out)
+                  Técnico tecgruas (Check-out)
                 </p>
                 <span className="text-[10px] font-semibold text-emerald-700 block">
                   ✓ Registrado em campo

@@ -14,7 +14,7 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from 'lucide-react'
-import { EstadoDemoConstrutora, CONTATO_PLANTAO_ALTGRUAS } from '@/services/politicaUsoService'
+import { EstadoDemoConstrutora, CONTATO_PLANTAO_TECGRUAS } from '@/services/politicaUsoService'
 import { ModalPoliticaUso } from '@/components/ModalPoliticaUso'
 import { ModalSolicitarCotacao } from './ModalSolicitarCotacao'
 import { AvisoUpgrade } from '@/components/AvisoUpgrade'
@@ -97,7 +97,7 @@ export function BannerModoDemoPortal({
             <div>
               <div className="flex items-center gap-2">
                 <h4 className="font-extrabold text-sm text-rose-950">
-                  Acesso Suspenso — AltGruas Control
+                  Acesso Suspenso — tecgruas control
                 </h4>
                 <Badge
                   variant="outline"
@@ -111,7 +111,7 @@ export function BannerModoDemoPortal({
                 comercial. Seus registros pertencem à sua empresa e estão preservados.
               </p>
               <p className="text-[11px] font-semibold text-rose-900 mt-1">
-                Fale com o {CONTATO_PLANTAO_ALTGRUAS.textoContato} para regularização.
+                Fale com o {CONTATO_PLANTAO_TECGRUAS.textoContato} para regularização.
               </p>
             </div>
           </div>
@@ -119,7 +119,7 @@ export function BannerModoDemoPortal({
           <Button
             type="button"
             size="sm"
-            onClick={() => (window.location.href = CONTATO_PLANTAO_ALTGRUAS.whatsappLink)}
+            onClick={() => (window.location.href = CONTATO_PLANTAO_TECGRUAS.whatsappLink)}
             className="bg-rose-700 hover:bg-rose-800 text-white font-bold text-xs shrink-0"
           >
             Falar com Plantão
@@ -186,7 +186,7 @@ export function BannerModoDemoPortal({
                       Seu período de demonstração terminou. Seus registros continuam{' '}
                       <strong>disponíveis para consulta e exportação indefinidamente</strong>. Para
                       retomar os registros no dia a dia e liberar a frota completa, contrate a
-                      manutenção da AltGruas, um pacote NeRo ou fale com o nosso Plantão. Ao
+                      manutenção da tecgruas, um pacote NeRo ou fale com o nosso Plantão. Ao
                       converter, <strong>todos os seus dados são integralmente preservados</strong>.
                     </>
                   ) : (
@@ -200,24 +200,24 @@ export function BannerModoDemoPortal({
                 </p>
               </div>
 
-              {/* Bloco de upgrade: contato direto com o Plantão AltGruas
+              {/* Bloco de upgrade: contato direto com o Plantão tecgruas
                   (cobrança manual no piloto — sem checkout). */}
               <AvisoUpgrade
                 compacto
                 titulo="Ampliar o plano e liberar todos os recursos"
-                descricao="Multiobra, indicadores avançados e integração NeRo são liberados na conversão da conta — feita diretamente com o Plantão AltGruas."
+                descricao="Multiobra, indicadores avançados e integração NeRo são liberados na conversão da conta — feita diretamente com o Plantão tecgruas."
                 recurso="Conversão da demonstração"
               />
 
               <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-slate-600">
                 <span className="inline-flex items-center gap-1 font-semibold text-[#0E1B3B]">
                   <Phone className="w-3.5 h-3.5 text-[#EA7A1E]" />
-                  {CONTATO_PLANTAO_ALTGRUAS.telefone}
+                  {CONTATO_PLANTAO_TECGRUAS.telefone}
                 </span>
                 <span className="text-slate-300">•</span>
                 <span className="inline-flex items-center gap-1">
                   <Mail className="w-3.5 h-3.5 text-[#EA7A1E]" />
-                  {CONTATO_PLANTAO_ALTGRUAS.email}
+                  {CONTATO_PLANTAO_TECGRUAS.email}
                 </span>
                 <span className="text-slate-300">•</span>
                 <span className="italic text-slate-600 font-medium">
@@ -244,7 +244,7 @@ export function BannerModoDemoPortal({
                 type="button"
                 variant="outline"
                 size="sm"
-                onClick={() => (window.location.href = CONTATO_PLANTAO_ALTGRUAS.whatsappLink)}
+                onClick={() => (window.location.href = CONTATO_PLANTAO_TECGRUAS.whatsappLink)}
                 className="border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-bold h-9 px-3"
               >
                 WhatsApp Plantão

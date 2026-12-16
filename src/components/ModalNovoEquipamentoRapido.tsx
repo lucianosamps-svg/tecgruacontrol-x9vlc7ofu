@@ -113,7 +113,7 @@ export function ModalNovoEquipamentoRapido({
         anoFabricacao: Number(ano) || new Date().getFullYear(),
         status,
         obraId: obraId || '',
-        responsavelTecnico: profile?.nome || 'AltGruas Gestão',
+        responsavelTecnico: profile?.nome || 'tecgruas Gestão',
         horasUso: Number(horimetro) || 0,
         proprietarioTipo,
         proprietarioNome:

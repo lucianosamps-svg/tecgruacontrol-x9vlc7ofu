@@ -4,7 +4,7 @@ export type TipoEquipamento = 'grua_torre_fixa' | 'grua_ascensional' | 'elevador
 
 export type StatusEquipamento = 'em_obra' | 'em_manutencao' | 'parado' | 'desmobilizado'
 
-export type TipoProprietarioEquipamento = 'altgruas' | 'construtora' | 'locadora' | 'prestadora'
+export type TipoProprietarioEquipamento = 'tecgruas' | 'construtora' | 'locadora' | 'prestadora'
 export type TipoLocalizacaoEquipamento = 'obra' | 'sede'
 
 export interface Equipamento {
@@ -250,12 +250,12 @@ export interface Documento {
 }
 
 // ----------------------------------------------------
-// PERFIS V2 (9 perfis: 3 AltGruas + 6 Lado Cliente)
+// PERFIS V2 (9 perfis: 3 tecgruas + 6 Lado Cliente)
 // ----------------------------------------------------
 export type PerfilUsuarioId =
-  | 'admin' // 1. Administrador (AltGruas)
-  | 'tecnico_manutencao' // 2. Técnico especialista de manutenção (AltGruas)
-  | 'tecnico_diagnostico' // 3. Técnico de diagnóstico e avaliação de risco (AltGruas)
+  | 'admin' // 1. Administrador (tecgruas)
+  | 'tecnico_manutencao' // 2. Técnico especialista de manutenção (tecgruas)
+  | 'tecnico_diagnostico' // 3. Técnico de diagnóstico e avaliação de risco (tecgruas)
   | 'representante_legal' // 4. Representante legal (Cliente)
   | 'engenheiro' // 5. Engenheiro (Cliente)
   | 'tecnico_seguranca' // 6. Técnico de segurança do trabalho (Cliente)
@@ -291,26 +291,26 @@ export interface OpcaoPapelUsuario {
   label: string
   labelCurto: string
   descricao: string
-  lado: 'altgruas' | 'cliente'
+  lado: 'tecgruas' | 'cliente'
   apenasAdmin?: boolean
 }
 
 export const OPCOES_PAPEIS_SISTEMA: readonly OpcaoPapelUsuario[] = [
-  // LADO ALTGRUAS
+  // LADO TECGRUAS
   {
     valor: 'admin',
-    label: '1. Administrador (Acesso global total AltGruas)',
+    label: '1. Administrador (Acesso global total tecgruas)',
     labelCurto: '1. Administrador',
-    descricao: 'Acesso global total AltGruas',
-    lado: 'altgruas',
+    descricao: 'Acesso global total tecgruas',
+    lado: 'tecgruas',
     apenasAdmin: true,
   },
   {
     valor: 'gestor',
-    label: '2. Gestor (Lado AltGruas: cadastra empresas, técnicos e visualiza o que cadastrar)',
+    label: '2. Gestor (Lado tecgruas: cadastra empresas, técnicos e visualiza o que cadastrar)',
     labelCurto: '2. Gestor',
-    descricao: 'Lado AltGruas: cadastra empresas, técnicos e visualiza o que cadastrar',
-    lado: 'altgruas',
+    descricao: 'Lado tecgruas: cadastra empresas, técnicos e visualiza o que cadastrar',
+    lado: 'tecgruas',
     apenasAdmin: true,
   },
   {
@@ -318,7 +318,7 @@ export const OPCOES_PAPEIS_SISTEMA: readonly OpcaoPapelUsuario[] = [
     label: '3. Técnico especialista de manutenção (Executa serviços em campo e check-in/out)',
     labelCurto: '3. Técnico especialista de manutenção',
     descricao: 'Executa serviços em campo e check-in/out',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     apenasAdmin: false,
   },
   {
@@ -326,7 +326,7 @@ export const OPCOES_PAPEIS_SISTEMA: readonly OpcaoPapelUsuario[] = [
     label: '4. Técnico de diagnóstico e avaliação de risco (Avalia risco e Matriz POP NeRo)',
     labelCurto: '4. Técnico de diagnóstico e avaliação de risco',
     descricao: 'Avalia risco e Matriz POP NeRo',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     apenasAdmin: false,
   },
   // LADO CLIENTE
@@ -419,7 +419,7 @@ export interface PerfilUsuario {
   papel?: PerfilUsuarioId | null
   clienteId?: string
   clienteNome?: string
-  vinculoTipo?: 'altgruas' | 'cliente'
+  vinculoTipo?: 'tecgruas' | 'cliente'
   obraDesignadaId?: string
   cargoFuncao?: string
   construtoraId?: string // retrocompatível

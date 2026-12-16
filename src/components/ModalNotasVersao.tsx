@@ -17,7 +17,7 @@ interface ModalNotasVersaoProps {
 }
 
 /**
- * Modal que exibe o histórico resumido das versões do AltGruas Control
+ * Modal que exibe o histórico resumido das versões do tecgruas control
  * Pode ser aberto pelo usuário para consultar o que mudou nas versões recentes (v0.157 a v0.163).
  */
 export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) {
@@ -40,7 +40,7 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
               </DialogTitle>
             </div>
             <DialogDescription className="text-xs text-slate-200">
-              Acompanhe o que foi aprimorado no AltGruas Control em cada publicação.
+              Acompanhe o que foi aprimorado no tecgruas control em cada publicação.
             </DialogDescription>
           </div>
           <button
@@ -131,7 +131,7 @@ export function ModalNotasVersao({ open, onOpenChange }: ModalNotasVersaoProps) 
 
         <div className="p-3 bg-slate-50 border-t border-slate-200 flex items-center justify-between shrink-0">
           <span className="text-[11px] text-slate-500 font-mono">
-            AltGruas Control · v{APP_VERSION}
+            tecgruas control · v{APP_VERSION}
           </span>
           <Button
             size="sm"

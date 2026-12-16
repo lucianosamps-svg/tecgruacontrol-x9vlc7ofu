@@ -1,19 +1,19 @@
 import { Construtora, PerfilAcessoConstrutora, StatusComercial } from '@/types/prontuario'
 
-export const CONTATO_PLANTAO_ALTGRUAS = {
-  nome: 'Plantão de Atendimento AltGruas',
+export const CONTATO_PLANTAO_TECGRUAS = {
+  nome: 'Plantão de Atendimento tecgruas',
   telefone: '(47) 99675-5038',
   telefoneLink: 'tel:+5547996755038',
   whatsappLink: 'https://wa.me/5547996755038',
-  email: 'suporte@altgruas.com.br',
-  emailLink: 'mailto:suporte@altgruas.com.br',
-  textoContato: 'Plantão de Atendimento AltGruas: (47) 99675-5038 · suporte@altgruas.com.br',
+  email: 'suporte@tecgruas.com.br',
+  emailLink: 'mailto:suporte@tecgruas.com.br',
+  textoContato: 'Plantão de Atendimento tecgruas: (47) 99675-5038 · suporte@tecgruas.com.br',
 }
 
 export const TEXTO_RESUMO_POLITICA_SECAO_11 =
-  'O AltGruas Control é o prontuário digital da AltGruas para gruas e elevadores de cremalheira. Clientes da base e clientes NeRo usam gratuitamente, sem limite de equipamentos. Não clientes podem testar por 30 dias com 1 equipamento; depois, continuam com acesso de consulta e exportação até contratar ou assinar. O app registra e organiza informações; não substitui entrega técnica, laudo, ART ou avaliação de profissional habilitado, e não aprova operações ou equipamentos. Seus registros pertencem à sua empresa e podem ser exportados a qualquer momento.'
+  'O tecgruas control é o prontuário digital da tecgruas para gruas e elevadores de cremalheira. Clientes da base e clientes NeRo usam gratuitamente, sem limite de equipamentos. Não clientes podem testar por 30 dias com 1 equipamento; depois, continuam com acesso de consulta e exportação até contratar ou assinar. O app registra e organiza informações; não substitui entrega técnica, laudo, ART ou avaliação de profissional habilitado, e não aprova operações ou equipamentos. Seus registros pertencem à sua empresa e podem ser exportados a qualquer momento.'
 
-export const MENSAGEM_BLOQUEIO_SEGUNDO_EQUIPAMENTO = `Modo Demonstração: sua conta permite cadastrar 1 equipamento. Contrate um serviço da Fator 4/AltGruas ou um pacote NeRo para liberar a frota completa — fale com o ${CONTATO_PLANTAO_ALTGRUAS.textoContato}.`
+export const MENSAGEM_BLOQUEIO_SEGUNDO_EQUIPAMENTO = `Modo Demonstração: sua conta permite cadastrar 1 equipamento. Contrate um serviço da Fator 4/tecgruas ou um pacote NeRo para liberar a frota completa — fale com o ${CONTATO_PLANTAO_TECGRUAS.textoContato}.`
 
 export interface EstadoDemoConstrutora {
   perfilCalculado: PerfilAcessoConstrutora
@@ -38,7 +38,7 @@ export interface EstadoDemoConstrutora {
 
 /**
  * Avalia o status e restrições comerciais da construtora de acordo com a
- * POLÍTICA DE USO DO ALTGRUAS CONTROL (Versão 1.1 — Opção C: Consulta Permanente Pós-Trial)
+ * POLÍTICA DE USO DO TECGRUAS CONTROL (Versão 1.1 — Opção C: Consulta Permanente Pós-Trial)
  */
 export function avaliarStatusConstrutora(
   construtora?: Construtora | null,

@@ -23,7 +23,7 @@ import {
 } from '@/data/termosUsoData'
 import {
   TEXTO_RESUMO_POLITICA_SECAO_11,
-  CONTATO_PLANTAO_ALTGRUAS,
+  CONTATO_PLANTAO_TECGRUAS,
 } from '@/services/politicaUsoService'
 import { ModalPoliticaUso } from '@/components/ModalPoliticaUso'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
@@ -66,7 +66,7 @@ export default function Termos() {
       const res = await aceitarTermos()
       if (res.sucesso) {
         toast.success('Termos de Uso aceitos com sucesso!', {
-          description: 'Acesso liberado ao AltGruas Control.',
+          description: 'Acesso liberado ao tecgruas control.',
         })
         // Redireciona para a raiz (IndexRoute enviará construtora para /portal e interno para /)
         navigate('/', { replace: true })
@@ -136,7 +136,7 @@ export default function Termos() {
             </div>
             <div className="truncate">
               <div className="flex items-baseline gap-1.5">
-                <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
+                <span className="font-extrabold text-lg text-white leading-none">tecgruas</span>
                 <span className="text-[10px] uppercase tracking-widest text-[#FF9742] font-bold">
                   Control
                 </span>
@@ -269,7 +269,7 @@ export default function Termos() {
                   Política de Uso, Rastreabilidade & Confidencialidade
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  AltGruas Control — Gestão de Frota, Gruas e Elevadores de Cremalheira (
+                  tecgruas control — Gestão de Frota, Gruas e Elevadores de Cremalheira (
                   {EMISSOR_TERMOS})
                 </p>
               </div>
@@ -291,7 +291,7 @@ export default function Termos() {
             <div className="flex items-center justify-between gap-2">
               <span className="text-[11px] font-bold text-amber-900 uppercase tracking-wider flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-[#FF9742]" />
-                Política de Uso do AltGruas Control — Seção 11
+                Política de Uso do tecgruas control — Seção 11
               </span>
               <Badge className="bg-amber-200 text-amber-900 border-amber-300 text-[10px] font-bold">
                 Versão 1.1 — 18 de outubro de 2026
@@ -301,7 +301,7 @@ export default function Termos() {
               "{TEXTO_RESUMO_POLITICA_SECAO_11}"
             </p>
             <div className="pt-2 border-t border-amber-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-900">
-              <span className="font-semibold">{CONTATO_PLANTAO_ALTGRUAS.textoContato}</span>
+              <span className="font-semibold">{CONTATO_PLANTAO_TECGRUAS.textoContato}</span>
               <button
                 type="button"
                 onClick={() => setModalPoliticaOpen(true)}
@@ -366,7 +366,7 @@ export default function Termos() {
           {/* Lado esquerdo: Direitos autorais & versão */}
           <div className="text-center sm:text-left text-xs text-slate-500 space-y-0.5">
             <p className="font-semibold text-slate-700">
-              © {new Date().getFullYear()} AltGruas Control
+              © {new Date().getFullYear()} tecgruas control
             </p>
             <p className="text-[11px] text-slate-400">
               Gestão de Frota, Gruas e Elevadores de Cremalheira · Apoio à rastreabilidade NR-18 /

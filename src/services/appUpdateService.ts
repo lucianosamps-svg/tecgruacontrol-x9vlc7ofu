@@ -1,4 +1,4 @@
-// Gerenciamento e detecção de atualizações do AltGruas Control
+// Gerenciamento e detecção de atualizações do tecgruas control
 // Suporta:
 // 1. Detecção pós-deploy da versão atual em execução vs. última versão vista pelo usuário (localStorage)
 // 2. Detecção de nova versão remota via /version.json com cache-busting
@@ -29,10 +29,10 @@ export interface AppUpdateState {
 type UpdateListener = (state: AppUpdateState) => void
 
 // Chaves de armazenamento local
-export const STORAGE_KEY_LAST_SEEN = 'altgruas_last_seen_version'
-export const STORAGE_KEY_APPLIED = 'altgruas_applied_update_version'
-export const STORAGE_KEY_DISMISSED = 'altgruas_dismissed_update_version'
-export const STORAGE_KEY_ATTEMPT_TIME = 'altgruas_update_attempt_timestamp'
+export const STORAGE_KEY_LAST_SEEN = 'tecgruas_last_seen_version'
+export const STORAGE_KEY_APPLIED = 'tecgruas_applied_update_version'
+export const STORAGE_KEY_DISMISSED = 'tecgruas_dismissed_update_version'
+export const STORAGE_KEY_ATTEMPT_TIME = 'tecgruas_update_attempt_timestamp'
 
 let updateListeners: Set<UpdateListener> = new Set()
 let waitingServiceWorker: ServiceWorker | null = null

@@ -336,7 +336,7 @@ export function ModalNovoUsuario({
                 placeholder={
                   isFluxoConstrutoraTravada
                     ? 'contato@construtora.com.br'
-                    : 'carlos.mota@altgruas.com.br'
+                    : 'carlos.mota@tecgruas.com.br'
                 }
                 className="pl-9 text-xs h-9"
               />
@@ -358,7 +358,7 @@ export function ModalNovoUsuario({
                 </button>
               ) : (
                 <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                  Padrão AltGruas: 123456
+                  Padrão tecgruas: 123456
                 </span>
               )}
             </div>

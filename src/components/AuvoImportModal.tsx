@@ -360,7 +360,7 @@ export function AuvoImportModal({ open, onOpenChange, equipamento }: AuvoImportM
         titulo: tituloFinal,
         data: dataRegistro,
         descricao: descricaoFinal,
-        tecnico: tecnico || 'Técnico AltGruas (Auvo)',
+        tecnico: tecnico || 'Técnico tecgruas (Auvo)',
         horasUso: equipamento.horasUso || 0,
         custo: 0,
         problema: descricaoOcorrencia || undefined,

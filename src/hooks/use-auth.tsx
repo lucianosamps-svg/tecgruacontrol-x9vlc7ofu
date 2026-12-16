@@ -18,7 +18,7 @@ import {
 } from '@/services/termosService'
 import { VERSAO_TERMOS_ATUAL } from '@/data/termosUsoData'
 
-const STORAGE_KEY_PERFIL_SIMULADO = 'altgruas_perfil_simulado_v2'
+const STORAGE_KEY_PERFIL_SIMULADO = 'tecgruas_perfil_simulado_v2'
 
 interface AuthContextType {
   user: User | null
@@ -85,7 +85,7 @@ interface AuthContextType {
   modulosPermitidos: string[]
   canAcessarModulo: (moduloNome: string) => boolean
   // Funções Ocultas e Ações Permitidas (Item 5)
-  canRegistrarServicoEvento: boolean // técnicos AltGruas e admin
+  canRegistrarServicoEvento: boolean // técnicos tecgruas e admin
   canSolicitarCotacao: boolean // representante legal
   canSolicitarAtendimento: boolean // representante legal, engenheiro, TST e mestre de obra
   canSolicitarServico: boolean // representante legal e engenheiro
@@ -246,7 +246,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
           papel: papelCarregado,
           clienteId: empresaId,
           clienteNome: empresaNome,
-          vinculoTipo: data.vinculo_tipo || (empresaId ? 'cliente' : 'altgruas'),
+          vinculoTipo: data.vinculo_tipo || (empresaId ? 'cliente' : 'tecgruas'),
           obraDesignadaId: data.obra_designada_id || undefined,
           cargoFuncao: data.cargo_funcao || '',
           construtoraId: empresaId,
@@ -305,7 +305,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       setTermosAceitosEm(res?.dataAceite || null)
       return Boolean(res?.aceito)
     } catch (err: any) {
-      setErroVerificacaoTermos('Falha ao validar Termos de Uso com o servidor AltGruas.')
+      setErroVerificacaoTermos('Falha ao validar Termos de Uso com o servidor tecgruas.')
       setTermosAceitos(null)
       return false
     } finally {
@@ -358,17 +358,17 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
         // Se o evento foi SIGNED_OUT e havia uma sessão prévia conhecida no localStorage
         if (event === 'SIGNED_OUT') {
-          const wasExplicit = sessionStorage.getItem('altgruas_explicit_signout')
+          const wasExplicit = sessionStorage.getItem('tecgruas_explicit_signout')
           if (!wasExplicit) {
             // Sessão expirou silenciosamente no Supabase
             sessionStorage.setItem(
-              'altgruas_session_expired_message',
+              'tecgruas_session_expired_message',
               'Sua sessão expirou, entre novamente para continuar.',
             )
             // Dispara evento para fechar modais abertos no DOM imediatamente
-            window.dispatchEvent(new CustomEvent('altgruas:session-expired'))
+            window.dispatchEvent(new CustomEvent('tecgruas:session-expired'))
           } else {
-            sessionStorage.removeItem('altgruas_explicit_signout')
+            sessionStorage.removeItem('tecgruas_explicit_signout')
           }
         }
         return
@@ -519,13 +519,13 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   // /redefinir-senha, que é onde a troca acontece de fato.
   //
   // CORREÇÃO (28/11/2026): quando a pessoa entra pelo domínio próprio
-  // (app.altgruas.com.br), o redirectTo usava o origin da própria página e o
+  // (app.tecgruas.com.br), o redirectTo usava o origin da própria página e o
   // Supabase NÃO envia o e-mail — origin fora da lista "Redirect URLs" da
   // auth é erro silencioso (o auth até aceita, o provedor de e-mail falha).
   // Quando o origin da página é um dos domínios oficiais, usamos ele mesmo;
   // em qualquer outro caso (ex.: /login aberto em outro endereço), caímos
   // para o domínio oficial fixo, que está autorizado no painel.
-  const DOMINIOS_OFICIAIS_APP = ['app.altgruas.com.br', 'prontuario-altgruas-0e7eb.goskip.app']
+  const DOMINIOS_OFICIAIS_APP = ['app.tecgruas.com.br', 'prontuario-tecgruas-0e7eb.goskip.app']
 
   const obterOriginAutorizadoReset = (): string => {
     const originPagina = typeof window !== 'undefined' ? window.location.origin : ''
@@ -537,7 +537,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     } catch {
       // origin malformado — cai para o domínio oficial
     }
-    return 'https://app.altgruas.com.br'
+    return 'https://app.tecgruas.com.br'
   }
 
   const resetPasswordForEmail = async (email: string) => {
@@ -587,7 +587,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     limparCacheTermos(user?.id)
     setPerfilSimulado(null)
     try {
-      sessionStorage.setItem('altgruas_explicit_signout', 'true')
+      sessionStorage.setItem('tecgruas_explicit_signout', 'true')
     } catch {
       // ignora se sessionStorage inacessível
     }
@@ -599,7 +599,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     setTermosAceitosEm(null)
     setErroVerificacaoTermos(null)
     // Notifica fechamento de modais
-    window.dispatchEvent(new CustomEvent('altgruas:session-expired'))
+    window.dispatchEvent(new CustomEvent('tecgruas:session-expired'))
     return { error }
   }
 
@@ -633,7 +633,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     canSimularPerfis && perfilSimulado && perfilSimulado !== perfilReal,
   )
 
-  // Perfis do Sistema (AltGruas e Cliente)
+  // Perfis do Sistema (tecgruas e Cliente)
   const isAdmin = Boolean(hasProfile && perfilEfetivoId === 'admin')
   const isGestor = Boolean(hasProfile && perfilEfetivoId === 'gestor')
   const isTecnicoManutencao = Boolean(hasProfile && perfilEfetivoId === 'tecnico_manutencao')
@@ -688,7 +688,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const canRegistrarDesvioPlanoAcao = canRegistrarDesviosOrientar || isAdmin || isEngenheiro
   const canInterromperOperacao =
     isTecnicoSeguranca || isEngenheiro || isOperador || isSinaleiro || isAdmin
-  // Matriz NeRo e POPs NeRo são de acesso estrito e exclusivo a administradores (papel 'admin' da AltGruas)
+  // Matriz NeRo e POPs NeRo são de acesso estrito e exclusivo a administradores (papel 'admin' da tecgruas)
   const canAcessarMatrizPop = isAdmin
   const canAcessarPainelSolicitacoes = modulosPermitidos.includes('Solicitações')
   const canAcessarDocumentosContratos =

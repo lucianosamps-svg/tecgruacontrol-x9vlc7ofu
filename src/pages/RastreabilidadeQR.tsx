@@ -401,14 +401,14 @@ export function RastreabilidadeQR() {
     const novoEq: Omit<Equipamento, 'id'> = {
       numeroSerie: codigo,
       tipo: formNovoTipo,
-      fabricante: 'AltGruas Frota',
+      fabricante: 'tecgruas Frota',
       modelo: formatTipoEquipamento(formNovoTipo),
       capacidadeCarga: '6.000 kg',
       alturaMaxima: '45 m',
       anoFabricacao: new Date().getFullYear(),
       status: formNovoStatus,
       obraId: obraIdFinal || '',
-      responsavelTecnico: formNovoResponsavel.trim() || profile?.nome || 'Equipe AltGruas',
+      responsavelTecnico: formNovoResponsavel.trim() || profile?.nome || 'Equipe tecgruas',
       horasUso: 0,
       dataAquisicao: new Date().toISOString().split('T')[0],
     }
@@ -421,13 +421,13 @@ export function RastreabilidadeQR() {
       await adicionarEvento({
         equipamentoId: criado.id,
         tipo: 'montagem',
-        titulo: 'Cadastro no AltGruas Control — Rastreabilidade QR',
+        titulo: 'Cadastro no tecgruas control — Rastreabilidade QR',
         data: new Date().toISOString().split('T')[0],
         descricao: `Equipamento registrado na base com tag QR gerada. Obra: ${obraNomeFinal || 'Em pátio'}.`,
-        tecnico: profile?.nome || 'AltGruas Control',
+        tecnico: profile?.nome || 'tecgruas control',
         horasUso: 0,
         custo: 0,
-        elaboradoPor: profile?.nome || 'AltGruas',
+        elaboradoPor: profile?.nome || 'tecgruas',
       })
     } catch {
       // ignora
@@ -520,7 +520,7 @@ export function RastreabilidadeQR() {
     setAgendamentos((prev) => prev.map((a) => (a.id === apt.id ? salvo : a)))
     toast.success(`Check-in confirmado às ${hh}:${mm}!`)
 
-    // DICA CONTEXTUAL: Primeiro check-in (técnicos AltGruas)
+    // DICA CONTEXTUAL: Primeiro check-in (técnicos tecgruas)
     dispararDicaContextual('checkin_tecnico')
 
     // Abrir modal de execução
@@ -613,7 +613,7 @@ export function RastreabilidadeQR() {
             }
             setExecFotos((prev) => [...prev, fotoLocal])
           }
-          // DICA CONTEXTUAL: Primeira foto anexada (técnicos AltGruas)
+          // DICA CONTEXTUAL: Primeira foto anexada (técnicos tecgruas)
           dispararDicaContextual('foto_anexada_tecnico')
         } catch (err: any) {
           console.error('Falha no upload de foto de execução:', err)
@@ -757,10 +757,10 @@ export function RastreabilidadeQR() {
       titulo: `${formEvTipo} — ${formEvStatus}`,
       data: formEvData,
       descricao: formEvObs.trim(),
-      tecnico: formEvTecnico.trim() || profile?.nome || 'Equipe AltGruas',
+      tecnico: formEvTecnico.trim() || profile?.nome || 'Equipe tecgruas',
       horasUso: eq.horasUso || 0,
       custo: 0,
-      elaboradoPor: profile?.nome || 'Técnico AltGruas',
+      elaboradoPor: profile?.nome || 'Técnico tecgruas',
     })
 
     toast.success('Evento registrado na ficha do equipamento!')
@@ -773,7 +773,7 @@ export function RastreabilidadeQR() {
   // Paleta oficial: #0E1B3B e #EA7A1E
   // ============================================
   const handleDownloadEtiquetaPNG = (eq: Equipamento) => {
-    const url = `https://app.altgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
+    const url = `https://app.tecgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
     const canvas = document.createElement('canvas')
     canvas.width = 460
     canvas.height = 560
@@ -796,7 +796,7 @@ export function RastreabilidadeQR() {
     ctx.fillStyle = '#FFFFFF'
     ctx.font = 'bold 22px system-ui, -apple-system, sans-serif'
     ctx.textAlign = 'center'
-    ctx.fillText('▲ ALTGRUAS CONTROL', canvas.width / 2, 48)
+    ctx.fillText('▲ TECGRUAS CONTROL', canvas.width / 2, 48)
 
     ctx.font = '12px system-ui, -apple-system, sans-serif'
     ctx.fillStyle = '#EA7A1E'
@@ -1127,7 +1127,7 @@ export function RastreabilidadeQR() {
               {equipamentosFiltrados.map((eq) => {
                 const obraNome = getObraNome(eq.obraId)
                 const statusFmt = formatStatusEquipamento(eq.status)
-                const urlTag = `https://app.altgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
+                const urlTag = `https://app.tecgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
 
                 return (
                   <div
@@ -1190,7 +1190,7 @@ export function RastreabilidadeQR() {
                               className="font-medium text-slate-700 truncate block text-[11px]"
                               title={eq.responsavelTecnico}
                             >
-                              {eq.responsavelTecnico || 'AltGruas Control'}
+                              {eq.responsavelTecnico || 'tecgruas control'}
                             </span>
                           </div>
 
@@ -1689,7 +1689,7 @@ export function RastreabilidadeQR() {
                   </Badge>
                   <span className="text-[11px] text-slate-400 mt-2 block">URL de Acesso:</span>
                   <span className="font-mono text-[11px] text-[#0E1B3B] font-bold">
-                    app.altgruas.com.br/e/{equipFichaSelecionado.numeroSerie}
+                    app.tecgruas.com.br/e/{equipFichaSelecionado.numeroSerie}
                   </span>
                 </div>
               </div>
@@ -1815,7 +1815,7 @@ export function RastreabilidadeQR() {
                           </div>
 
                           <p className="text-slate-600 text-[11px]">
-                            <strong>Responsável:</strong> {ev.tecnico || 'Equipe AltGruas'}
+                            <strong>Responsável:</strong> {ev.tecnico || 'Equipe tecgruas'}
                           </p>
 
                           {ev.descricao && (
@@ -1876,7 +1876,7 @@ export function RastreabilidadeQR() {
               >
                 {/* Faixa Superior Azul Marinho */}
                 <div className="bg-[#0E1B3B] text-white py-2.5 px-3 text-center">
-                  <p className="font-black text-xs tracking-wider">▲ ALTGRUAS CONTROL</p>
+                  <p className="font-black text-xs tracking-wider">▲ TECGRUAS CONTROL</p>
                   <p className="text-[9px] text-[#EA7A1E] font-bold uppercase tracking-tight">
                     Rastreabilidade de Equipamento
                   </p>
@@ -1892,7 +1892,7 @@ export function RastreabilidadeQR() {
 
                   <div className="flex justify-center py-2">
                     <QRCodeSVG
-                      value={`https://app.altgruas.com.br/e/${encodeURIComponent(
+                      value={`https://app.tecgruas.com.br/e/${encodeURIComponent(
                         modalEtiquetaEquipamento.numeroSerie,
                       )}`}
                       size={140}
@@ -1905,7 +1905,7 @@ export function RastreabilidadeQR() {
                     {getObraNome(modalEtiquetaEquipamento.obraId)}
                   </p>
                   <p className="font-mono text-[9px] text-slate-500 break-all">
-                    https://app.altgruas.com.br/e/{modalEtiquetaEquipamento.numeroSerie}
+                    https://app.tecgruas.com.br/e/{modalEtiquetaEquipamento.numeroSerie}
                   </p>
                 </div>
 
@@ -2350,7 +2350,7 @@ export function RastreabilidadeQR() {
                 <div className="flex items-start justify-between border-b-2 border-[#0E1B3B] pb-3">
                   <div>
                     <span className="font-black text-lg text-[#0E1B3B] tracking-tight block">
-                      ▲ ALTGRUAS CONTROL
+                      ▲ TECGRUAS CONTROL
                     </span>
                     <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">
                       Relatório de Atendimento Técnico — apoio à rastreabilidade NR-18/NR-35
@@ -2500,7 +2500,7 @@ export function RastreabilidadeQR() {
                 <div className="grid grid-cols-2 gap-8 pt-8">
                   <div className="border-t border-slate-400 pt-2 text-center text-xs">
                     <p className="font-bold text-slate-900">{modalRelatorioDetalhe.tecnico}</p>
-                    <p className="text-[10px] text-slate-500">Técnico Responsável AltGruas</p>
+                    <p className="text-[10px] text-slate-500">Técnico Responsável tecgruas</p>
                   </div>
 
                   <div className="border-t border-slate-400 pt-2 text-center text-xs">

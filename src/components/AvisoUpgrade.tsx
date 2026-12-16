@@ -1,15 +1,15 @@
 import { MessageCircle, Phone, Mail, Sparkles, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 
 // Gatilho de UPGRADE — piloto com cobrança MANUAL (sem gateway, sem checkout).
 // Sempre que um recurso premium está bloqueado, esta tela aparece com os
-// contatos fixos do Plantão AltGruas para conversar sobre o plano.
+// contatos fixos do Plantão tecgruas para conversar sobre o plano.
 // Regra NeRo: nada de prometer conformidade/certificação — o app dá
 // "apoio à rastreabilidade e organização de controles conforme NR-18/NR-35".
 
 export const MENSAGEM_WHATSAPP_UPGRADE =
-  'Olá, equipe AltGruas! Tenho interesse em ampliar meu plano no AltGruas Control (upgrade de recursos).'
+  'Olá, equipe tecgruas! Tenho interesse em ampliar meu plano no tecgruas control (upgrade de recursos).'
 
 interface AvisoUpgradeProps {
   /** Quando informado, o aviso é genérico de um módulo bloqueado por plano. */
@@ -33,16 +33,16 @@ export function AvisoUpgrade({
   const descricaoFinal =
     descricao ||
     (moduloNome
-      ? `O módulo "${moduloNome}" não está liberado no seu plano atual. Fale com a equipe AltGruas para ampliar a sua conta e liberar esta função.`
-      : 'Este recurso não está liberado no seu plano atual. Fale com a equipe AltGruas para ampliar a sua conta.')
+      ? `O módulo "${moduloNome}" não está liberado no seu plano atual. Fale com a equipe tecgruas para ampliar a sua conta e liberar esta função.`
+      : 'Este recurso não está liberado no seu plano atual. Fale com a equipe tecgruas para ampliar a sua conta.')
   const recursoFinal = recurso || moduloNome
-  const contato = CONTATO_FIXO_ALTGRUAS
+  const contato = CONTATO_FIXO_TECGRUAS
   const whatsappUrl = `https://wa.me/${contato.whatsappRaw}?text=${encodeURIComponent(
     MENSAGEM_WHATSAPP_UPGRADE,
   )}`
   const telUrl = `tel:${contato.telefoneRaw}`
   const emailUrl = `mailto:${contato.email}?subject=${encodeURIComponent(
-    `[AltGruas Control] Upgrade de plano${recursoFinal ? ` — ${recursoFinal}` : ''}`,
+    `[tecgruas control] Upgrade de plano${recursoFinal ? ` — ${recursoFinal}` : ''}`,
   )}`
 
   if (compacto) {
@@ -93,7 +93,7 @@ export function AvisoUpgrade({
 
         <div className="bg-slate-50 rounded-2xl p-4 border border-slate-200 text-left space-y-2 text-xs">
           <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-            Fale com o Plantão AltGruas
+            Fale com o Plantão tecgruas
           </p>
           <p className="text-[11px] text-slate-500 leading-normal">
             No piloto a ampliação do plano é combinada diretamente com a nossa equipe — sem checkout

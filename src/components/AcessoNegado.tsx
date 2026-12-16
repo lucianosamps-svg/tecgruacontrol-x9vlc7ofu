@@ -43,7 +43,7 @@ export function AcessoNegado({
           <div className="flex items-center justify-between">
             <span className="font-bold text-slate-900">{definicao.nome}</span>
             <span className="font-mono text-[10px] text-slate-500 uppercase">
-              {definicao.lado === 'altgruas' ? 'AltGruas Interno' : 'Cliente'}
+              {definicao.lado === 'tecgruas' ? 'tecgruas Interno' : 'Cliente'}
             </span>
           </div>
           <p className="text-[11px] text-slate-500 pt-1 leading-normal">

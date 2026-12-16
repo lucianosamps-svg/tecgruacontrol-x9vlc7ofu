@@ -24,7 +24,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
           'Este é o app do seu equipamento. Aqui você acompanha a grua ou o elevador que você opera: prontuário, alertas e checklist.',
       },
@@ -49,7 +49,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
           'Este é o app das frentes de serviço que você acompanha. Aqui estão os equipamentos, os alertas e os POPs de comunicação.',
       },
@@ -74,7 +74,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
           'Você acompanha as obras designadas a você. Aqui você pede atendimento e assina o recebimento dos serviços executados.',
       },
@@ -82,7 +82,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
         numero: 2,
         titulo: 'Solicitar atendimento',
         texto:
-          'Equipamento da sua obra precisa de manutenção, montagem ou inspeção? Crie uma solicitação de atendimento. A AltGruas recebe e agenda.',
+          'Equipamento da sua obra precisa de manutenção, montagem ou inspeção? Crie uma solicitação de atendimento. A tecgruas recebe e agenda.',
       },
       {
         numero: 3,
@@ -99,9 +99,9 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
-          'Este é o painel da sua empresa no app da AltGruas. Equipamentos, obras, solicitações e usuários — tudo em um só lugar.',
+          'Este é o painel da sua empresa no app da tecgruas. Equipamentos, obras, solicitações e usuários — tudo em um só lugar.',
       },
       {
         numero: 2,
@@ -136,7 +136,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
           'Você é o responsável técnico. Aqui você valida os serviços executados nos equipamentos de elevação da sua empresa.',
       },
@@ -144,7 +144,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
         numero: 2,
         titulo: 'Valide os relatórios',
         texto:
-          'Os técnicos da AltGruas geram relatórios em campo. Confira checklist, fotos e observações, e valide com sua assinatura — isso fecha o ciclo do serviço.',
+          'Os técnicos da tecgruas geram relatórios em campo. Confira checklist, fotos e observações, e valide com sua assinatura — isso fecha o ciclo do serviço.',
       },
       {
         numero: 3,
@@ -167,7 +167,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
           'Você acompanha a segurança dos equipamentos de elevação da sua empresa. Aqui estão os relatórios, os POPs e os registros de campo.',
       },
@@ -175,7 +175,7 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
         numero: 2,
         titulo: 'Acompanhe os relatórios',
         texto:
-          'Os técnicos da AltGruas registram cada serviço com checklist, fotos e horários. Acompanhe os relatórios NR 18/35 da sua empresa.',
+          'Os técnicos da tecgruas registram cada serviço com checklist, fotos e horários. Acompanhe os relatórios NR 18/35 da sua empresa.',
       },
       {
         numero: 3,
@@ -198,9 +198,9 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
-          'Este é o app de campo da AltGruas. O que você registra aqui vira o prontuário do equipamento — por isso, registre tudo.',
+          'Este é o app de campo da tecgruas. O que você registra aqui vira o prontuário do equipamento — por isso, registre tudo.',
       },
       {
         numero: 2,
@@ -235,9 +235,9 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
-          'Este é o app de campo da AltGruas. O que você registra aqui vira o prontuário do equipamento — por isso, registre tudo.',
+          'Este é o app de campo da tecgruas. O que você registra aqui vira o prontuário do equipamento — por isso, registre tudo.',
       },
       {
         numero: 2,
@@ -298,13 +298,13 @@ export const ONBOARDING_PERFIS: Record<PerfilId, FluxoOnboardingPerfil> = {
   gestor: {
     perfilId: 'gestor',
     perfilNome: 'Gestor',
-    subtitulo: 'Gestão de clientes e equipe no lado AltGruas',
+    subtitulo: 'Gestão de clientes e equipe no lado tecgruas',
     telas: [
       {
         numero: 1,
-        titulo: 'Bem-vindo ao AltGruas Control',
+        titulo: 'Bem-vindo ao tecgruas control',
         texto:
-          'Como gestor do lado AltGruas, você coordena o cadastramento de clientes, obras, equipamentos e técnicos, acompanhando a evolução dos atendimentos.',
+          'Como gestor do lado tecgruas, você coordena o cadastramento de clientes, obras, equipamentos e técnicos, acompanhando a evolução dos atendimentos.',
       },
       {
         numero: 2,
@@ -343,13 +343,13 @@ export const DICAS_CONTEXTUAIS: Record<DicaContextualId, DefinicaoDicaContextual
     id: 'checkin_tecnico',
     titulo: 'Primeiro check-in',
     texto: 'O check-in registra hora e local. O cronômetro começa agora.',
-    perfilAlvo: 'técnicos AltGruas',
+    perfilAlvo: 'técnicos tecgruas',
   },
   foto_anexada_tecnico: {
     id: 'foto_anexada_tecnico',
     titulo: 'Primeira foto anexada',
     texto: 'A foto é a evidência do serviço. Anexe antes de concluir o checklist.',
-    perfilAlvo: 'técnicos AltGruas',
+    perfilAlvo: 'técnicos tecgruas',
   },
   assinatura_mestre: {
     id: 'assinatura_mestre',
@@ -425,7 +425,7 @@ export const FAQ_ADMINISTRADOR: ItemFaqAdmin[] = [
     numero: 7,
     pergunta: 'Como funciona o módulo "Documentos e Contratos"?',
     resposta:
-      'Armazena os documentos corporativos da AltGruas (CNPJ, certidões federais/estaduais/FGTS, ARTs e apólices), perfis e certificados dos técnicos habilitados, e os contratos com aditivos de cada construtora cliente. Construtoras com contrato ativo têm acesso direto e download ilimitado pelo portal, eliminando pedidos repetidos por WhatsApp ou e-mail.',
+      'Armazena os documentos corporativos da tecgruas (CNPJ, certidões federais/estaduais/FGTS, ARTs e apólices), perfis e certificados dos técnicos habilitados, e os contratos com aditivos de cada construtora cliente. Construtoras com contrato ativo têm acesso direto e download ilimitado pelo portal, eliminando pedidos repetidos por WhatsApp ou e-mail.',
   },
   {
     numero: 8,
@@ -454,7 +454,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 2,
       pergunta: 'Quais tipos de usuários posso cadastrar?',
       resposta:
-        'Como gestor do lado AltGruas, você pode cadastrar técnicos de manutenção e técnicos de diagnóstico para compor a equipe técnica de campo.',
+        'Como gestor do lado tecgruas, você pode cadastrar técnicos de manutenção e técnicos de diagnóstico para compor a equipe técnica de campo.',
     },
     {
       numero: 3,
@@ -469,13 +469,13 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 1,
       pergunta: 'Como solicitar cotação, atendimento ou serviço?',
       resposta:
-        'Acesse Solicitações (ou Portal do Cliente) → Nova Solicitação. Escolha o tipo desejado (Cotação comercial, Atendimento técnico ou Serviço com contrato), selecione o equipamento ou obra, descreva a necessidade e envie. A AltGruas recebe e responde pelo próprio app.',
+        'Acesse Solicitações (ou Portal do Cliente) → Nova Solicitação. Escolha o tipo desejado (Cotação comercial, Atendimento técnico ou Serviço com contrato), selecione o equipamento ou obra, descreva a necessidade e envie. A tecgruas recebe e responde pelo próprio app.',
     },
     {
       numero: 2,
       pergunta: 'Como aprovar solicitações da própria empresa?',
       resposta:
-        'No painel de Solicitações do Portal, você visualiza todas as solicitações abertas pelos colaboradores da sua construtora. Como representante legal, você tem permissão para aprovar, autorizar o direcionamento à AltGruas ou solicitar ajustes internos.',
+        'No painel de Solicitações do Portal, você visualiza todas as solicitações abertas pelos colaboradores da sua construtora. Como representante legal, você tem permissão para aprovar, autorizar o direcionamento à tecgruas ou solicitar ajustes internos.',
     },
     {
       numero: 3,
@@ -487,7 +487,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 4,
       pergunta: 'Onde ver os relatórios NR 18/35?',
       resposta:
-        'Acesse o menu Relatórios NR 18/35 (ou pela Ficha do Equipamento). Todos os atendimentos concluídos pela AltGruas geram relatórios detalhados com checklist, fotos comprobatórias, data, horário e assinaturas digitais.',
+        'Acesse o menu Relatórios NR 18/35 (ou pela Ficha do Equipamento). Todos os atendimentos concluídos pela tecgruas geram relatórios detalhados com checklist, fotos comprobatórias, data, horário e assinaturas digitais.',
     },
     {
       numero: 5,
@@ -499,7 +499,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 6,
       pergunta: 'Quem assina o relatório de atendimento?',
       resposta:
-        'A cadeia de assinatura funciona em 3 etapas: o técnico especialista da AltGruas gera o relatório em campo com fotos e checklist; o engenheiro da sua construtora valida e assina tecnicamente; e o mestre de obra assina o recebimento presencial do serviço.',
+        'A cadeia de assinatura funciona em 3 etapas: o técnico especialista da tecgruas gera o relatório em campo com fotos e checklist; o engenheiro da sua construtora valida e assina tecnicamente; e o mestre de obra assina o recebimento presencial do serviço.',
     },
   ],
 
@@ -508,13 +508,13 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 1,
       pergunta: 'Como validar e assinar relatórios como responsável técnico?',
       resposta:
-        'Acesse Relatórios NR 18/35, selecione o relatório emitido pelo técnico da AltGruas, revise o checklist de campo, fotos anexadas e observações. Clique no botão "Validar Relatório (Engenheiro)", insira seu CREA e confirme a assinatura digital técnica.',
+        'Acesse Relatórios NR 18/35, selecione o relatório emitido pelo técnico da tecgruas, revise o checklist de campo, fotos anexadas e observações. Clique no botão "Validar Relatório (Engenheiro)", insira seu CREA e confirme a assinatura digital técnica.',
     },
     {
       numero: 2,
       pergunta: 'Onde consultar a Matriz POP NeRo?',
       resposta:
-        'Os POPs NeRo agora ficam na ferramenta NeRo, produto separado do AltGruas Control. Aqui no app, a aba Projeto NeRo apresenta o produto e explica como conhecer as duas telas de procedimento.',
+        'Os POPs NeRo agora ficam na ferramenta NeRo, produto separado do tecgruas control. Aqui no app, a aba Projeto NeRo apresenta o produto e explica como conhecer as duas telas de procedimento.',
     },
     {
       numero: 3,
@@ -526,7 +526,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 4,
       pergunta: 'Quem assina o relatório de serviço?',
       resposta:
-        'O técnico da AltGruas gera o relatório com dados de campo; você (engenheiro responsável) valida e assina tecnicamente o cumprimento dos requisitos; e o mestre de obra assina o recebimento presencial na obra.',
+        'O técnico da tecgruas gera o relatório com dados de campo; você (engenheiro responsável) valida e assina tecnicamente o cumprimento dos requisitos; e o mestre de obra assina o recebimento presencial na obra.',
     },
   ],
 
@@ -562,7 +562,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 2,
       pergunta: 'Como assinar o recebimento do serviço?',
       resposta:
-        'Quando o técnico da AltGruas concluir o trabalho na sua obra e fizer o check-out, acesse Relatórios NR 18/35, abra o relatório correspondente e clique em "Assinar Recebimento (Mestre de Obra)". Isso comprova formalmente que o serviço foi entregue no canteiro.',
+        'Quando o técnico da tecgruas concluir o trabalho na sua obra e fizer o check-out, acesse Relatórios NR 18/35, abra o relatório correspondente e clique em "Assinar Recebimento (Mestre de Obra)". Isso comprova formalmente que o serviço foi entregue no canteiro.',
     },
     {
       numero: 3,
@@ -583,7 +583,7 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 2,
       pergunta: 'O que fazer se um item estiver fora do padrão?',
       resposta:
-        'Regra fundamental de segurança: NÃO OPERE! Marque o item como não conforme no checklist, registre a anomalia no app e comunique imediatamente o mestre de obra, sinaleiro e a equipe técnica da AltGruas.',
+        'Regra fundamental de segurança: NÃO OPERE! Marque o item como não conforme no checklist, registre a anomalia no app e comunique imediatamente o mestre de obra, sinaleiro e a equipe técnica da tecgruas.',
     },
     {
       numero: 3,
@@ -652,13 +652,13 @@ export const FAQ_POR_PERFIL: Record<Exclude<PerfilId, 'admin'>, ItemFaqAdmin[]> 
       numero: 2,
       pergunta: 'Como manter e revisar a Matriz POP NeRo?',
       resposta:
-        'A revisão e a edição dos POPs NeRo são feitas na ferramenta NeRo, produto separado do AltGruas Control. A aba Projeto NeRo apresenta o produto para quem ainda não o conhece.',
+        'A revisão e a edição dos POPs NeRo são feitas na ferramenta NeRo, produto separado do tecgruas control. A aba Projeto NeRo apresenta o produto para quem ainda não o conhece.',
     },
     {
       numero: 3,
       pergunta: 'Como o alerta alimenta a agenda e avisa o cliente?',
       resposta:
-        'Alertas criados com data futura geram automaticamente itens pendentes na agenda preventiva da AltGruas e exibem notificações no portal do cliente, permitindo antecipar paradas planejadas e cotações de peças.',
+        'Alertas criados com data futura geram automaticamente itens pendentes na agenda preventiva da tecgruas e exibem notificações no portal do cliente, permitindo antecipar paradas planejadas e cotações de peças.',
     },
   ],
 }

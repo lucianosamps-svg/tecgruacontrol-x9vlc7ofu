@@ -66,7 +66,7 @@ export function useInstallPromptState() {
   return { prompt, isStandalone, isIOS }
 }
 
-const DISMISS_KEY = 'altgruas_pwa_dismissed_v4'
+const DISMISS_KEY = 'tecgruas_pwa_dismissed_v4'
 
 export interface InstallPromptProps {
   /** Se habilitado, o banner flutuante automático só pode aparecer para usuários já autenticados */
@@ -229,12 +229,12 @@ export function InstallPrompt({ onlyAuthenticated = true }: InstallPromptProps) 
               <div className="flex items-center gap-3">
                 <img
                   src="/icones-v36/icon-192.png"
-                  alt="AltGruas Control"
+                  alt="tecgruas control"
                   className="w-11 h-11 rounded-xl object-contain shrink-0 shadow-lg border border-white/20 bg-[#0A1329]"
                 />
                 <div>
                   <p className="font-bold text-sm text-white leading-tight">
-                    Instalar AltGruas Control
+                    Instalar tecgruas control
                   </p>
                   <p className="text-xs text-white/80 leading-snug mt-0.5">
                     Adicione à área de trabalho ou celular para acesso rápido em campo e offline.
@@ -291,11 +291,11 @@ export function InstallPrompt({ onlyAuthenticated = true }: InstallPromptProps) 
           <DialogHeader>
             <img
               src="/icones-v36/icon-192.png"
-              alt="AltGruas Control"
+              alt="tecgruas control"
               className="w-14 h-14 rounded-2xl mx-auto mb-2 shadow-md border border-slate-200 bg-[#0E1B3B] object-contain"
             />
             <DialogTitle className="text-lg font-bold text-center text-[#0E1B3B]">
-              Instalar o AltGruas Control
+              Instalar o tecgruas control
             </DialogTitle>{' '}
             <DialogDescription className="text-xs text-center text-slate-500">
               O aplicativo é um PWA completo (Progressive Web App). Siga os passos conforme seu
@@ -318,7 +318,7 @@ export function InstallPrompt({ onlyAuthenticated = true }: InstallPromptProps) 
                 <li>
                   Ou clique no menu de <strong>três pontos (⋮)</strong> no canto superior do
                   navegador &gt; <strong>Salvar e Compartilhar</strong> (ou "Mais ferramentas") &gt;{' '}
-                  <strong>"Instalar AltGruas Control"</strong>.
+                  <strong>"Instalar tecgruas control"</strong>.
                 </li>
                 <li>
                   O ícone aparecerá diretamente na sua <strong>área de trabalho</strong> e no menu
@@ -342,7 +342,7 @@ export function InstallPrompt({ onlyAuthenticated = true }: InstallPromptProps) 
                   <strong>"Adicionar à tela inicial"</strong>.
                 </li>
                 <li>
-                  Confirme em <strong>"Instalar"</strong>. O ícone <strong>AltGruas</strong> será
+                  Confirme em <strong>"Instalar"</strong>. O ícone <strong>tecgruas</strong> será
                   fixado na tela do celular.
                 </li>
               </ul>

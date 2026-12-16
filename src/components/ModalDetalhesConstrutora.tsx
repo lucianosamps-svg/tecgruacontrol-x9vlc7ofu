@@ -256,7 +256,7 @@ export function ModalDetalhesConstrutora({
 
             <p className="text-[11px] text-slate-600 leading-relaxed">
               A marcação dessas caixas define automaticamente o perfil de acesso da construtora no
-              app. Responsável pela marcação: administração e gestão comercial da AltGruas.
+              app. Responsável pela marcação: administração e gestão comercial da tecgruas.
             </p>
 
             {editandoPerfil && canManageFleet ? (
@@ -272,7 +272,7 @@ export function ModalDetalhesConstrutora({
                     <div className="text-xs">
                       <span className="font-bold text-slate-900 block">Cliente da Base</span>
                       <span className="text-[11px] text-slate-500 leading-tight">
-                        Relacionamento comercial ativo com AltGruas ou Fator 4. Uso gratuito e
+                        Relacionamento comercial ativo com tecgruas ou Fator 4. Uso gratuito e
                         ilimitado.
                       </span>
                     </div>

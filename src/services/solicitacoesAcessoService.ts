@@ -26,7 +26,7 @@ export interface AtualizarStatusAcessoParams {
 }
 
 // Chave local de controle simples de taxa de envio anti-spam
-const STORAGE_RATE_KEY = 'altgruas_ultimo_envio_solicitacao_acesso'
+const STORAGE_RATE_KEY = 'tecgruas_ultimo_envio_solicitacao_acesso'
 const INTERVALO_MINIMO_MS = 15000 // 15 segundos entre envios do mesmo navegador
 
 /**
@@ -96,10 +96,10 @@ export async function criarSolicitacaoAcesso(
     if (error) {
       console.error('Erro ao registrar solicitação de acesso:', error)
       // Mensagem sempre visível ao solicitante (nunca falha em silêncio),
-      // sempre com os contatos fixos da AltGruas como plano B.
+      // sempre com os contatos fixos da tecgruas como plano B.
       const detalhe = error.message ? ` (${error.message})` : ''
       const msgAmigavel =
-        'Não foi possível registrar sua solicitação agora. Por favor, entre em contato direto com o Plantão AltGruas pelos contatos exibidos nesta tela.' +
+        'Não foi possível registrar sua solicitação agora. Por favor, entre em contato direto com o Plantão tecgruas pelos contatos exibidos nesta tela.' +
         detalhe
       return { ok: false, error: msgAmigavel }
     }
@@ -111,7 +111,7 @@ export async function criarSolicitacaoAcesso(
       // Ignora erro de storage restrito
     }
 
-    // 5. Dispara notificação assíncrona para a equipe AltGruas (Edge Function + Alerta)
+    // 5. Dispara notificação assíncrona para a equipe tecgruas (Edge Function + Alerta)
     dispararNotificacaoNovaSolicitacaoAcesso({
       nome: nomeLimpo,
       email: emailLimpo,
@@ -133,7 +133,7 @@ export async function criarSolicitacaoAcesso(
 }
 
 /**
- * Notificação ao Plantão AltGruas via Edge Function (suporte@altgruas.com.br).
+ * Notificação ao Plantão tecgruas via Edge Function (suporte@tecgruas.com.br).
  * NUNCA envia e-mail ao solicitante.
  */
 export async function dispararNotificacaoNovaSolicitacaoAcesso(payload: {

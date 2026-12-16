@@ -129,18 +129,18 @@ export function EquipamentoTagPublica() {
         </p>
         <Link to="/login">
           <Button className="bg-[#0E1B3B] hover:bg-[#0A1329] text-white font-bold text-xs">
-            Acessar AltGruas Control
+            Acessar tecgruas control
           </Button>
         </Link>
       </div>
     )
   }
 
-  const urlTag = `https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.codigo)}`
+  const urlTag = `https://app.tecgruas.com.br/e/${encodeURIComponent(equipamento.codigo)}`
 
   return (
     <div className="min-h-screen bg-[#ABBCE3] text-slate-900 font-sans pb-12">
-      {/* Topo Oficial AltGruas Control */}
+      {/* Topo Oficial tecgruas control */}
       <header className="bg-[#0E1B3B] text-white py-3.5 px-4 shadow-md sticky top-0 z-30 border-b-2 border-[#EA7A1E]">
         <div className="max-w-3xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -149,7 +149,7 @@ export function EquipamentoTagPublica() {
             </span>
             <div>
               <h1 className="font-black text-sm tracking-tight leading-none uppercase">
-                ALTGRUAS <span className="text-[#EA7A1E]">CONTROL</span>
+                TECGRUAS <span className="text-[#EA7A1E]">CONTROL</span>
               </h1>
               <span className="text-[10px] text-slate-300 font-medium">
                 Ficha Técnica do Equipamento • Rastreabilidade QR
@@ -217,7 +217,7 @@ export function EquipamentoTagPublica() {
           <div className="bg-white p-3 rounded-2xl border border-slate-200 shrink-0 shadow-sm self-center sm:self-auto flex flex-col items-center">
             <QRCodeSVG value={urlTag} size={110} fgColor="#0E1B3B" bgColor="#FFFFFF" />
             <span className="text-[10px] font-mono text-slate-400 mt-1 font-semibold">
-              app.altgruas.com.br
+              app.tecgruas.com.br
             </span>
           </div>
         </div>

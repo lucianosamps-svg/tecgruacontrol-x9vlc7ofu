@@ -270,7 +270,7 @@ export default function CentralCadastros() {
       <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3">
         <h3 className="font-bold text-sm text-slate-900 flex items-center gap-2">
           <ShieldCheck className="w-4 h-4 text-[#1D3A7C]" />
-          Boas Práticas de Governança Cadastral no AltGruas Control
+          Boas Práticas de Governança Cadastral no tecgruas control
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-600">
           <div className="p-3 bg-white rounded-2xl border border-slate-200/80">

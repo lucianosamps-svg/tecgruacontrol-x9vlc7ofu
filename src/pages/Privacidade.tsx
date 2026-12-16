@@ -15,7 +15,7 @@ import {
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { APP_VERSION } from '@/config/version'
 
 export default function Privacidade() {
@@ -30,7 +30,7 @@ export default function Privacidade() {
             </div>
             <div>
               <div className="flex items-baseline gap-1.5">
-                <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
+                <span className="font-extrabold text-lg text-white leading-none">tecgruas</span>
                 <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                   Control
                 </span>
@@ -71,7 +71,7 @@ export default function Privacidade() {
               Política de Privacidade & Tratamento de Dados
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
-              Versão 2.0 · Vigência: Novembro de 2026 · Plataforma AltGruas Control (v{APP_VERSION})
+              Versão 2.0 · Vigência: Novembro de 2026 · Plataforma tecgruas control (v{APP_VERSION})
             </p>
           </div>
 
@@ -82,10 +82,10 @@ export default function Privacidade() {
                 1. Visão Geral e Compromisso de Privacidade
               </h2>
               <p>
-                A <strong>AltGruas Equipamentos e Locações Ltda</strong> (em cooperação técnica com
+                A <strong>tecgruas Equipamentos e Locações Ltda</strong> (em cooperação técnica com
                 a <strong>Fator 4</strong>) tem o compromisso intransigente de resguardar a
                 privacidade, a integridade e a confidencialidade das informações tratadas na
-                plataforma <strong>AltGruas Control</strong>.
+                plataforma <strong>tecgruas control</strong>.
               </p>
               <p>
                 Esta Política de Privacidade descreve de forma transparente quais dados pessoais e
@@ -102,7 +102,7 @@ export default function Privacidade() {
                 2. Quais Dados Coletamos
               </h2>
               <p>
-                O AltGruas Control coleta exclusivamente as informações estritamente necessárias
+                O tecgruas control coleta exclusivamente as informações estritamente necessárias
                 para a gestão técnica, rastreabilidade operacional de canteiros e cumprimento de
                 requisitos normativos:
               </p>
@@ -175,7 +175,7 @@ export default function Privacidade() {
                 3. Finalidades do Tratamento e Bases Legais (LGPD)
               </h2>
               <p>
-                O tratamento de dados pessoais no AltGruas Control apoia-se em hipóteses legais
+                O tratamento de dados pessoais no tecgruas control apoia-se em hipóteses legais
                 taxativas do artigo 7º da LGPD:
               </p>
               <ul className="list-disc pl-5 space-y-2 text-slate-600">
@@ -210,7 +210,7 @@ export default function Privacidade() {
                 4. Compartilhamento Restrito de Informações
               </h2>
               <p>
-                A AltGruas segue política rigorosa de não comercialização de dados pessoais. O
+                A tecgruas segue política rigorosa de não comercialização de dados pessoais. O
                 compartilhamento ocorre exclusivamente nas seguintes hipóteses técnicas e
                 operacionais:
               </p>
@@ -322,18 +322,18 @@ export default function Privacidade() {
               </p>
               <div className="pt-2 text-xs text-slate-800 space-y-1">
                 <p>
-                  <strong>Entidade:</strong> AltGruas Equipamentos e Locações Ltda (em conjunto com
+                  <strong>Entidade:</strong> tecgruas Equipamentos e Locações Ltda (em conjunto com
                   Fator 4)
                 </p>
                 <p>
-                  <strong>E-mail institucional:</strong> {CONTATO_FIXO_ALTGRUAS.email}
+                  <strong>E-mail institucional:</strong> {CONTATO_FIXO_TECGRUAS.email}
                 </p>
                 <p>
                   <strong>Plantão de Atendimento Técnico:</strong>{' '}
-                  {CONTATO_FIXO_ALTGRUAS.telefoneFormatado} (WhatsApp / Chamada de voz)
+                  {CONTATO_FIXO_TECGRUAS.telefoneFormatado} (WhatsApp / Chamada de voz)
                 </p>
                 <p>
-                  <strong>Horário:</strong> {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
+                  <strong>Horário:</strong> {CONTATO_FIXO_TECGRUAS.horarioAtendimento}
                 </p>
               </div>
             </section>
@@ -357,7 +357,7 @@ export default function Privacidade() {
               </Link>
             </div>
             <span className="text-slate-500 font-medium">
-              © {new Date().getFullYear()} AltGruas Control · Gestão de Frota, Gruas e Elevadores
+              © {new Date().getFullYear()} tecgruas control · Gestão de Frota, Gruas e Elevadores
             </span>
           </div>
         </article>
@@ -365,7 +365,7 @@ export default function Privacidade() {
 
       {/* Rodapé institucional limpo */}
       <footer className="border-t border-slate-200 py-4 px-6 bg-white text-xs text-center text-slate-500">
-        © {new Date().getFullYear()} AltGruas Control · Apoio à rastreabilidade técnica NR-18 /
+        © {new Date().getFullYear()} tecgruas control · Apoio à rastreabilidade técnica NR-18 /
         NR-35 · Todos os direitos reservados.
       </footer>
     </div>

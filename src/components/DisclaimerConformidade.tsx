@@ -3,7 +3,7 @@ import { ShieldAlert } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 /**
- * Texto padrão de disclaimer acordado para o AltGruas Control (Diretriz NeRo).
+ * Texto padrão de disclaimer acordado para o tecgruas control (Diretriz NeRo).
  * Esclarece que os registros são apoio à rastreabilidade e controles normativos,
  * e que a liberação do equipamento depende de profissional habilitado e entrega técnica.
  */

@@ -2,11 +2,11 @@
   "colorOverridesByNodeId": {},
   "mindmap": {
     "version": "1",
-    "title": "Navegação AltGruas Control",
+    "title": "Navegação tecgruas control",
     "layoutMode": "distributed",
     "tree": {
       "id": "root",
-      "label": "AltGruas Control",
+      "label": "tecgruas control",
       "children": [
         {
           "id": "entrada",

@@ -6,7 +6,7 @@
 // vinculada, as listas ficam VAZIAS (nunca exibimos dados de terceiros).
 //
 // Regra NOVA (parceiro comercial): o papel 'gestor' NÃO é mais equipe interna
-// da AltGruas. Ele é um PARCEIRO COMERCIAL DE REGIÃO que vende o app para
+// da tecgruas. Ele é um PARCEIRO COMERCIAL DE REGIÃO que vende o app para
 // construtoras e recebe 40% de comissão. Ele vê SOMENTE a carteira dele — as
 // construtoras vinculadas a ele pelo admin (clientes.gestor_parceiro_id).
 // Gestor sem carteira não vê dado de cliente nenhum.
@@ -17,7 +17,7 @@
 //
 // v2/v3 (fail-safe): a decisão de escopar NÃO depende de reconhecer
 // exatamente o papel. Só é 'interno' quem está explicitamente na lista de
-// perfis AltGruas (admin e equipe técnica). Engenheiro também mantém visão
+// perfis tecgruas (admin e equipe técnica). Engenheiro também mantém visão
 // ampla (funções de validação que a matriz atribui a ele hoje). Qualquer outro
 // papel — incluindo desconhecidos, nulos ou variantes — é escopado: o pior
 // caso é uma lista vazia, nunca "todas as obras do sistema".
@@ -46,14 +46,14 @@ export interface EscopoCliente {
   carteiraGestorIds: string[]
 }
 
-/** Perfis internos AltGruas com visão global (lado AltGruas). */
+/** Perfis internos tecgruas com visão global (lado tecgruas). */
 const PERFIS_INTERNOS: PerfilId[] = ['admin', 'tecnico_manutencao', 'tecnico_diagnostico']
 
 /** Percentual de comissão do parceiro comercial sobre o valor mensal do serviço. */
 export const PERCENTUAL_COMISSAO_GESTOR = 0.4
 
 /**
- * Define se o usuário logado tem visão interna (AltGruas) ou escopada (cliente
+ * Define se o usuário logado tem visão interna (tecgruas) ou escopada (cliente
  * / parceiro comercial).
  */
 export function construirEscopoCliente(

@@ -268,12 +268,12 @@ export async function cadastrarUsuarioPeloAdmin(
       papel: params.papel,
       construtora_id: construtoraAlvoId,
       cliente_id: clienteAlvoId,
-      vinculo_tipo: construtoraAlvoId ? 'construtora' : 'altgruas',
+      vinculo_tipo: construtoraAlvoId ? 'construtora' : 'tecgruas',
       cargo_funcao: construtoraAlvoId
         ? obterLabelPapelOuCargo(params.papel)
         : params.papel === 'admin'
-          ? 'Administrador AltGruas'
-          : 'Técnico Especialista AltGruas',
+          ? 'Administrador tecgruas'
+          : 'Técnico Especialista tecgruas',
     }
     const { error: upsertErr } = await supabase
       .from('profiles')
@@ -362,7 +362,7 @@ export async function confirmarUsuarioPeloAdmin(params: {
 }
 
 /**
- * Redefine a senha de um usuário pelo Administrador/Gestor da AltGruas,
+ * Redefine a senha de um usuário pelo Administrador/Gestor da tecgruas,
  * invocando a Edge Function "admin-reset-user-password" com privilégios de Service Role.
  * A senha atual NUNCA é lida ou exibida — apenas definida como nova.
  */

@@ -27,7 +27,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { Badge } from '@/components/ui/badge'
 import { ModalTutorialOrcamento } from '@/components/ModalTutorialOrcamento'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import {
   getGruaBindingRule,
   resolveGruaCapacities,
@@ -49,7 +49,7 @@ import { descreverEspecificacaoTecnica } from '@/types/cotacao'
  *
  * Substitui o antigo bloco de contatos/opções de contato: o cliente descreve a
  * necessidade em 4 etapas e o pedido é gravado como cotação comercial no banco
- * do AltGruas Control (não vai por WhatsApp nem por e-mail — o comercial é
+ * do tecgruas control (não vai por WhatsApp nem por e-mail — o comercial é
  * notificado pelo próprio sistema).
  *
  * Origem do desenho: projeto "Portal de Orçamentos e Propostas", adaptado ao
@@ -275,7 +275,7 @@ export default function PortalOrcamento() {
 
       if (res?.error || !res?.solicitacao) {
         setErro(
-          'Não foi possível registrar sua solicitação agora. Tente novamente em instantes — se persistir, fale com o plantão AltGruas.',
+          'Não foi possível registrar sua solicitação agora. Tente novamente em instantes — se persistir, fale com o plantão tecgruas.',
         )
         return
       }
@@ -326,7 +326,7 @@ export default function PortalOrcamento() {
                 Solicitação de orçamento enviada
               </h2>
               <p className="text-sm text-slate-600 max-w-lg mx-auto mt-2 leading-relaxed">
-                Seu pedido foi registrado no AltGruas Control e a equipe comercial já foi avisada. A
+                Seu pedido foi registrado no tecgruas control e a equipe comercial já foi avisada. A
                 resposta com valor e proposta aparece aqui no portal, na tela de Solicitações.
               </p>
             </div>
@@ -372,7 +372,7 @@ export default function PortalOrcamento() {
           </h2>
           <p className="text-xs md:text-sm text-slate-500">
             Descreva a necessidade da sua obra em quatro etapas. O pedido vai direto para o time
-            comercial da AltGruas.
+            comercial da tecgruas.
           </p>
         </div>
         <div className="flex items-center gap-2 self-start sm:self-auto">
@@ -764,7 +764,7 @@ export default function PortalOrcamento() {
               <Building2 className="w-4 h-4 text-[#FF9742]" /> Dados do solicitante e da obra
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
-              Identificação validada no AltGruas Control.
+              Identificação validada no tecgruas control.
             </CardDescription>
           </CardHeader>
           <CardContent className="p-5 md:p-6 space-y-4">
@@ -1011,7 +1011,7 @@ export default function PortalOrcamento() {
               <FileText className="w-4 h-4 text-[#FF9742]" /> Confira antes de enviar
             </CardTitle>
             <CardDescription className="text-xs text-slate-600">
-              O pedido vai direto para o time comercial da AltGruas.
+              O pedido vai direto para o time comercial da tecgruas.
             </CardDescription>
           </CardHeader>
           <CardContent className="p-5 md:p-6 space-y-4">
@@ -1105,7 +1105,7 @@ export default function PortalOrcamento() {
       <div className="flex flex-col sm:flex-row items-center justify-between gap-2 pt-2 border-t border-slate-200 text-[11px] text-slate-500">
         <span className="flex items-center gap-1.5">
           <HelpCircle className="w-3.5 h-3.5 text-slate-400" />
-          Dúvida técnica? Plantão AltGruas: {CONTATO_FIXO_ALTGRUAS.telefoneFormatado}
+          Dúvida técnica? Plantão tecgruas: {CONTATO_FIXO_TECGRUAS.telefoneFormatado}
         </span>
         <span className="flex items-center gap-1.5">
           <Phone className="w-3.5 h-3.5 text-slate-400" />

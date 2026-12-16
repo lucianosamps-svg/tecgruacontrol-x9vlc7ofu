@@ -2,7 +2,7 @@ import { ItemManifestoPacote, PacoteFechamento } from '@/types/documentosContrat
 
 /**
  * Utilitário para exportação de pacotes de fechamento de contrato:
- * 1. Gera PDF consolidado / Dossiê de Apresentação com capa oficial AltGruas, índice de documentos corporativos,
+ * 1. Gera PDF consolidado / Dossiê de Apresentação com capa oficial tecgruas, índice de documentos corporativos,
  *    fichas dos técnicos escalados, validades e QR Codes/links diretos.
  * 2. Gera download compactado simulado/real com links e manifesto dos arquivos para envio.
  */
@@ -177,8 +177,8 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
   <div class="header">
     <div class="brand">
       <div>
-        <h1 class="logo-text">ALTGRUAS CONTROL</h1>
-        <span class="sub-brand">Hub Digital de Elevação · Fator 4 / AltGruas</span>
+        <h1 class="logo-text">TECGRUAS CONTROL</h1>
+        <span class="sub-brand">Hub Digital de Elevação · Fator 4 / tecgruas</span>
       </div>
     </div>
     <div style="text-align: right;">
@@ -190,7 +190,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
   <div class="capa-box">
     <h2 class="capa-title">PACOTE DE FECHAMENTO DE CONTRATO & LIBERAÇÃO DE ACESSO À OBRA</h2>
     <p style="margin: 0; font-size: 10pt; color: #31487F;">
-      Conjunto documental oficial composto por documentos corporativos da AltGruas, contrato assinado e certificados dos técnicos habilitados escalados para atuação no canteiro.
+      Conjunto documental oficial composto por documentos corporativos da tecgruas, contrato assinado e certificados dos técnicos habilitados escalados para atuação no canteiro.
     </p>
 
     <div class="meta-grid">
@@ -234,7 +234,7 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
       : ''
   }
 
-  <div class="secao-titulo">2. Biblioteca Corporativa da Empresa (AltGruas)</div>
+  <div class="secao-titulo">2. Biblioteca Corporativa da Empresa (tecgruas)</div>
   ${
     docsEmpresa.length === 0
       ? '<p style="font-size: 9pt; color: #4463AB;">Nenhum documento corporativo selecionado.</p>'
@@ -324,11 +324,11 @@ export function gerarDossieImpressaoHtml(pacote: PacoteFechamento): string {
 
   <div class="aviso-normativo">
     <strong>Aviso Normativo de Responsabilidade Técnica (Regra NeRo):</strong><br>
-    O aplicativo <strong>AltGruas Control</strong> organiza controles documentais e alerta vencimentos de forma preventiva para apoiar a rastreabilidade conforme NR-18 e NR-35. O sistema não atesta nem substitui a validade jurídica dos órgãos emissores — o documento válido é sempre a via original autenticada e a data impressa pelo órgão emissor (CREA, Ministério do Trabalho, instituições de ensino e clínicas ocupacionais).
+    O aplicativo <strong>tecgruas control</strong> organiza controles documentais e alerta vencimentos de forma preventiva para apoiar a rastreabilidade conforme NR-18 e NR-35. O sistema não atesta nem substitui a validade jurídica dos órgãos emissores — o documento válido é sempre a via original autenticada e a data impressa pelo órgão emissor (CREA, Ministério do Trabalho, instituições de ensino e clínicas ocupacionais).
   </div>
 
   <div class="footer">
-    <div>AltGruas Control · Hub Digital de Elevação · Fator 4 Locação e Montagem</div>
+    <div>tecgruas control · Hub Digital de Elevação · Fator 4 Locação e Montagem</div>
     <div>Documento gerado eletronicamente em ${dataHoje} às ${new Date().toLocaleTimeString('pt-BR')}</div>
   </div>
 
@@ -361,7 +361,7 @@ export function imprimirOuSalvarDossiePacote(pacote: PacoteFechamento) {
  */
 export function baixarManifestoPacote(pacote: PacoteFechamento) {
   const linhas: string[] = []
-  linhas.push(`ALTGRUAS CONTROL - MANIFESTO DO PACOTE DE FECHAMENTO`)
+  linhas.push(`TECGRUAS CONTROL - MANIFESTO DO PACOTE DE FECHAMENTO`)
   linhas.push(`Código: ${pacote.codigo} | Versão: v${pacote.versaoPacote}`)
   linhas.push(`Cliente: ${pacote.construtoraNome || 'Construtora'}`)
   linhas.push(`Contrato: ${pacote.contratoNumero || 'Vigente'}`)
@@ -385,7 +385,7 @@ export function baixarManifestoPacote(pacote: PacoteFechamento) {
   })
 
   linhas.push(`----------------------------------------------------------------------`)
-  linhas.push(`AVISO LEGAL: AltGruas Control apoia a rastreabilidade NR-18/NR-35.`)
+  linhas.push(`AVISO LEGAL: tecgruas control apoia a rastreabilidade NR-18/NR-35.`)
   linhas.push(`A validade jurídica reside no documento oficial emitido.`)
 
   const blob = new Blob([linhas.join('\n')], { type: 'text/plain;charset=utf-8' })

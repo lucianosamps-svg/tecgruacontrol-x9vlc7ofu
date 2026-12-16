@@ -88,9 +88,9 @@ export function ModalGerenciarObras({ open, onOpenChange, construtora }: ModalGe
       setObraParaFicha(null)
       setObraParaMover(null)
     }
-    window.addEventListener('altgruas:session-expired', handleSessionExpired)
+    window.addEventListener('tecgruas:session-expired', handleSessionExpired)
     return () => {
-      window.removeEventListener('altgruas:session-expired', handleSessionExpired)
+      window.removeEventListener('tecgruas:session-expired', handleSessionExpired)
     }
   }, [onOpenChange])
 

@@ -50,7 +50,7 @@ export function TelaSemPerfil() {
             Conta sem perfil definido
           </h1>
           <p className="text-sm text-slate-600 leading-relaxed">
-            Sua conta ainda não foi configurada pela AltGruas. Fale com o administrador.
+            Sua conta ainda não foi configurada pela tecgruas. Fale com o administrador.
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export function TelaSemPerfil() {
           </div>
           <p className="text-[11px] text-slate-500 leading-normal pt-1">
             Por política de segurança, apenas usuários com perfil ativo cadastrado pela equipe
-            AltGruas podem navegar no aplicativo. Assim que o administrador definir seu papel
+            tecgruas podem navegar no aplicativo. Assim que o administrador definir seu papel
             (Técnico, Gestor, SST, Operador, etc.), seu acesso será liberado automaticamente.
           </p>
         </div>
@@ -98,7 +98,7 @@ export function TelaSemPerfil() {
         {/* Rodapé institucional */}
         <div className="pt-2 border-t border-slate-100 flex items-center justify-center gap-1.5 text-[11px] text-slate-400 font-medium">
           <HelpCircle className="w-3.5 h-3.5" />
-          <span>AltGruas Control · Suporte e Gestão de Frotas</span>
+          <span>tecgruas control · Suporte e Gestão de Frotas</span>
         </div>
       </div>
     </div>

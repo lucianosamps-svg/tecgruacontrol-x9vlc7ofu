@@ -385,7 +385,7 @@ export async function salvarRankingModelo(
     exige_especialista: Boolean(ranking.exigeEspecialista),
     observacao_tecnica_interna: ranking.observacaoTecnicaInterna?.trim() || '',
     versao_ranking: ranking.versaoRanking?.trim() || 'v1.0',
-    autor_ultima_revisao: ranking.autorUltimaRevisao?.trim() || 'Equipe Técnica AltGruas',
+    autor_ultima_revisao: ranking.autorUltimaRevisao?.trim() || 'Equipe Técnica tecgruas',
     data_ultima_revisao: ranking.dataUltimaRevisao || new Date().toISOString().split('T')[0],
     updated_at: new Date().toISOString(),
   }

@@ -21,7 +21,7 @@ import {
 } from '@/services/simulacaoPerfisService'
 
 // ============================================================================
-// SELETOR DE PERFIL — a solução OFICIAL do AltGruas Control.
+// SELETOR DE PERFIL — a solução OFICIAL do tecgruas control.
 //
 // Exclusivo do administrador. Ao escolher um perfil, o sistema troca a sessão
 // de verdade (sai do admin, entra no perfil) de forma OCULTA: nenhuma tela de
@@ -84,7 +84,7 @@ export function SeletorPerfilHeader() {
     }
   }
 
-  const perfisAltgruas = PERFIS_SISTEMA.filter((p) => p.lado === 'altgruas')
+  const perfisTecgruas = PERFIS_SISTEMA.filter((p) => p.lado === 'tecgruas')
   const perfisCliente = PERFIS_SISTEMA.filter((p) => p.lado === 'cliente')
 
   return (
@@ -142,7 +142,7 @@ export function SeletorPerfilHeader() {
             >
               <div
                 className={`w-2 h-2 rounded-full ${
-                  perfilAtual.lado === 'altgruas' ? 'bg-[#1D3A7C]' : 'bg-[#F48224]'
+                  perfilAtual.lado === 'tecgruas' ? 'bg-[#1D3A7C]' : 'bg-[#F48224]'
                 }`}
               />
               <div className="flex flex-col text-left leading-none">
@@ -170,9 +170,9 @@ export function SeletorPerfilHeader() {
             </div>
 
             <DropdownMenuLabel className="text-[10px] uppercase tracking-wider font-extrabold text-[#1D3A7C] px-2 py-1">
-              Lado AltGruas ({perfisAltgruas.length})
+              Lado tecgruas ({perfisTecgruas.length})
             </DropdownMenuLabel>
-            {perfisAltgruas.map((perfil) => (
+            {perfisTecgruas.map((perfil) => (
               <DropdownMenuItem
                 key={perfil.id}
                 onClick={() => entrar(perfil.id)}

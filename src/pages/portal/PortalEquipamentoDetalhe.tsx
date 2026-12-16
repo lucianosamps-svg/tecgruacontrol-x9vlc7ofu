@@ -263,7 +263,7 @@ export default function PortalEquipamentoDetalhe() {
               title="Clique para ampliar o QR Code de rastreabilidade"
             >
               <QRCodeSVG
-                value={`https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
+                value={`https://app.tecgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
                 size={54}
                 fgColor="#0E1B3B"
                 bgColor="#FFFFFF"
@@ -299,7 +299,7 @@ export default function PortalEquipamentoDetalhe() {
           <div>
             <span className="text-slate-400 block text-[11px]">Dono / Proprietário</span>
             <strong className="text-[#1D3A7C] block truncate">
-              {equipamento.proprietarioNome || 'AltGruas'}
+              {equipamento.proprietarioNome || 'tecgruas'}
             </strong>
           </div>
           <div>
@@ -317,7 +317,7 @@ export default function PortalEquipamentoDetalhe() {
           <div>
             <span className="text-slate-400 block text-[11px]">Responsável Técnico</span>
             <strong className="text-slate-800">
-              {equipamento.responsavelTecnico || 'AltGruas Engenharia'}
+              {equipamento.responsavelTecnico || 'tecgruas Engenharia'}
             </strong>
           </div>
         </div>
@@ -385,7 +385,7 @@ export default function PortalEquipamentoDetalhe() {
               <Clock className="w-8 h-8 text-slate-300 mx-auto" />
               <p className="text-sm font-bold text-slate-700">Nenhum evento registrado</p>
               <p className="text-xs text-slate-400">
-                Os registros de manutenção preventiva, corretiva e laudos feitos pela AltGruas serão
+                Os registros de manutenção preventiva, corretiva e laudos feitos pela tecgruas serão
                 listados aqui cronologicamente.
               </p>
             </div>
@@ -555,7 +555,7 @@ export default function PortalEquipamentoDetalhe() {
               <FileText className="w-8 h-8 text-slate-300 mx-auto" />
               <p className="text-sm font-bold text-slate-700">Nenhum documento anexado</p>
               <p className="text-xs text-slate-400">
-                Laudos, ARTs e manuais técnicos serão disponibilizados pela engenharia da AltGruas.
+                Laudos, ARTs e manuais técnicos serão disponibilizados pela engenharia da tecgruas.
               </p>
             </div>
           ) : (
@@ -627,7 +627,7 @@ export default function PortalEquipamentoDetalhe() {
                         onClick={(e) => {
                           if (!doc.nomeArquivo.startsWith('http')) {
                             e.preventDefault()
-                            alert('Visualização do documento arquivado pela AltGruas.')
+                            alert('Visualização do documento arquivado pela tecgruas.')
                           }
                         }}
                         className="text-xs font-bold text-[#142857] hover:text-[#FF9742] flex items-center gap-1"
@@ -754,7 +754,7 @@ export default function PortalEquipamentoDetalhe() {
 
           <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex flex-col items-center justify-center space-y-3 my-2">
             <QRCodeSVG
-              value={`https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
+              value={`https://app.tecgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`}
               size={180}
               fgColor="#0E1B3B"
               bgColor="#AABBE4"
@@ -767,7 +767,7 @@ export default function PortalEquipamentoDetalhe() {
                 {equipamento.fabricante} {equipamento.modelo}
               </p>
               <p className="font-mono text-[9px] text-slate-400 break-all select-all pt-1">
-                https://app.altgruas.com.br/e/{equipamento.numeroSerie}
+                https://app.tecgruas.com.br/e/{equipamento.numeroSerie}
               </p>
             </div>
           </div>

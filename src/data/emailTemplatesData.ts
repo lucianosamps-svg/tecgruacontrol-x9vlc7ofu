@@ -16,14 +16,14 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
     descricao:
       'Disparado quando um novo técnico ou gestor é cadastrado e precisa validar o e-mail para ativar o acesso.',
     abaSupabase: 'Confirm signup',
-    assuntoSugerido: 'Confirme seu acesso — AltGruas Control',
-    remetenteSugerido: 'AltGruas Control',
+    assuntoSugerido: 'Confirme seu acesso — tecgruas control',
+    remetenteSugerido: 'tecgruas control',
     htmlContent: `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confirme seu acesso — AltGruas Control</title>
+  <title>Confirme seu acesso — tecgruas control</title>
 </head>
 <body style="margin: 0; padding: 0; background-color: #AABBE4; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #172442; -webkit-font-smoothing: antialiased; line-height: 1.6;">
   <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #AABBE4; padding: 32px 16px;">
@@ -51,7 +51,7 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
                 </tr>
               </table>
               <h1 style="margin: 0; font-size: 24px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.5px; line-height: 1.2;">
-                AltGruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
+                tecgruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
               </h1>
               <p style="margin: 6px 0 0 0; font-size: 12px; color: #AABBE4; letter-spacing: 0.3px; font-weight: 500;">
                 Gestão de Frota, Gruas &amp; Elevadores de Cremalheira
@@ -64,7 +64,7 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
                 Olá{{ if .Data.nome }}, <strong>{{ .Data.nome }}</strong>{{ end }}!
               </h2>
               <p style="margin: 0 0 16px 0; font-size: 14px; color: #243764; line-height: 1.6;">
-                Você foi cadastrado no sistema <strong>AltGruas Control</strong> com o e-mail <strong style="color: #142857;">{{ .Email }}</strong>.
+                Você foi cadastrado no sistema <strong>tecgruas control</strong> com o e-mail <strong style="color: #142857;">{{ .Email }}</strong>.
               </p>
               <p style="margin: 0 0 24px 0; font-size: 14px; color: #243764; line-height: 1.6;">
                 Para liberar o seu acesso à plataforma de gestão de equipamentos, ordens de serviço em campo e apoio à organização de controles conforme NR-18 / NR-35, confirme seu endereço de e-mail clicando no botão abaixo:
@@ -107,7 +107,7 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
                 Este e-mail é destinado exclusivamente ao usuário cadastrado. Se você não solicitou este acesso, ignore esta mensagem com segurança.
               </p>
               <p style="margin: 6px 0 0 0; font-size: 11px; font-weight: 600; color: #142857;">
-                AltGruas Control &bull; Rastreabilidade e Manutenção de Gruas e Elevadores
+                tecgruas control &bull; Rastreabilidade e Manutenção de Gruas e Elevadores
               </p>
             </td>
           </tr>
@@ -115,7 +115,7 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
         <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 580px; margin-top: 16px;">
           <tr>
             <td align="center" style="font-size: 11px; color: #7E96CE; line-height: 1.5;">
-              AltGruas Locação &amp; Manutenção de Equipamentos de Obra<br>
+              tecgruas Locação &amp; Manutenção de Equipamentos de Obra<br>
               Ambiente protegido &bull; NR-18 / NR-35
             </td>
           </tr>
@@ -125,12 +125,12 @@ export const EMAIL_TEMPLATES: EmailTemplateItem[] = [
   </table>
 </body>
 </html>`,
-    textContent: `AltGruas Control — Confirmação de Cadastro
+    textContent: `tecgruas control — Confirmação de Cadastro
 ===========================================
 
 Olá{{ if .Data.nome }}, {{ .Data.nome }}{{ end }}!
 
-Você foi cadastrado no sistema AltGruas Control com o e-mail: {{ .Email }}
+Você foi cadastrado no sistema tecgruas control com o e-mail: {{ .Email }}
 
 Para liberar o seu acesso à plataforma de gestão de frota, manutenção de gruas/cremalheiras e controles conforme NR-18 / NR-35, confirme seu e-mail acessando o link abaixo:
 
@@ -142,7 +142,7 @@ Código: {{ .Token }}
 Este link é pessoal e intransferível. Se você não solicitou este acesso, desconsidere esta mensagem com segurança.
 
 Atenciosamente,
-Equipe AltGruas Control
+Equipe tecgruas control
 Rastreabilidade e Manutenção de Equipamentos`,
   },
   {
@@ -151,14 +151,14 @@ Rastreabilidade e Manutenção de Equipamentos`,
     descricao:
       'Enviado quando o usuário solicita esquecimento de senha ou um administrador dispara recuperação de acesso.',
     abaSupabase: 'Reset password',
-    assuntoSugerido: 'Redefinição de Senha — AltGruas Control',
-    remetenteSugerido: 'AltGruas Control',
+    assuntoSugerido: 'Redefinição de Senha — tecgruas control',
+    remetenteSugerido: 'tecgruas control',
     htmlContent: `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Redefinição de Senha — AltGruas Control</title>
+  <title>Redefinição de Senha — tecgruas control</title>
 </head>
 <body style="margin: 0; padding: 0; background-color: #AABBE4; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #172442; -webkit-font-smoothing: antialiased; line-height: 1.6;">
   <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #AABBE4; padding: 32px 16px;">
@@ -186,7 +186,7 @@ Rastreabilidade e Manutenção de Equipamentos`,
                 </tr>
               </table>
               <h1 style="margin: 0; font-size: 24px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.5px; line-height: 1.2;">
-                AltGruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
+                tecgruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
               </h1>
               <p style="margin: 6px 0 0 0; font-size: 12px; color: #AABBE4; letter-spacing: 0.3px; font-weight: 500;">
                 Redefinição Segura de Credenciais de Acesso
@@ -199,7 +199,7 @@ Rastreabilidade e Manutenção de Equipamentos`,
                 Redefinição de Senha
               </h2>
               <p style="margin: 0 0 16px 0; font-size: 14px; color: #243764; line-height: 1.6;">
-                Recebemos uma solicitação para redefinir a senha da sua conta vinculada ao e-mail <strong style="color: #142857;">{{ .Email }}</strong> no <strong>AltGruas Control</strong>.
+                Recebemos uma solicitação para redefinir a senha da sua conta vinculada ao e-mail <strong style="color: #142857;">{{ .Email }}</strong> no <strong>tecgruas control</strong>.
               </p>
               <p style="margin: 0 0 24px 0; font-size: 14px; color: #243764; line-height: 1.6;">
                 Para cadastrar uma nova senha e restabelecer seu acesso, clique no botão seguro abaixo:
@@ -239,7 +239,7 @@ Rastreabilidade e Manutenção de Equipamentos`,
           <tr>
             <td style="background-color: #AABBE4; padding: 20px 32px; border-top: 1px solid #ACBCE2; text-align: center;">
               <p style="margin: 0; font-size: 11px; color: #4463AB; line-height: 1.5;">
-                AltGruas Control &bull; Gestão de Frota e Manutenção Técnica
+                tecgruas control &bull; Gestão de Frota e Manutenção Técnica
               </p>
             </td>
           </tr>
@@ -247,7 +247,7 @@ Rastreabilidade e Manutenção de Equipamentos`,
         <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 580px; margin-top: 16px;">
           <tr>
             <td align="center" style="font-size: 11px; color: #7E96CE; line-height: 1.5;">
-              AltGruas Locação &amp; Manutenção de Equipamentos de Obra
+              tecgruas Locação &amp; Manutenção de Equipamentos de Obra
             </td>
           </tr>
         </table>
@@ -256,10 +256,10 @@ Rastreabilidade e Manutenção de Equipamentos`,
   </table>
 </body>
 </html>`,
-    textContent: `AltGruas Control — Redefinição de Senha
+    textContent: `tecgruas control — Redefinição de Senha
 =======================================
 
-Recebemos uma solicitação para redefinir a senha da sua conta associada ao e-mail {{ .Email }} no AltGruas Control.
+Recebemos uma solicitação para redefinir a senha da sua conta associada ao e-mail {{ .Email }} no tecgruas control.
 
 Para cadastrar uma nova senha, utilize o link seguro abaixo:
 {{ .ConfirmationURL }}
@@ -270,7 +270,7 @@ Código: {{ .Token }}
 Caso você não tenha solicitado esta troca, pode ignorar esta mensagem com total segurança. Sua senha permanecerá a mesma.
 
 Atenciosamente,
-Equipe AltGruas Control
+Equipe tecgruas control
 Gestão de Frota e Manutenção Técnica`,
   },
   {
@@ -279,14 +279,14 @@ Gestão de Frota e Manutenção Técnica`,
     descricao:
       'Disparado quando um administrador convida diretamente um técnico ou engenheiro por e-mail no painel.',
     abaSupabase: 'Invite user',
-    assuntoSugerido: 'Convite para a Equipe — AltGruas Control',
-    remetenteSugerido: 'AltGruas Control',
+    assuntoSugerido: 'Convite para a Equipe — tecgruas control',
+    remetenteSugerido: 'tecgruas control',
     htmlContent: `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Convite para a Equipe — AltGruas Control</title>
+  <title>Convite para a Equipe — tecgruas control</title>
 </head>
 <body style="margin: 0; padding: 0; background-color: #AABBE4; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #172442; -webkit-font-smoothing: antialiased; line-height: 1.6;">
   <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #AABBE4; padding: 32px 16px;">
@@ -314,7 +314,7 @@ Gestão de Frota e Manutenção Técnica`,
                 </tr>
               </table>
               <h1 style="margin: 0; font-size: 24px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.5px; line-height: 1.2;">
-                AltGruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
+                tecgruas <span style="color: #FF9742; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 2px;">Control</span>
               </h1>
               <p style="margin: 6px 0 0 0; font-size: 12px; color: #AABBE4; letter-spacing: 0.3px; font-weight: 500;">
                 Convite Corporativo &bull; Gestão de Gruas e Elevadores
@@ -324,10 +324,10 @@ Gestão de Frota e Manutenção Técnica`,
           <tr>
             <td style="padding: 36px 32px 28px 32px;">
               <h2 style="margin: 0 0 16px 0; font-size: 20px; font-weight: 700; color: #142857; line-height: 1.3;">
-                Você foi convidado para a equipe AltGruas!
+                Você foi convidado para a equipe tecgruas!
               </h2>
               <p style="margin: 0 0 16px 0; font-size: 14px; color: #243764; line-height: 1.6;">
-                A administração do <strong>AltGruas Control</strong> cadastrou um convite para você ingressar no sistema com o e-mail <strong style="color: #142857;">{{ .Email }}</strong>.
+                A administração do <strong>tecgruas control</strong> cadastrou um convite para você ingressar no sistema com o e-mail <strong style="color: #142857;">{{ .Email }}</strong>.
               </p>
               <p style="margin: 0 0 24px 0; font-size: 14px; color: #243764; line-height: 1.6;">
                 Ao aceitar o convite, você poderá cadastrar sua senha de acesso e começar a registrar ou acompanhar a frota, atendimentos de campo e manutenções.
@@ -350,7 +350,7 @@ Gestão de Frota e Manutenção Técnica`,
           <tr>
             <td style="background-color: #AABBE4; padding: 20px 32px; border-top: 1px solid #ACBCE2; text-align: center;">
               <p style="margin: 0; font-size: 11px; color: #4463AB; line-height: 1.5;">
-                AltGruas Control &bull; Rastreabilidade e Manutenção NR-18 / NR-35
+                tecgruas control &bull; Rastreabilidade e Manutenção NR-18 / NR-35
               </p>
             </td>
           </tr>
@@ -358,7 +358,7 @@ Gestão de Frota e Manutenção Técnica`,
         <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 580px; margin-top: 16px;">
           <tr>
             <td align="center" style="font-size: 11px; color: #7E96CE; line-height: 1.5;">
-              AltGruas Locação &amp; Manutenção de Equipamentos de Obra
+              tecgruas Locação &amp; Manutenção de Equipamentos de Obra
             </td>
           </tr>
         </table>
@@ -367,10 +367,10 @@ Gestão de Frota e Manutenção Técnica`,
   </table>
 </body>
 </html>`,
-    textContent: `AltGruas Control — Convite para a Equipe
+    textContent: `tecgruas control — Convite para a Equipe
 =========================================
 
-Você foi convidado para ingressar no AltGruas Control com o e-mail: {{ .Email }}
+Você foi convidado para ingressar no tecgruas control com o e-mail: {{ .Email }}
 
 Para aceitar o convite e definir sua senha de acesso ao sistema de gestão de gruas e elevadores, clique no link abaixo:
 
@@ -379,7 +379,7 @@ Para aceitar o convite e definir sua senha de acesso ao sistema de gestão de gr
 Se você não esperava por este convite, pode ignorar esta mensagem com total segurança.
 
 Atenciosamente,
-Equipe AltGruas Control
+Equipe tecgruas control
 Rastreabilidade e Manutenção de Equipamentos`,
   },
 ]

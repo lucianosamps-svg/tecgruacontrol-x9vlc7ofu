@@ -32,8 +32,8 @@ import {
 import {
   PAPEL_PRETENDIDO_ACESSO_MAP,
   STATUS_SOLICITACAO_ACESSO_MAP,
-  CONTATO_FIXO_ALTGRUAS,
-} from '@/data/contatoAltGruasData'
+  CONTATO_FIXO_TECGRUAS,
+} from '@/data/contatotecgruasData'
 import { ModalNovoUsuario, UsuarioCriadoSucessoInfo } from '@/components/ModalNovoUsuario'
 import { ModalConviteUsuario, ConviteUsuarioTarget } from '@/components/ModalConviteUsuario'
 import { Button } from '@/components/ui/button'
@@ -203,7 +203,7 @@ export function SecaoSolicitacoesAcesso() {
     const nomeAlvo = dadosPredefinidosUsuario?.nome || info.nome
 
     if (solicitacaoId) {
-      const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin AltGruas'
+      const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin tecgruas'
       const res = await atualizarStatusSolicitacaoAcesso({
         id: solicitacaoId,
         status: 'convertida',
@@ -253,7 +253,7 @@ export function SecaoSolicitacoesAcesso() {
   // Concluir convite: marca como 'aprovada' (convite enviado)
   const handleConfirmarConviteEnviado = async () => {
     if (!solicitacaoParaConvite) return
-    const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin AltGruas'
+    const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin tecgruas'
     const res = await atualizarStatusSolicitacaoAcesso({
       id: solicitacaoParaConvite.id,
       status: 'aprovada',
@@ -288,7 +288,7 @@ export function SecaoSolicitacoesAcesso() {
 
     setProcessandoRecusa(true)
     try {
-      const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin AltGruas'
+      const respNome = profile?.nome || user?.email?.split('@')[0] || 'Admin tecgruas'
       const res = await atualizarStatusSolicitacaoAcesso({
         id: solicitacaoParaRecusar.id,
         status: 'recusada',
@@ -332,14 +332,14 @@ export function SecaoSolicitacoesAcesso() {
         <div className="space-y-1">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EA7A1E]/20 text-[#EA7A1E] text-[11px] font-bold uppercase tracking-wider">
             <UserCheck className="w-3.5 h-3.5" />
-            Controle de Cadastro AltGruas
+            Controle de Cadastro tecgruas
           </div>
           <h3 className="text-lg md:text-xl font-black tracking-tight">
             Fila de Solicitações de Acesso ao App
           </h3>
           <p className="text-xs text-slate-200 max-w-2xl leading-relaxed">
             Pedidos recebidos pelo formulário público na tela de login. Conforme a regra de
-            governança, <strong>nenhuma conta é criada automaticamente</strong>: a AltGruas avalia,
+            governança, <strong>nenhuma conta é criada automaticamente</strong>: a tecgruas avalia,
             cria o usuário pré-preenchido ou despacha o convite oficial.
           </p>
         </div>
@@ -628,8 +628,8 @@ export function SecaoSolicitacoesAcesso() {
                       <div className="text-[11px] text-slate-500 flex items-center gap-1.5">
                         <Clock className="w-3.5 h-3.5 text-slate-400" />
                         <span>
-                          Contato Plantão AltGruas:{' '}
-                          <strong>{CONTATO_FIXO_ALTGRUAS.telefoneFormatado}</strong>
+                          Contato Plantão tecgruas:{' '}
+                          <strong>{CONTATO_FIXO_TECGRUAS.telefoneFormatado}</strong>
                         </span>
                       </div>
 
@@ -748,7 +748,7 @@ export function SecaoSolicitacoesAcesso() {
           <div className="space-y-3 py-2 text-xs">
             <div className="p-3 bg-amber-50 rounded-xl border border-amber-200 text-amber-900 leading-relaxed text-[11px]">
               O motivo da recusa é de registro obrigatório para controle de conformidade e histórico
-              cadastral da AltGruas.
+              cadastral da tecgruas.
             </div>
 
             <div>

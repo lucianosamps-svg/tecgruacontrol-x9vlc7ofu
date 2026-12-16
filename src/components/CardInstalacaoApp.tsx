@@ -89,14 +89,14 @@ export function CardInstalacaoApp() {
       <div className="flex flex-col sm:flex-row sm:items-center gap-4">
         <img
           src="/icones-v36/icon-192.png"
-          alt="AltGruas Control"
+          alt="tecgruas control"
           className="w-12 h-12 rounded-xl object-contain shrink-0 bg-[#0A1329] border border-white/20 shadow-md"
         />
 
         <div className="flex-1 min-w-0 space-y-1">
           <div className="flex items-center gap-2 flex-wrap">
             <h3 className="text-sm sm:text-base font-black tracking-tight">
-              Instalar o AltGruas Control no seu aparelho
+              Instalar o tecgruas control no seu aparelho
             </h3>
             {estado === 'instalado' && (
               <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-400/20 text-emerald-100 text-[10px] font-bold uppercase tracking-wider">
@@ -210,7 +210,7 @@ export function CardInstalacaoApp() {
                 Clique no ícone de <strong>instalação</strong> na barra de endereços.
               </li>
               <li>
-                Ou use o menu <strong>⋮</strong> &gt; <strong>Instalar AltGruas Control</strong>.
+                Ou use o menu <strong>⋮</strong> &gt; <strong>Instalar tecgruas control</strong>.
               </li>
               <li>
                 O atalho entra na <strong>área de trabalho</strong> e no menu Iniciar.

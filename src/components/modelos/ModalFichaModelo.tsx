@@ -55,7 +55,7 @@ interface ModalFichaModeloProps {
   modelo: ModeloEquipamento | null
   inventarioItens: InventarioItem[]
   onSalvo: () => void
-  perfilAltGruas: 'admin' | 'tecnico_manutencao' | 'tecnico_diagnostico'
+  perfiltecgruas: 'admin' | 'tecnico_manutencao' | 'tecnico_diagnostico'
 }
 
 export function ModalFichaModelo({
@@ -64,14 +64,14 @@ export function ModalFichaModelo({
   modelo,
   inventarioItens,
   onSalvo,
-  perfilAltGruas,
+  perfiltecgruas,
 }: ModalFichaModeloProps) {
   // Matriz de permissão:
   // admin: edita identificação, ranking, listas
   // tecnico_manutencao: edita ranking e listas
   // tecnico_diagnostico: edita só ranking
-  const podeEditarIdentificacao = perfilAltGruas === 'admin'
-  const podeEditarListas = perfilAltGruas === 'admin' || perfilAltGruas === 'tecnico_manutencao'
+  const podeEditarIdentificacao = perfiltecgruas === 'admin'
+  const podeEditarListas = perfiltecgruas === 'admin' || perfiltecgruas === 'tecnico_manutencao'
   const podeEditarRanking = true // admin, tecnico_manutencao e tecnico_diagnostico podem editar ranking
 
   const [abaAtiva, setAbaAtiva] = useState<'identificacao' | 'ranking' | 'ferramentas' | 'epis'>(
@@ -524,13 +524,13 @@ export function ModalFichaModelo({
             </div>
           )}
 
-          {/* ABA 2: RANKING DE MONTAGEM E DESMONTAGEM (RESTRITO ALTGRUAS) */}
+          {/* ABA 2: RANKING DE MONTAGEM E DESMONTAGEM (RESTRITO TECGRUAS) */}
           {abaAtiva === 'ranking' && (
             <div className="space-y-4">
               <div className="p-3 bg-amber-50/80 border border-amber-200 rounded-xl flex items-start gap-2.5">
                 <Award className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
                 <div className="text-xs text-amber-900 leading-relaxed">
-                  <strong>Restrito à Equipe AltGruas:</strong> Este ranking técnico NUNCA é exibido
+                  <strong>Restrito à Equipe tecgruas:</strong> Este ranking técnico NUNCA é exibido
                   em propostas comerciais, orçamentos, relatórios de clientes ou exports em PDF. É
                   utilizado para planejamento operacional, alocação de equipe técnica e controle de
                   risco.
@@ -732,7 +732,7 @@ export function ModalFichaModelo({
                       onChange={(e) => setRankingAtual({ exigeEspecialista: e.target.checked })}
                       className="rounded border-slate-300 text-[#1D3A7C] w-4 h-4"
                     />
-                    Exige Especialista AltGruas
+                    Exige Especialista tecgruas
                   </label>
                 </div>
               </div>
@@ -740,7 +740,7 @@ export function ModalFichaModelo({
               {/* Observação técnica interna e controle de versão */}
               <div>
                 <Label className="text-xs font-bold text-slate-700">
-                  Observação Técnica Interna (Restrita à equipe AltGruas)
+                  Observação Técnica Interna (Restrita à equipe tecgruas)
                 </Label>
                 <Textarea
                   rows={2}

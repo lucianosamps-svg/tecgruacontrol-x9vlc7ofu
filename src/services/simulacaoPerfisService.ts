@@ -1,4 +1,4 @@
-// Serviço da SIMULAÇÃO DE PERFIL OFICIAL do AltGruas Control.
+// Serviço da SIMULAÇÃO DE PERFIL OFICIAL do tecgruas control.
 //
 // Como funciona (regra do Samps, 18/11/2026):
 //   O seletor de perfil do TOPO DO HEADER é exclusivo do administrador. Ao
@@ -22,7 +22,7 @@ export const APP = 'control'
 
 /** Rótulo amigável por perfil (o backend já manda `rotulo`, isto é fallback). */
 export const ROTULO_PAPEL_SIMULACAO: Record<string, string> = {
-  admin: 'Administrador AltGruas',
+  admin: 'Administrador tecgruas',
   gestor: 'Gestor credenciado',
   representante_legal: 'Representante legal',
   engenheiro: 'Engenheiro',
@@ -49,7 +49,7 @@ export interface PersonaSimulacao {
 // ---------- sessão do admin (refresh token, nunca senha) ----------
 // Vai para sessionStorage porque `iniciarSimulacao` recarrega a página: memória
 // de módulo não sobrevive ao reload e sem isso o "voltar ao admin" quebrava.
-const CHAVE_REFRESH_ADMIN = 'altgruas_admin_refresh_simulacao'
+const CHAVE_REFRESH_ADMIN = 'tecgruas_admin_refresh_simulacao'
 const CHAVE_SIMULACAO = 'simulacao_perfil_ativo'
 const CHAVE_ROTULO = 'simulacao_rotulo_ativo'
 

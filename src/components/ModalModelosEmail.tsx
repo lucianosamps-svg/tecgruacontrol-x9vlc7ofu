@@ -55,8 +55,8 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
   const htmlParaPreview = templateAtual.htmlContent
     .replace(/\{\{\s*if\s*\.Data\.nome\s*\}\}(.*?)\{\{\s*end\s*\}\}/gis, '$1')
     .replace(/\{\{\s*\.Data\.nome\s*\}\}/g, 'Carlos Mota (Técnico)')
-    .replace(/\{\{\s*\.Email\s*\}\}/g, 'carlos.mota@altgruas.com.br')
-    .replace(/\{\{\s*\.ConfirmationURL\s*\}\}/g, 'https://app.altgruas.com.br/#confirmacao-exemplo')
+    .replace(/\{\{\s*\.Email\s*\}\}/g, 'carlos.mota@tecgruas.com.br')
+    .replace(/\{\{\s*\.ConfirmationURL\s*\}\}/g, 'https://app.tecgruas.com.br/#confirmacao-exemplo')
     .replace(/\{\{\s*\.Token\s*\}\}/g, '849201')
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -70,7 +70,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
               </div>
               <div>
                 <DialogTitle className="text-lg md:text-xl font-extrabold text-white flex items-center gap-2">
-                  Modelos de E-mail — AltGruas Control
+                  Modelos de E-mail — tecgruas control
                   <Badge className="bg-[#EA7A1E] text-white text-[10px] font-bold border-0">
                     Nível 1 Ativo
                   </Badge>
@@ -106,7 +106,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
               </p>
               <p className="text-[11px] text-slate-600 mt-0.5">
                 O Supabase envia mensagens automáticas com o remetente oficial exibido como{' '}
-                <strong className="text-[#0E1B3B]">"AltGruas Control"</strong>.
+                <strong className="text-[#0E1B3B]">"tecgruas control"</strong>.
               </p>
             </div>
           </div>
@@ -126,13 +126,13 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
               <p className="font-bold text-emerald-900">
                 Domínio Próprio Hostinger:{' '}
                 <code className="text-[#0E1B3B] font-mono font-bold bg-white px-1.5 py-0.5 rounded border border-emerald-200">
-                  app.altgruas.com.br
+                  app.tecgruas.com.br
                 </code>
               </p>
               <p className="text-[11px] text-emerald-800 mt-0.5">
                 Para que confirmações e recuperações de senha funcionem neste endereço, adicione{' '}
                 <code className="font-mono bg-white px-1 rounded border border-emerald-200">
-                  https://app.altgruas.com.br/**
+                  https://app.tecgruas.com.br/**
                 </code>{' '}
                 em <strong>Authentication &gt; URL Configuration &gt; Redirect URLs</strong> no
                 Dashboard Supabase.
@@ -142,7 +142,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
           <Button
             size="sm"
             variant="outline"
-            onClick={() => copiarTexto('https://app.altgruas.com.br/**', 'Redirect URL')}
+            onClick={() => copiarTexto('https://app.tecgruas.com.br/**', 'Redirect URL')}
             className="h-7 text-[11px] border-emerald-300 bg-white hover:bg-emerald-100 text-emerald-900 shrink-0 font-semibold gap-1"
           >
             <Copy className="w-3 h-3 text-emerald-700" />
@@ -301,7 +301,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
                     <div className="bg-slate-200/80 px-4 py-2 border-b border-slate-300/80 flex items-center justify-between text-[11px] text-slate-600">
                       <span>Preview simulado (dados de exemplo)</span>
                       <span className="font-mono text-[10px]">
-                        De: AltGruas Control &lt;noreply@mail...&gt;
+                        De: tecgruas control &lt;noreply@mail...&gt;
                       </span>
                     </div>
                     <div className="p-4 md:p-6 overflow-x-auto flex justify-center">
@@ -373,7 +373,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
               </li>
               <li>
                 Em <strong>Email Settings</strong>, defina o <strong>Sender Name</strong> como{' '}
-                <code>AltGruas Control</code>.
+                <code>tecgruas control</code>.
               </li>
               <li>
                 Abra a aba correspondente ao modelo desejado (ex:{' '}
@@ -388,7 +388,7 @@ export function ModalModelosEmail({ open, onOpenChange }: ModalModelosEmailProps
               </li>
               <li>
                 Em <strong>Authentication &gt; URL Configuration &gt; Redirect URLs</strong>,
-                adicione <code>https://app.altgruas.com.br/**</code> (mantendo também os endereços
+                adicione <code>https://app.tecgruas.com.br/**</code> (mantendo também os endereços
                 goskip.app).
               </li>
             </ol>

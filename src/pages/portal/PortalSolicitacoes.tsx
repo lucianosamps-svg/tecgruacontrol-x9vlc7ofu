@@ -35,9 +35,9 @@ import {
   TIPOS_SOLICITACAO_MAP,
   STATUS_SOLICITACAO_MAP,
   URGENCIA_MAP,
-} from '@/data/contatoAltGruasData'
+} from '@/data/contatotecgruasData'
 import { uploadArquivoSupabase } from '@/services/prontuarioService'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -185,7 +185,7 @@ export default function PortalSolicitacoes() {
           ? 'Abertura de Orçamento enviada com sucesso!'
           : 'Solicitação de Serviço enviada com sucesso!',
         {
-          description: 'A equipe técnica AltGruas foi notificada e já pode analisar o pedido.',
+          description: 'A equipe técnica tecgruas foi notificada e já pode analisar o pedido.',
         },
       )
 
@@ -261,7 +261,7 @@ export default function PortalSolicitacoes() {
                   className="bg-orange-100/80 text-orange-800 border-orange-300 font-semibold text-[11px] px-2 py-0.5 flex items-center gap-1"
                 >
                   <Sparkles className="w-3 h-3 text-orange-600" />
-                  Área Comercial AltGruas
+                  Área Comercial tecgruas
                 </Badge>
               </div>
               <h3 className="text-base sm:text-lg font-bold text-[#101F42] tracking-tight leading-snug">
@@ -286,11 +286,11 @@ export default function PortalSolicitacoes() {
           <div className="mt-4 pt-3 border-t border-orange-200/60 text-[11px] text-slate-600 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
             <span className="flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-slate-400" />
-              Retorno do comercial: {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
+              Retorno do comercial: {CONTATO_FIXO_TECGRUAS.horarioAtendimento}
             </span>
             <span className="flex items-center gap-1.5 font-semibold text-[#101F42]">
               <AlertTriangle className="w-3.5 h-3.5 text-[#EA7A1E]" />
-              Urgência ou quebra em canteiro? Ligue: {CONTATO_FIXO_ALTGRUAS.telefoneFormatado}
+              Urgência ou quebra em canteiro? Ligue: {CONTATO_FIXO_TECGRUAS.telefoneFormatado}
             </span>
           </div>
         </CardContent>
@@ -355,7 +355,7 @@ export default function PortalSolicitacoes() {
                         </p>
                         <p className="text-[11px] text-slate-500">
                           Para manutenções e intervenções já amparadas pelo contrato de
-                          locação/manutenção AltGruas.
+                          locação/manutenção tecgruas.
                         </p>
                       </div>
                     </label>
@@ -587,7 +587,7 @@ export default function PortalSolicitacoes() {
                   ) : (
                     <>
                       <Upload className="w-4 h-4 text-[#FF9742]" />
-                      <span>Enviar Solicitação à AltGruas</span>
+                      <span>Enviar Solicitação à tecgruas</span>
                     </>
                   )}
                 </Button>
@@ -790,7 +790,7 @@ export default function PortalSolicitacoes() {
                         <div className="flex items-center justify-between">
                           <span className="text-xs font-black text-amber-950 uppercase tracking-wider flex items-center gap-1.5">
                             <DollarSign className="w-4 h-4 text-[#FF9742]" />
-                            Resposta & Proposta de Orçamento da AltGruas
+                            Resposta & Proposta de Orçamento da tecgruas
                           </span>
                           {sol.valorOrcamento !== undefined && (
                             <span className="text-sm font-black text-amber-900 bg-amber-200/80 px-2.5 py-0.5 rounded-lg">

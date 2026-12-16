@@ -207,7 +207,7 @@ export async function criarSolicitacaoServico(
       updatedAt: data.updated_at,
     }
 
-    // Disparar notificação em segundo plano para a equipe AltGruas (não bloqueia UI)
+    // Disparar notificação em segundo plano para a equipe tecgruas (não bloqueia UI)
     dispararNotificacaoNovaSolicitacao(nova).catch((notifErr) => {
       console.warn('Aviso ao disparar notificação da nova solicitação:', notifErr)
     })
@@ -337,7 +337,7 @@ export async function excluirSolicitacaoServico(id: string): Promise<boolean> {
   }
 }
 
-// Disparo de notificação por e-mail para a equipe AltGruas via Edge Function
+// Disparo de notificação por e-mail para a equipe tecgruas via Edge Function
 export async function dispararNotificacaoNovaSolicitacao(
   solicitacao: SolicitacaoServico,
 ): Promise<{ success: boolean; error?: string }> {

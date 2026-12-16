@@ -21,7 +21,7 @@ import {
   ExternalLink,
 } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { abrirFerramentaOrcamento, ROTA_ORCAMENTO_INTERNA } from '@/config/links'
 
 export interface ModalTutorialOrcamentoProps {
@@ -30,7 +30,7 @@ export interface ModalTutorialOrcamentoProps {
   onIrParaSolicitacao?: () => void
 }
 
-export const CHAVE_STORAGE_TUTORIAL_ORCAMENTO = 'altgruas_popup_tutorial_orcamento_visto'
+export const CHAVE_STORAGE_TUTORIAL_ORCAMENTO = 'tecgruas_popup_tutorial_orcamento_visto'
 
 export function ModalTutorialOrcamento({
   open,
@@ -74,7 +74,7 @@ export function ModalTutorialOrcamento({
       }}
     >
       <DialogContent className="max-w-xl p-0 overflow-hidden rounded-2xl border-2 border-[#142857]/20 shadow-2xl bg-white max-h-[92vh] flex flex-col">
-        {/* Topo com gradiente corporativo AltGruas */}
+        {/* Topo com gradiente corporativo tecgruas */}
         <div className="bg-gradient-to-r from-[#142857] via-[#102044] to-[#FF9742] text-white p-5 sm:p-6 relative">
           <button
             type="button"
@@ -96,7 +96,7 @@ export function ModalTutorialOrcamento({
               Solicitação e Orçamento Técnico
             </DialogTitle>
             <DialogDescription className="text-slate-100 text-xs sm:text-sm mt-1">
-              Entenda em 3 passos rápidos como solicitar serviços ou locação na AltGruas
+              Entenda em 3 passos rápidos como solicitar serviços ou locação na tecgruas
             </DialogDescription>
           </DialogHeader>
 
@@ -186,7 +186,7 @@ export function ModalTutorialOrcamento({
                   </h4>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Ao confirmar o envio, sua solicitação é gravada diretamente na fila de
-                    Solicitações do AltGruas Control, classificada como <strong>Orçamento</strong> e
+                    Solicitações do tecgruas control, classificada como <strong>Orçamento</strong> e
                     pronta para análise comercial e de engenharia.
                   </p>
                 </div>
@@ -217,7 +217,7 @@ export function ModalTutorialOrcamento({
                   </h4>
                   <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                     Você recebe o número de protocolo do atendimento na tela de confirmação, com
-                    atalho direto para o WhatsApp do Plantão AltGruas e opção clara de voltar ao
+                    atalho direto para o WhatsApp do Plantão tecgruas e opção clara de voltar ao
                     início ou painel.
                   </p>
                 </div>
@@ -225,11 +225,11 @@ export function ModalTutorialOrcamento({
 
               <div className="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-2.5 text-xs">
                 <div className="font-bold text-slate-900">
-                  Contatos diretos do Plantão AltGruas:
+                  Contatos diretos do Plantão tecgruas:
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                   <a
-                    href={`https://wa.me/${CONTATO_FIXO_ALTGRUAS.whatsappRaw}?text=${encodeURIComponent('Olá, gostaria de solicitar um orçamento técnico.')}`}
+                    href={`https://wa.me/${CONTATO_FIXO_TECGRUAS.whatsappRaw}?text=${encodeURIComponent('Olá, gostaria de solicitar um orçamento técnico.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-1.5 p-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold transition-colors"
@@ -238,14 +238,14 @@ export function ModalTutorialOrcamento({
                     <span className="truncate">WhatsApp</span>
                   </a>
                   <a
-                    href={`tel:${CONTATO_FIXO_ALTGRUAS.telefoneRaw}`}
+                    href={`tel:${CONTATO_FIXO_TECGRUAS.telefoneRaw}`}
                     className="flex items-center gap-1.5 p-2 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 font-semibold transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-sky-600 shrink-0" />
-                    <span className="truncate">{CONTATO_FIXO_ALTGRUAS.telefoneFormatado}</span>
+                    <span className="truncate">{CONTATO_FIXO_TECGRUAS.telefoneFormatado}</span>
                   </a>
                   <a
-                    href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}?subject=Solicita%C3%A7%C3%A3o%20de%20Or%C3%A7amento`}
+                    href={`mailto:${CONTATO_FIXO_TECGRUAS.email}?subject=Solicita%C3%A7%C3%A3o%20de%20Or%C3%A7amento`}
                     className="flex items-center gap-1.5 p-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 font-semibold transition-colors"
                   >
                     <Mail className="w-3.5 h-3.5 text-slate-600 shrink-0" />

@@ -1,4 +1,4 @@
-// White-label e Licenciamento da Marca (AltGruas Control)
+// White-label e Licenciamento da Marca (tecgruas control)
 // Preço por faixa de frota (tabela de 26/10/2026):
 //   Start (1–5 eq) R$ 590 · Pro (6–15) R$ 1.290 · Enterprise (16–40) R$ 2.190
 //   + marca própria R$ 490 / 890 / 1.290 · setup R$ 2.900 · 40+ sob consulta
@@ -177,8 +177,8 @@ export const mapearAssinatura = (row: any): AssinaturaWhitelabel => ({
   brandNome: row.brand_nome || '',
   brandLogoUrl: row.brand_logo_url || '',
   brandCor: row.brand_cor || '#142857',
-  chavePixAdmin: row.chave_pix_admin || 'financeiro@altgruas.com.br',
-  titularPixAdmin: row.titular_pix_admin || 'AltGruas Equipamentos e Locações Ltda',
+  chavePixAdmin: row.chave_pix_admin || 'financeiro@tecgruas.com.br',
+  titularPixAdmin: row.titular_pix_admin || 'tecgruas Equipamentos e Locações Ltda',
   bancoPixAdmin: row.banco_pix_admin || 'Banco do Brasil / Chave E-mail',
   observacoes: row.observacoes || '',
   criadoPorId: row.criado_por_id || null,
@@ -462,7 +462,7 @@ export const marcarPagamentoRecebidoAdmin = async (
       data_pagamento: new Date().toISOString().split('T')[0],
       forma_pagamento: params.formaPagamento || 'pix',
       status: 'confirmado',
-      confirmado_por_nome: params.confirmadoPorNome || 'Administrador AltGruas',
+      confirmado_por_nome: params.confirmadoPorNome || 'Administrador tecgruas',
       confirmado_em: new Date().toISOString(),
       data_proximo_vencimento: dataProximoVencimentoStr,
       observacoes: params.observacoes || 'Pagamento confirmado manualmente pelo admin',
@@ -492,7 +492,7 @@ export const informarComprovantePagamento = async (
     valorInformado = ass?.valor_mensal == null ? null : Number(ass.valor_mensal)
   }
   if (valorInformado == null || valorInformado <= 0) {
-    throw new Error('Não foi possível determinar o valor do ciclo. Fale com a AltGruas.')
+    throw new Error('Não foi possível determinar o valor do ciclo. Fale com a tecgruas.')
   }
 
   const { error } = await client.from('pagamentos_licenca').insert([

@@ -30,7 +30,7 @@ export async function uploadDocumentoContrato(
     const fileName = `${pasta}/${Date.now()}_${cleanName}`
 
     const { error: uploadError } = await supabase.storage
-      .from('altgruas-arquivos')
+      .from('tecgruas-arquivos')
       .upload(fileName, file, {
         cacheControl: '3600',
         upsert: true,
@@ -43,7 +43,7 @@ export async function uploadDocumentoContrato(
 
     const {
       data: { publicUrl },
-    } = supabase.storage.from('altgruas-arquivos').getPublicUrl(fileName)
+    } = supabase.storage.from('tecgruas-arquivos').getPublicUrl(fileName)
 
     return { url: publicUrl, nomeArquivo: file.name, error: null }
   } catch (err) {
@@ -770,7 +770,7 @@ export async function carregarPacotesFechamento(
     arquivoConsolidadoUrl: p.arquivo_consolidado_url || '',
     arquivoConsolidadoNome: p.arquivo_consolidado_nome || '',
     criadoPorId: p.criado_por_id,
-    criadoPorNome: p.criado_por_nome || 'Administrador AltGruas',
+    criadoPorNome: p.criado_por_nome || 'Administrador tecgruas',
     createdAt: p.created_at,
     updatedAt: p.updated_at,
   }))
@@ -796,7 +796,7 @@ export async function salvarPacoteFechamento(
     arquivo_consolidado_url: pacote.arquivoConsolidadoUrl || '',
     arquivo_consolidado_nome: pacote.arquivoConsolidadoNome || '',
     criado_por_id: pacote.criadoPorId || null,
-    criado_por_nome: pacote.criadoPorNome || 'Administrador AltGruas',
+    criado_por_nome: pacote.criadoPorNome || 'Administrador tecgruas',
     updated_at: new Date().toISOString(),
   }
 
@@ -893,7 +893,7 @@ export async function carregarEnviosDocumentos(construtoraId?: string): Promise<
     versaoEnviada: e.versao_enviada || 1,
     resumoItens: Array.isArray(e.resumo_itens) ? e.resumo_itens : [],
     enviadoPorId: e.enviado_por_id,
-    enviadoPorNome: e.enviado_por_nome || 'Administrador AltGruas',
+    enviadoPorNome: e.enviado_por_nome || 'Administrador tecgruas',
     statusEnvio: e.status_envio || 'disponivel_portal',
     observacoes: e.observacoes || '',
     createdAt: e.created_at,
@@ -916,7 +916,7 @@ export async function registrarEnvioDocumento(
     versao_enviada: envio.versaoEnviada || 1,
     resumo_itens: envio.resumoItens || [],
     enviado_por_id: envio.enviadoPorId || null,
-    enviado_por_nome: envio.enviadoPorNome || 'Administrador AltGruas',
+    enviado_por_nome: envio.enviadoPorNome || 'Administrador tecgruas',
     status_envio: envio.statusEnvio || 'disponivel_portal',
     observacoes: envio.observacoes || '',
     created_at: new Date().toISOString(),
@@ -1069,7 +1069,7 @@ export function calcularAlertasVencimento(
   hoje.setHours(0, 0, 0, 0)
   const itens: AlertaVencimentoItem[] = []
 
-  // Documentos corporativos da AltGruas (só versões atuais)
+  // Documentos corporativos da tecgruas (só versões atuais)
   for (const doc of docs) {
     if (
       doc.semValidade ||
@@ -1094,7 +1094,7 @@ export function calcularAlertasVencimento(
         id: `doc-${doc.id}`,
         origem: 'documento_empresa',
         titulo: doc.nome,
-        referenciaNome: 'AltGruas Equipamentos',
+        referenciaNome: 'tecgruas Equipamentos',
         categoriaOuCurso: doc.categoria,
         dataVencimento: doc.dataVencimento,
         diasParaVencer: diffDias,

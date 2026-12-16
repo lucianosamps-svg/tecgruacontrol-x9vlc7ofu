@@ -38,7 +38,7 @@ export function ModelosEquipamentoPage() {
   const { profile } = useAuth()
   const papel = profile?.papel || ''
 
-  // REQUISITO 5: O item "Modelos" só aparece para os 3 perfis AltGruas:
+  // REQUISITO 5: O item "Modelos" só aparece para os 3 perfis tecgruas:
   // - Administrador ('admin')
   // - Técnico especialista de manutenção ('tecnico_manutencao' ou 'tecnico')
   // - Técnico de diagnóstico e avaliação de risco ('tecnico_diagnostico')
@@ -50,7 +50,7 @@ export function ModelosEquipamentoPage() {
     papel === 'tecnico'
 
   // Normalização do perfil para subcomponentes
-  const perfilAltGruas: 'admin' | 'tecnico_manutencao' | 'tecnico_diagnostico' =
+  const perfiltecgruas: 'admin' | 'tecnico_manutencao' | 'tecnico_diagnostico' =
     papel === 'admin'
       ? 'admin'
       : papel === 'tecnico_diagnostico'
@@ -98,7 +98,7 @@ export function ModelosEquipamentoPage() {
     return (
       <AcessoNegado
         moduloNome="Modelos de Equipamento"
-        mensagem="O módulo de Modelos de Equipamento é restrito à equipe técnica AltGruas."
+        mensagem="O módulo de Modelos de Equipamento é restrito à equipe técnica tecgruas."
       />
     )
   }
@@ -188,7 +188,7 @@ export function ModelosEquipamentoPage() {
           </Button>
 
           {/* Botão Novo Modelo (apenas admin pode criar novo modelo de equipamento) */}
-          {perfilAltGruas === 'admin' && (
+          {perfiltecgruas === 'admin' && (
             <Button
               onClick={handleNovoModelo}
               className="bg-[#1D3A7C] hover:bg-[#162C5F] text-white font-bold text-xs h-9 px-4 rounded-xl shadow-xs gap-1.5"
@@ -362,7 +362,7 @@ export function ModelosEquipamentoPage() {
                       </span>
                     </div>
 
-                    {/* Ranking de Montagem (Restrito AltGruas) */}
+                    {/* Ranking de Montagem (Restrito tecgruas) */}
                     {rankingMont && badgeMont ? (
                       <div className="pt-2 border-t border-slate-200 space-y-1.5">
                         <div className="flex items-center justify-between">
@@ -439,7 +439,7 @@ export function ModelosEquipamentoPage() {
                     Abrir Ficha do Modelo
                   </Button>
 
-                  {perfilAltGruas === 'admin' && (
+                  {perfiltecgruas === 'admin' && (
                     <Button
                       size="sm"
                       variant="ghost"
@@ -464,7 +464,7 @@ export function ModelosEquipamentoPage() {
         modelo={modeloSelecionado}
         inventarioItens={inventarioItens}
         onSalvo={carregarDados}
-        perfilAltGruas={perfilAltGruas}
+        perfiltecgruas={perfiltecgruas}
       />
 
       {/* MODAL DE INVENTÁRIO SIMPLES */}
@@ -473,7 +473,7 @@ export function ModelosEquipamentoPage() {
         onOpenChange={setModalInventarioOpen}
         itens={inventarioItens}
         onAtualizado={carregarDados}
-        podeEditar={perfilAltGruas === 'admin' || perfilAltGruas === 'tecnico_manutencao'}
+        podeEditar={perfiltecgruas === 'admin' || perfiltecgruas === 'tecnico_manutencao'}
       />
     </div>
   )

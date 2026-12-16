@@ -15,7 +15,7 @@ import {
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { DisclaimerConformidade } from '@/components/DisclaimerConformidade'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { APP_VERSION } from '@/config/version'
 
 export default function Lgpd() {
@@ -30,7 +30,7 @@ export default function Lgpd() {
             </div>
             <div>
               <div className="flex items-baseline gap-1.5">
-                <span className="font-extrabold text-lg text-white leading-none">AltGruas</span>
+                <span className="font-extrabold text-lg text-white leading-none">tecgruas</span>
                 <span className="text-[10px] uppercase tracking-widest text-[#F48224] font-bold">
                   Control
                 </span>
@@ -79,10 +79,10 @@ export default function Lgpd() {
             {/* Seção 1 */}
             <section className="space-y-2">
               <h2 className="text-base font-bold text-[#1D3A7C] flex items-center gap-2">
-                1. Papel da AltGruas no Tratamento de Dados
+                1. Papel da tecgruas no Tratamento de Dados
               </h2>
               <p>
-                No ecossistema do <strong>AltGruas Control</strong>, os papéis de tratamento são
+                No ecossistema do <strong>tecgruas control</strong>, os papéis de tratamento são
                 estruturados com transparência conforme as definições do art. 5º da Lei Federal nº
                 13.709/2018:
               </p>
@@ -141,7 +141,7 @@ export default function Lgpd() {
                 3. Direitos Assegurados ao Titular (Art. 18 da LGPD)
               </h2>
               <p>
-                Todo usuário ou titular cadastrado tem o direito garantido de obter da AltGruas, a
+                Todo usuário ou titular cadastrado tem o direito garantido de obter da tecgruas, a
                 qualquer momento e mediante requisição formal:
               </p>
 
@@ -211,7 +211,7 @@ export default function Lgpd() {
               <p>
                 Para exercer qualquer dos direitos previstos no art. 18 da LGPD, o titular deverá
                 enviar solicitação formal identificando-se através do e-mail do canal de atendimento
-                ou via WhatsApp do Plantão AltGruas.
+                ou via WhatsApp do Plantão tecgruas.
               </p>
               <div className="p-3.5 rounded-2xl bg-amber-50 border border-amber-200/80 space-y-1.5 text-xs text-amber-950">
                 <div className="flex items-center gap-2 font-bold">
@@ -241,7 +241,7 @@ export default function Lgpd() {
                 5. Canal Oficial do Responsável pelo Tratamento (Encarregado / DPO)
               </h2>
               <p className="text-xs text-slate-700 leading-relaxed">
-                A AltGruas disponibiliza canal permanente e direto para esclarecimentos sobre
+                A tecgruas disponibiliza canal permanente e direto para esclarecimentos sobre
                 tratamento de dados, solicitações de titulares e interlocução com a Autoridade
                 Nacional de Proteção de Dados (ANPD):
               </p>
@@ -252,10 +252,10 @@ export default function Lgpd() {
                   <div>
                     <span className="font-bold block text-slate-900">E-mail de Contato LGPD</span>
                     <a
-                      href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}`}
+                      href={`mailto:${CONTATO_FIXO_TECGRUAS.email}`}
                       className="text-[#1D3A7C] hover:underline font-medium break-all"
                     >
-                      {CONTATO_FIXO_ALTGRUAS.email}
+                      {CONTATO_FIXO_TECGRUAS.email}
                     </a>
                   </div>
                 </div>
@@ -263,16 +263,16 @@ export default function Lgpd() {
                 <div className="flex items-start gap-2.5 p-3 rounded-xl bg-white border border-slate-200">
                   <Phone className="w-4 h-4 text-[#F48224] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold block text-slate-900">Plantão AltGruas</span>
+                    <span className="font-bold block text-slate-900">Plantão tecgruas</span>
                     <span className="text-slate-700 font-medium">
-                      {CONTATO_FIXO_ALTGRUAS.telefoneFormatado} (Voz / WhatsApp)
+                      {CONTATO_FIXO_TECGRUAS.telefoneFormatado} (Voz / WhatsApp)
                     </span>
                   </div>
                 </div>
               </div>
 
               <p className="text-[11px] text-slate-500 pt-1">
-                Atendimento: {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}.
+                Atendimento: {CONTATO_FIXO_TECGRUAS.horarioAtendimento}.
               </p>
             </section>
           </div>
@@ -295,7 +295,7 @@ export default function Lgpd() {
               </Link>
             </div>
             <span className="text-slate-500 font-medium">
-              © {new Date().getFullYear()} AltGruas Control · Gestão de Frota
+              © {new Date().getFullYear()} tecgruas control · Gestão de Frota
             </span>
           </div>
         </article>
@@ -303,7 +303,7 @@ export default function Lgpd() {
 
       {/* Rodapé limpo */}
       <footer className="border-t border-slate-200 py-4 px-6 bg-white text-xs text-center text-slate-500">
-        © {new Date().getFullYear()} AltGruas Control · Apoio à rastreabilidade técnica conforme
+        © {new Date().getFullYear()} tecgruas control · Apoio à rastreabilidade técnica conforme
         NR-18 e NR-35 · Todos os direitos reservados.
       </footer>
     </div>

@@ -182,7 +182,7 @@ export function ModalUploadDocumentoEmpresa({
                 clientes.
               </span>
             ) : (
-              'Envie certidões, registros, alvarás, apólices de seguro e documentos normativos da AltGruas.'
+              'Envie certidões, registros, alvarás, apólices de seguro e documentos normativos da tecgruas.'
             )}
           </DialogDescription>
         </DialogHeader>
@@ -216,7 +216,7 @@ export function ModalUploadDocumentoEmpresa({
               id="nome"
               value={nome}
               onChange={(e) => setNome(e.target.value)}
-              placeholder="Ex: Registro CREA da AltGruas 2026 / ART Geral"
+              placeholder="Ex: Registro CREA da tecgruas 2026 / ART Geral"
               required
             />
           </div>

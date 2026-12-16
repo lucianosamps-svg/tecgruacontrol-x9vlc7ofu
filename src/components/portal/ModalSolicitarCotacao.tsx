@@ -26,7 +26,7 @@ import {
 import { useAuth } from '@/hooks/use-auth'
 import { useApp } from '@/context/AppContext'
 import { toast } from '@/hooks/use-toast'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 
 interface ModalSolicitarCotacaoProps {
   open: boolean
@@ -134,7 +134,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
       if (result && result.solicitacao) {
         setSucesso(true)
         toast({
-          title: 'Cotação enviada ao Plantão AltGruas',
+          title: 'Cotação enviada ao Plantão tecgruas',
           description:
             'Nossa equipe comercial recebeu seu pedido e entrará em contato para apresentar as opções disponíveis.',
         })
@@ -187,7 +187,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
           </DialogTitle>
           <DialogDescription className="text-sm text-slate-600">
             Consulte disponibilidade de gruas e elevadores de cremalheira para compra ou renovação
-            de frota com o time especializado da AltGruas.
+            de frota com o time especializado da tecgruas.
           </DialogDescription>
         </DialogHeader>
 
@@ -200,7 +200,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               <h3 className="text-lg font-bold text-[#101F42]">Cotação Registrada com Sucesso!</h3>
               <p className="text-sm text-slate-600 max-w-md mx-auto mt-2 leading-relaxed">
                 Sua solicitação foi encaminhada diretamente para o{' '}
-                <strong>Plantão de Atendimento AltGruas</strong>. Nossa equipe comercial retornará o
+                <strong>Plantão de Atendimento tecgruas</strong>. Nossa equipe comercial retornará o
                 contato com as especificações técnicas e opções disponíveis para sua construtora.
               </p>
             </div>
@@ -208,15 +208,15 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
             <div className="bg-slate-50 border border-slate-200 rounded-lg p-4 text-left max-w-md mx-auto text-xs space-y-1.5 text-slate-600">
               <p className="font-semibold text-slate-800 text-sm">Destino do Atendimento:</p>
               <p className="flex items-center gap-2">
-                <span className="font-medium text-slate-700">{CONTATO_FIXO_ALTGRUAS.nome}</span>
+                <span className="font-medium text-slate-700">{CONTATO_FIXO_TECGRUAS.nome}</span>
               </p>
               <p className="flex items-center gap-2 text-slate-600">
                 <Phone className="w-3.5 h-3.5 text-[#101F42]" />{' '}
-                {CONTATO_FIXO_ALTGRUAS.telefoneFormatado} ·{' '}
-                {CONTATO_FIXO_ALTGRUAS.horarioAtendimento}
+                {CONTATO_FIXO_TECGRUAS.telefoneFormatado} ·{' '}
+                {CONTATO_FIXO_TECGRUAS.horarioAtendimento}
               </p>
               <p className="flex items-center gap-2 text-slate-600">
-                <Mail className="w-3.5 h-3.5 text-[#101F42]" /> {CONTATO_FIXO_ALTGRUAS.email}
+                <Mail className="w-3.5 h-3.5 text-[#101F42]" /> {CONTATO_FIXO_TECGRUAS.email}
               </p>
             </div>
 
@@ -240,7 +240,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               </div>
               <p className="text-base font-bold text-slate-900 mt-1">{construtoraNome}</p>
               <p className="text-xs text-slate-500">
-                Identificação validada no controle digital AltGruas Control.
+                Identificação validada no controle digital tecgruas control.
               </p>
             </div>
 
@@ -339,7 +339,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
               <ShieldCheck className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
               <div className="space-y-0.5 text-[11px] leading-relaxed">
                 <span className="font-semibold">Tom consultivo e apoio técnico:</span> Os
-                equipamentos AltGruas contam com histórico operacional registrado e apoio à
+                equipamentos tecgruas contam com histórico operacional registrado e apoio à
                 rastreabilidade conforme diretrizes NR-18/NR-35. Liberação e operação dependem de
                 profissional legalmente habilitado.
               </div>
@@ -349,7 +349,7 @@ export const ModalSolicitarCotacao: React.FC<ModalSolicitarCotacaoProps> = ({
             <div className="flex flex-col-reverse sm:flex-row items-center justify-between gap-3 pt-2 border-t border-slate-100">
               <div className="text-[11px] text-slate-500 flex items-center gap-1.5">
                 <HelpCircle className="w-3.5 h-3.5 text-slate-400" />
-                Retorno pelo Plantão AltGruas ({CONTATO_FIXO_ALTGRUAS.telefoneFormatado})
+                Retorno pelo Plantão tecgruas ({CONTATO_FIXO_TECGRUAS.telefoneFormatado})
               </div>
 
               <div className="flex items-center gap-2 w-full sm:w-auto">

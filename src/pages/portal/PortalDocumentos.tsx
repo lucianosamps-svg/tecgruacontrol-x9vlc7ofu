@@ -127,7 +127,7 @@ export function PortalDocumentos() {
     return tecnicos.filter((t) => t.status === 'ativo')
   }, [tecnicos, vinculos, construtoraUsuario, temContratoAtivo])
 
-  // Documentos da AltGruas (só liberados com contrato ativo)
+  // Documentos da tecgruas (só liberados com contrato ativo)
   const documentosLiberados = useMemo(() => {
     if (!temContratoAtivo) return []
     return documentos.filter((d) => {
@@ -203,7 +203,7 @@ export function PortalDocumentos() {
         </h2>
         <p className="text-xs text-slate-600 leading-relaxed max-w-md mx-auto">
           Sua construtora não possui contrato de locação ou manutenção ativo no momento com a
-          AltGruas. Conforme os termos de uso, os documentos corporativos e dados técnicos são
+          tecgruas. Conforme os termos de uso, os documentos corporativos e dados técnicos são
           restritos a clientes com vigência ativa.
         </p>
 
@@ -229,7 +229,7 @@ export function PortalDocumentos() {
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1D3A7C] hover:bg-[#162C5F] text-white text-xs font-bold shadow-md transition-colors"
           >
-            Falar com a Equipe Comercial AltGruas
+            Falar com a Equipe Comercial tecgruas
           </a>
         </div>
       </div>
@@ -250,7 +250,7 @@ export function PortalDocumentos() {
           </h2>
           <p className="text-xs md:text-sm text-white/85">
             {construtoraUsuario?.nome || 'Sua Empresa'} · Pacotes de liberação de obra, certidões da
-            AltGruas e habilitações da equipe técnica.
+            tecgruas e habilitações da equipe técnica.
           </p>
         </div>
 
@@ -265,7 +265,7 @@ export function PortalDocumentos() {
         <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
         <div>
           <strong>Aviso de Validade Normativa (Regra NeRo):</strong> Os documentos disponibilizados
-          pela AltGruas apoiam a rastreabilidade e os controles de segurança conforme NR-18 e NR-35.
+          pela tecgruas apoiam a rastreabilidade e os controles de segurança conforme NR-18 e NR-35.
           A validade jurídica corresponde à data impressa no documento oficial expedido pelos órgãos
           competentes.
         </div>
@@ -295,7 +295,7 @@ export function PortalDocumentos() {
             className="text-xs font-bold data-[state=active]:bg-[#1D3A7C] data-[state=active]:text-white rounded-lg px-3 py-2"
           >
             <FileText className="w-3.5 h-3.5 mr-1.5" />
-            Documentos da AltGruas ({documentosLiberados.length})
+            Documentos da tecgruas ({documentosLiberados.length})
           </TabsTrigger>
 
           <TabsTrigger
@@ -317,7 +317,7 @@ export function PortalDocumentos() {
                   Nenhum pacote de fechamento enviado no momento
                 </h3>
                 <p className="text-xs text-slate-500 max-w-md mx-auto">
-                  Assim que a equipe técnica da AltGruas consolidar o dossiê da sua obra com as
+                  Assim que a equipe técnica da tecgruas consolidar o dossiê da sua obra com as
                   certidões e os certificados dos técnicos escalados, ele aparecerá aqui para
                   download e impressão em 1 clique.
                 </p>
@@ -514,7 +514,7 @@ export function PortalDocumentos() {
           </div>
         </TabsContent>
 
-        {/* 3. ABA DOCUMENTOS DA ALTGRUAS */}
+        {/* 3. ABA DOCUMENTOS DA TECGRUAS */}
         <TabsContent value="documentos" className="space-y-4">
           <div className="relative w-full max-w-sm">
             <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />

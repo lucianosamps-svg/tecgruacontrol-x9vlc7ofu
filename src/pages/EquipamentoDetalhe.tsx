@@ -440,7 +440,7 @@ export default function EquipamentoDetalhe() {
                     ? formatarTipoProprietario(equipamento.proprietarioTipo)
                     : '—')}
               </strong>
-              {equipamento.proprietarioTipo && equipamento.proprietarioTipo !== 'altgruas' && (
+              {equipamento.proprietarioTipo && equipamento.proprietarioTipo !== 'tecgruas' && (
                 <span className="text-[10px] text-slate-500 uppercase font-mono">
                   ({formatarTipoProprietario(equipamento.proprietarioTipo)})
                 </span>
@@ -469,7 +469,7 @@ export default function EquipamentoDetalhe() {
         <BlocoMateriaisNecessarios
           modelo={modeloVinculado}
           perfilUsuario={profile?.papel || ''}
-          tecnicoNome={profile?.nome || 'Técnico AltGruas'}
+          tecnicoNome={profile?.nome || 'Técnico tecgruas'}
           tecnicoId={profile?.id}
         />
 
@@ -1262,7 +1262,7 @@ export default function EquipamentoDetalhe() {
               onChange={(e) => setObraEdicaoId(e.target.value)}
               className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#142857] focus:ring-1 focus:ring-[#142857] focus:outline-none"
             >
-              <option value="">Sem obra vinculada (Pátio AltGruas / Desalocado)</option>
+              <option value="">Sem obra vinculada (Pátio tecgruas / Desalocado)</option>
               {obras.map((ob) => (
                 <option key={ob.id} value={ob.id}>
                   {ob.nome} — {ob.cliente || 'Sem construtora'}
@@ -1350,7 +1350,7 @@ export default function EquipamentoDetalhe() {
                   Excluir Equipamento Permanentemente
                 </DialogTitle>
                 <DialogDescription className="text-xs text-slate-500">
-                  Esta ação é destrutiva e removerá o equipamento da frota do AltGruas Control.
+                  Esta ação é destrutiva e removerá o equipamento da frota do tecgruas control.
                 </DialogDescription>
               </div>
             </div>

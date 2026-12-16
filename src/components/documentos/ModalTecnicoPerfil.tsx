@@ -286,7 +286,7 @@ export function ModalTecnicoPerfil({ aberto, onClose, onSalvo, tecnico }: ModalT
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="tecnico@altgruas.com.br"
+                placeholder="tecnico@tecgruas.com.br"
               />
             </div>
 

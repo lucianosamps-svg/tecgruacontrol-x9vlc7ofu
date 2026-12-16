@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { HardDrive, Check } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
-const STORAGE_KEY_COOKIE_NOTICE = 'altgruas_cookie_notice_accepted_v1'
+const STORAGE_KEY_COOKIE_NOTICE = 'tecgruas_cookie_notice_accepted_v1'
 
 /**
  * Banner único e discreto informando o uso de armazenamento local (LocalStorage / Service Worker)

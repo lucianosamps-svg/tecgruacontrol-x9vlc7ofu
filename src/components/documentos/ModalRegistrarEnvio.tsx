@@ -36,7 +36,7 @@ export const CANAIS_ENVIO_CONFIG = [
   {
     id: 'portal',
     label: 'Portal da Construtora (Acesso Digital Imediato)',
-    desc: 'O cliente visualiza o pacote diretamente no seu painel seguro do AltGruas Control.',
+    desc: 'O cliente visualiza o pacote diretamente no seu painel seguro do tecgruas control.',
     icone: Globe,
   },
   {
@@ -192,7 +192,7 @@ export function ModalRegistrarEnvio({
           <div className="bg-slate-50 p-3 rounded-lg border border-slate-200 text-xs space-y-1">
             <div className="font-semibold text-slate-700">Resumo da Transmissão:</div>
             <div className="text-slate-600">
-              • <strong>{pacote.itensManifesto.length}</strong> documentos indexados (AltGruas +
+              • <strong>{pacote.itensManifesto.length}</strong> documentos indexados (tecgruas +
               Técnicos)
             </div>
             <div className="text-slate-600">

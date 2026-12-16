@@ -6,7 +6,7 @@ import { Eye, LogOut, ShieldAlert } from 'lucide-react'
 
 // Banner fixo exibido enquanto o admin está numa conta de simulação.
 // Detecta pelo e-mail persona-<perfil>@simulacao.local (padrão das personas)
-// e também pelo antigo sim.<papel>@altgruas.com.br, para não quebrar histórico.
+// e também pelo antigo sim.<papel>@tecgruas.com.br, para não quebrar histórico.
 // Lembra sempre que a conta é SOMENTE LEITURA.
 export function BannerSimulacaoAtiva() {
   const [papel, setPapel] = useState<string | null>(null)
@@ -19,7 +19,7 @@ export function BannerSimulacaoAtiva() {
       const email = data?.user?.email || ''
 
       const novo = email.match(/^persona-([a-z_]+)@simulacao\.local$/)
-      const antigo = email.match(/^sim\.([a-z_]+)@altgruas\.com\.br$/)
+      const antigo = email.match(/^sim\.([a-z_]+)@tecgruas\.com\.br$/)
       const detectado = novo?.[1] || antigo?.[1] || null
 
       if (!ativo) return

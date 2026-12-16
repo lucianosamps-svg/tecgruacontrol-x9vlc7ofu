@@ -42,7 +42,7 @@ export interface ModeloRanking {
   tempoReferenciaHoras: number
   equipeMinima: number
   exigeEspecialista: boolean
-  observacaoTecnicaInterna?: string // restrito estritamente à equipe AltGruas
+  observacaoTecnicaInterna?: string // restrito estritamente à equipe tecgruas
   versaoRanking: string // ex: 'v1.0'
   autorUltimaRevisao?: string
   dataUltimaRevisao: string // YYYY-MM-DD

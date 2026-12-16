@@ -1,6 +1,6 @@
 /**
  * Motor Offline e Sincronização em Segundo Plano (IndexedDB)
- * AltGruas Control — Suporte completo para técnicos de campo sem internet.
+ * tecgruas control — Suporte completo para técnicos de campo sem internet.
  *
  * Funcionalidades:
  * - Armazena eventos e dados na fila local (IndexedDB) quando offline
@@ -19,7 +19,7 @@ import {
 import { supabase } from '@/lib/supabase/client'
 import { uploadVideoAtendimento } from './atendimentoVideosService'
 
-const DB_NAME = 'altgruas_offline_db'
+const DB_NAME = 'tecgruas_offline_db'
 const DB_VERSION = 2
 const STORE_PENDENCIAS = 'fila_eventos'
 const STORE_CACHE = 'cache_leitura'

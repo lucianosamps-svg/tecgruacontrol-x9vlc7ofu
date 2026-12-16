@@ -111,7 +111,7 @@ export default function CheckoutWhitelabel() {
     }
     if (sobConsulta) {
       toast.error(
-        'Para frotas acima de 40 equipamentos a licença é sob consulta. Fale com a AltGruas para receber a proposta.',
+        'Para frotas acima de 40 equipamentos a licença é sob consulta. Fale com a tecgruas para receber a proposta.',
       )
       return
     }
@@ -148,7 +148,7 @@ export default function CheckoutWhitelabel() {
       const msg = String(err?.message || '')
       // Erro de RLS aqui quase sempre é usuário sem empresa vinculada (cliente_id nulo)
       const amigavel = /row-level security|policy/i.test(msg)
-        ? 'Sua conta ainda não está vinculada a uma empresa. Fale com a AltGruas para liberar a contratação.'
+        ? 'Sua conta ainda não está vinculada a uma empresa. Fale com a tecgruas para liberar a contratação.'
         : msg || 'Erro ao registrar assinatura. Tente novamente.'
       toast.error(amigavel)
     } finally {
@@ -157,7 +157,7 @@ export default function CheckoutWhitelabel() {
   }
 
   const handleCopiarChavePix = () => {
-    const chave = assinaturaCriada?.chavePixAdmin || 'financeiro@altgruas.com.br'
+    const chave = assinaturaCriada?.chavePixAdmin || 'financeiro@tecgruas.com.br'
     navigator.clipboard.writeText(chave)
     toast.success('Chave PIX copiada para a área de transferência!')
   }
@@ -181,7 +181,7 @@ export default function CheckoutWhitelabel() {
       })
       setComprovanteEnviado(true)
       toast.success(
-        'Comprovante registrado! A administração da AltGruas fará a conciliação manual.',
+        'Comprovante registrado! A administração da tecgruas fará a conciliação manual.',
       )
     } catch (err: any) {
       toast.error(err?.message || 'Erro ao registrar comprovante.')
@@ -211,7 +211,7 @@ export default function CheckoutWhitelabel() {
                   Licença Whitelabel · Marca Completa
                 </h1>
                 <p className="text-xs text-slate-600">
-                  Rode o AltGruas Control com a sua própria marca (nome, logo e paleta de cores).
+                  Rode o tecgruas control com a sua própria marca (nome, logo e paleta de cores).
                 </p>
               </div>
             </div>
@@ -429,7 +429,7 @@ export default function CheckoutWhitelabel() {
                   ) : sobConsulta ? (
                     <span className="text-slate-700">
                       <strong>{qtdNum} equipamentos:</strong> licença <strong>sob consulta</strong>.
-                      A AltGruas envia proposta com condições dedicadas.
+                      A tecgruas envia proposta com condições dedicadas.
                     </span>
                   ) : (
                     <div className="space-y-1">
@@ -715,7 +715,7 @@ export default function CheckoutWhitelabel() {
                   <p className="text-xs text-slate-600">
                     A mensalidade de <strong>{brl(assinaturaCriada?.valorMensal || 0)}</strong> é
                     paga a cada ciclo, <strong>por boleto ou por PIX</strong>, direto à
-                    administração da AltGruas. O contrato tem prazo mínimo de{' '}
+                    administração da tecgruas. O contrato tem prazo mínimo de{' '}
                     <strong>
                       {assinaturaCriada?.prazoMinimoMeses || PRAZO_MINIMO_MESES} meses
                     </strong>
@@ -740,7 +740,7 @@ export default function CheckoutWhitelabel() {
                         Boleto bancário
                       </strong>
                       <span className="text-slate-600">
-                        Emitido pela gestão comercial da AltGruas e enviado por e-mail ao
+                        Emitido pela gestão comercial da tecgruas e enviado por e-mail ao
                         responsável. Vencimento em 5 dias úteis.
                       </span>
                     </div>
@@ -757,7 +757,7 @@ export default function CheckoutWhitelabel() {
                       <span className="text-slate-500 font-medium">Chave PIX (E-mail):</span>
                       <div className="flex items-center gap-2">
                         <span className="font-mono font-bold text-slate-900">
-                          {assinaturaCriada.chavePixAdmin || 'financeiro@altgruas.com.br'}
+                          {assinaturaCriada.chavePixAdmin || 'financeiro@tecgruas.com.br'}
                         </span>
                         <Button
                           type="button"
@@ -775,7 +775,7 @@ export default function CheckoutWhitelabel() {
                       <span className="text-slate-500 font-medium">Titular da Conta:</span>
                       <span className="font-semibold text-slate-800">
                         {assinaturaCriada.titularPixAdmin ||
-                          'AltGruas Equipamentos e Locações Ltda'}
+                          'tecgruas Equipamentos e Locações Ltda'}
                       </span>
                     </div>
 
@@ -849,7 +849,7 @@ export default function CheckoutWhitelabel() {
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-slate-100">
                   <div className="flex items-center gap-1.5 text-xs text-slate-500">
                     <HelpCircle className="w-4 h-4 text-slate-400" />
-                    <span>Dúvidas com a licença? Plantão AltGruas: (47) 99187-5750</span>
+                    <span>Dúvidas com a licença? Plantão tecgruas: (47) 99187-5750</span>
                   </div>
 
                   <div className="flex items-center gap-2">
@@ -877,7 +877,7 @@ export default function CheckoutWhitelabel() {
 
         {/* Disclaimer NeRo */}
         <p className="text-[11px] text-slate-500 text-center pb-6">
-          O AltGruas Control é um instrumento de apoio à rastreabilidade e à organização de
+          O tecgruas control é um instrumento de apoio à rastreabilidade e à organização de
           controles conforme as diretrizes NR-18 e NR-35. Não emite conformidade nem aprova
           operações: a liberação do equipamento depende de avaliação e responsabilidade de
           profissional legalmente habilitado.

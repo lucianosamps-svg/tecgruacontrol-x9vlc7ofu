@@ -30,7 +30,7 @@ interface BlocoMateriaisNecessariosProps {
 export function BlocoMateriaisNecessarios({
   modelo,
   perfilUsuario,
-  tecnicoNome = 'Técnico AltGruas',
+  tecnicoNome = 'Técnico tecgruas',
   tecnicoId,
   onRegistrarCiencia,
 }: BlocoMateriaisNecessariosProps) {
@@ -40,7 +40,7 @@ export function BlocoMateriaisNecessarios({
   // - Demais perfis (representante, operador, sinaleiro): não veem nada do bloco
   const papel = (perfilUsuario || '').toLowerCase()
 
-  const isEquipeAltGruas =
+  const isEquipetecgruas =
     papel === 'admin' ||
     papel === 'tecnico_manutencao' ||
     papel === 'tecnico_diagnostico' ||
@@ -52,16 +52,16 @@ export function BlocoMateriaisNecessarios({
     papel === 'sst' ||
     papel === 'mestre_obra'
 
-  // Aba padrão: se for equipe AltGruas começa em 'ferramentas', se for cliente começa em 'epis'
+  // Aba padrão: se for equipe tecgruas começa em 'ferramentas', se for cliente começa em 'epis'
   // Hooks devem ser chamados incondicionalmente no topo do componente antes de qualquer retorno antecipado
-  const [aba, setAba] = useState<'ferramentas' | 'epis'>(isEquipeAltGruas ? 'ferramentas' : 'epis')
+  const [aba, setAba] = useState<'ferramentas' | 'epis'>(isEquipetecgruas ? 'ferramentas' : 'epis')
   const [cienciaConfirmada, setCienciaConfirmada] = useState(false)
   const [registrandoCiencia, setRegistrandoCiencia] = useState(false)
   const [registroCienciaInfo, setRegistroCienciaInfo] = useState<CienciaMateriaisCheckin | null>(
     null,
   )
 
-  if (!isEquipeAltGruas && !isClienteAutorizadoEpi) {
+  if (!isEquipetecgruas && !isClienteAutorizadoEpi) {
     return null
   }
 
@@ -155,7 +155,7 @@ export function BlocoMateriaisNecessarios({
               )}
             </h3>
             <p className="text-[11px] text-slate-500">
-              {isEquipeAltGruas
+              {isEquipetecgruas
                 ? 'Lista padronizada de ferramentas e EPIs para intervenções e check-in técnico.'
                 : 'Lista de Equipamentos de Proteção Individual (EPIs) exigidos para este modelo.'}
             </p>
@@ -164,7 +164,7 @@ export function BlocoMateriaisNecessarios({
 
         {/* CONTROLE DE ABAS */}
         <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl self-start sm:self-auto text-xs font-bold">
-          {isEquipeAltGruas && (
+          {isEquipetecgruas && (
             <button
               type="button"
               onClick={() => setAba('ferramentas')}
@@ -210,8 +210,8 @@ export function BlocoMateriaisNecessarios({
         </div>
       )}
 
-      {/* ABA DE FERRAMENTAS (Restrita à equipe AltGruas) */}
-      {aba === 'ferramentas' && isEquipeAltGruas && (
+      {/* ABA DE FERRAMENTAS (Restrita à equipe tecgruas) */}
+      {aba === 'ferramentas' && isEquipetecgruas && (
         <div className="space-y-2">
           {ferramentas.length === 0 ? (
             <div className="p-6 text-center text-slate-400 text-xs border border-dashed border-slate-200 rounded-xl">
@@ -294,7 +294,7 @@ export function BlocoMateriaisNecessarios({
         </div>
       )}
 
-      {/* ABA DE EPIS (Visível a AltGruas + Engenheiro, SST e Mestre de Obra) */}
+      {/* ABA DE EPIS (Visível a tecgruas + Engenheiro, SST e Mestre de Obra) */}
       {aba === 'epis' && (
         <div className="space-y-2">
           {epis.length === 0 ? (
@@ -357,7 +357,7 @@ export function BlocoMateriaisNecessarios({
                     <div className="text-right shrink-0">
                       <div className="font-bold text-slate-800">{e.quantidade} un.</div>
 
-                      {temSaldoInfo && isEquipeAltGruas && (
+                      {temSaldoInfo && isEquipetecgruas && (
                         <div className="text-[11px] mt-0.5">
                           {saldoAbaixo ? (
                             <span className="inline-flex items-center gap-1 font-bold text-amber-800 bg-amber-100 px-1.5 py-0.5 rounded border border-amber-300">
@@ -381,8 +381,8 @@ export function BlocoMateriaisNecessarios({
         </div>
       )}
 
-      {/* CHECK-IN E CIÊNCIA DOS MATERIAIS PELO TÉCNICO ALTGRUAS */}
-      {isEquipeAltGruas && (
+      {/* CHECK-IN E CIÊNCIA DOS MATERIAIS PELO TÉCNICO TECGRUAS */}
+      {isEquipetecgruas && (
         <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-slate-50/80 p-3.5 rounded-xl">
           <div className="text-xs">
             {cienciaConfirmada && registroCienciaInfo ? (

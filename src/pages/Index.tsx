@@ -258,7 +258,7 @@ export default function Index() {
     }
   }, [eventos])
 
-  // SE FOR ADMIN (OU GESTOR ALTGRUAS): Renderiza o Dashboard Admin específico
+  // SE FOR ADMIN (OU GESTOR TECGRUAS): Renderiza o Dashboard Admin específico
   // com contagem de clientes por categoria, quem são eles, faturamento e atalhos rápidos.
   // IMPORTANTE: este return fica DEPOIS de todos os hooks (regra dos hooks do React).
   if (isAdmin || isGestor) {
@@ -295,7 +295,7 @@ export default function Index() {
       {/* CARD DE COMPARTILHAMENTO DO APP (VISÍVEL PARA GESTOR/ADMIN) */}
       {(isAdmin || isGestor) && <CompartilharAppCard />}
 
-      {/* COMPONENTE DE CALENDÁRIO / AGENDA DE ATENDIMENTOS (ESPECIAL PARA TÉCNICOS DA ALTGRUAS E VISÃO OPERACIONAL) */}
+      {/* COMPONENTE DE CALENDÁRIO / AGENDA DE ATENDIMENTOS (ESPECIAL PARA TÉCNICOS DA TECGRUAS E VISÃO OPERACIONAL) */}
       <CalendarioAgendaTecnico />
 
       {/* SEÇÃO RÁPIDA DE CAMPO (ITEM 8: EQUIPAMENTOS, ALERTAS CRÍTICOS E OCORRÊNCIAS NA PRIMEIRA TELA) */}

@@ -163,7 +163,7 @@ export default function PortalObraDetalhe() {
             <div className="text-2xl font-black text-slate-800 mt-1">
               {eventosAgregados.length} registros
             </div>
-            <p className="text-[11px] text-slate-400 mt-0.5">Histórico pela AltGruas</p>
+            <p className="text-[11px] text-slate-400 mt-0.5">Histórico pela tecgruas</p>
           </div>
 
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70">

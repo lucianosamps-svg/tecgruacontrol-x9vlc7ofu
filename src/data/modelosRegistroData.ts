@@ -301,7 +301,7 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
       },
     ],
     observacoesGovernanca:
-      'Ocorrências registradas alimentam o Programa de Gerenciamento de Riscos (PGR) da construtora e a matriz de lições aprendidas AltGruas.',
+      'Ocorrências registradas alimentam o Programa de Gerenciamento de Riscos (PGR) da construtora e a matriz de lições aprendidas tecgruas.',
   },
 
   manutencao: {
@@ -312,7 +312,7 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
     normasAplicaveis: ['NR-18.10.16', 'NR-12', 'Manuais Técnicos do Fabricante'],
     finalidade:
       'Documentar intervenções técnicas de substituição de peças, regulagens de freio, lubrificação de engrenagens, reparo de painéis elétricos e alinhamento mecânico, mantendo o histórico de vida útil da máquina.',
-    quemExecuta: 'Técnico Especialista em Manutenção AltGruas / Engenheiro Mecânico credenciado',
+    quemExecuta: 'Técnico Especialista em Manutenção tecgruas / Engenheiro Mecânico credenciado',
     quandoExecutar:
       'Preventivamente a cada intervalo de horímetro (250h, 500h, 1000h) ou corretivamente sob demanda',
     orientacaoTecnica:
@@ -388,7 +388,7 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
     normasAplicaveis: ['NR-18.10.1', 'NR-18.10.3', 'NR-18.11.5', 'Resolução CONFEA 1.025 (ART)'],
     finalidade:
       'Formalizar a entrega do equipamento apto a operar, com verificação de prumo, ancoragens, testes de carga, calibração de células de carga e treinamento operacional do cliente.',
-    quemExecuta: 'Engenheiro Mecânico Responsável Técnico AltGruas e Gestor de Canteiro',
+    quemExecuta: 'Engenheiro Mecânico Responsável Técnico tecgruas e Gestor de Canteiro',
     quandoExecutar:
       'Após conclusão de montagem inicial, telescopagem/ascensão, troca de cabos de aço ou reforma estrutural',
     orientacaoTecnica:
@@ -458,7 +458,7 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
     normasAplicaveis: ['NR-18.10.2', 'NR-18.10.5', 'NR-35'],
     finalidade:
       'Registrar marcos operacionais do equipamento: chegada na obra, montagem inicial de base, ascensões periódicas (telescopagem), desmontagem e paradas de longo período.',
-    quemExecuta: 'Equipe de Montagem AltGruas liderada por Encarregado Técnico e Rigger',
+    quemExecuta: 'Equipe de Montagem tecgruas liderada por Encarregado Técnico e Rigger',
     quandoExecutar:
       'A cada etapa de evolução da altura da edificação ou desmobilização do canteiro',
     orientacaoTecnica:
@@ -528,7 +528,7 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
     finalidade:
       'Comprovar a capacitação, briefings de içamento e alinhamento de procedimentos entre operador, sinaleiro-amarrador e equipe de canteiro, assegurando comunicação clara por rádio e sinais gestuais padronizados.',
     quemExecuta:
-      'Instrutor Técnico AltGruas, Engenheiro de Segurança, Gestor de SST ou Encarregado',
+      'Instrutor Técnico tecgruas, Engenheiro de Segurança, Gestor de SST ou Encarregado',
     quandoExecutar:
       'Na admissão/início de operação de um operador, antes de manobras não-rotineiras ou reciclagem periódica',
     orientacaoTecnica:
@@ -740,11 +740,11 @@ export const MODELOS_REGISTRO_NERO: Record<string, ModeloRegistroNeRoInfo> = {
     normasAplicaveis: ['NR-18.10.1', 'NR-18.10.22', 'NR-12', 'Portaria MTP 4.219'],
     finalidade:
       'Centralizar todos os documentos técnicos obrigatórios da máquina e do operador: manual em português, laudos estruturais, certificados de ensaio de cabos de aço, diagrama elétrico, notas fiscais e ARTs vigentes.',
-    quemExecuta: 'Administrador AltGruas, Representante legal e Engenheiro',
+    quemExecuta: 'Administrador tecgruas, Representante legal e Engenheiro',
     quandoExecutar:
       'Na aquisição do ativo, mobilização na obra, renovação anual de laudos ou contratação de operador',
     orientacaoTecnica:
-      'Nota terminológica de projeto: no AltGruas Control a ficha do equipamento substitui o antigo termo "prontuário". Todos os anexos devem ser armazenados em formato digital acessível e auditável.',
+      'Nota terminológica de projeto: no tecgruas control a ficha do equipamento substitui o antigo termo "prontuário". Todos os anexos devem ser armazenados em formato digital acessível e auditável.',
     passosOperacionais: [
       {
         ordem: 1,

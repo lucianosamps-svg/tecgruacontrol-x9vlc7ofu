@@ -153,7 +153,7 @@ export default function Obras() {
       construtoraId: construtoraId || undefined,
       endereco: endereco.trim() || 'São Paulo - SP',
       contato: contato.trim() || '(11) 98000-0000',
-      responsavelTecnico: responsavelTecnico.trim() || responsavelPadrao || 'AltGruas Gestão',
+      responsavelTecnico: responsavelTecnico.trim() || responsavelPadrao || 'tecgruas Gestão',
       dataInicio: dataInicio || new Date().toISOString().split('T')[0],
     })
 

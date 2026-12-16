@@ -23,7 +23,7 @@ import {
  * - Mostra: "Novidade na versão X.Y.Z", resumo e a lista do que foi atualizado (notas em português)
  * - Botão "Entendi" para dispensar e registrar no localStorage que essa versão já foi vista
  * - Se houver service worker esperando ativação ou nova versão no servidor, botão "Atualizar agora" recarrega
- * - Estilo visual oficial AltGruas: azul institucional (#0E1B3B), laranja de destaque (#EA7A1E), Inter, cards arredondados
+ * - Estilo visual oficial tecgruas: azul institucional (#0E1B3B), laranja de destaque (#EA7A1E), Inter, cards arredondados
  */
 export function BannerAtualizacaoApp() {
   const [updateState, setUpdateState] = useState<AppUpdateState | null>(null)
@@ -66,7 +66,7 @@ export function BannerAtualizacaoApp() {
   const temDestaques = Array.isArray(updateState.highlights) && updateState.highlights.length > 0
   const titulo = updateState.title || `Novidade na versão ${versaoExibicao}`
   const resumo =
-    updateState.summary || 'Confira o que foi aprimorado no AltGruas Control nesta publicação.'
+    updateState.summary || 'Confira o que foi aprimorado no tecgruas control nesta publicação.'
 
   // Se a razão for 'version_check' ou 'sw', o bundle atual ainda não está na versão remota
   const requerRecarregar = updateState.reason === 'sw' || updateState.reason === 'version_check'
@@ -137,7 +137,7 @@ export function BannerAtualizacaoApp() {
         {/* Rodapé de Ações */}
         <div className="flex items-center justify-between gap-2 pt-1 border-t border-white/10">
           <span className="text-[11px] text-slate-300 font-mono">
-            AltGruas Control {versaoExibicao}
+            tecgruas control {versaoExibicao}
           </span>
 
           <div className="flex items-center gap-2">

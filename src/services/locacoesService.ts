@@ -136,9 +136,9 @@ export const carregarEquipamentosSimples = async (): Promise<EquipamentoSimples[
       fabricante: e.fabricante || '',
       modelo: e.modelo || '',
       status: e.status,
-      proprietarioTipo: e.proprietario_tipo || 'altgruas',
+      proprietarioTipo: e.proprietario_tipo || 'tecgruas',
       proprietarioClienteId: e.proprietario_cliente_id || null,
-      proprietarioNome: e.proprietario_nome || 'AltGruas',
+      proprietarioNome: e.proprietario_nome || 'tecgruas',
     }))
   } catch (err) {
     console.error('Falha ao carregar equipamentos:', err)

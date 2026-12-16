@@ -5,7 +5,7 @@ import { formatarData } from '@/types/atendimento'
  * Geração do PDF do Relatório de Atendimento de Campo.
  *
  * Estratégia (mesmo padrão já usado em pacotesExportService): monta um HTML A4
- * com a identidade AltGruas e abre a janela de impressão nativa, onde o usuário
+ * com a identidade tecgruas e abre a janela de impressão nativa, onde o usuário
  * escolhe "Salvar como PDF". Vantagens: sem dependência nova, funciona offline,
  * e o PDF sai vetorial (texto selecionável) em vez de imagem rasterizada.
  *
@@ -245,7 +245,7 @@ export function gerarRelatorioAtendimentoHtml(
 
 <div class="header">
   <div>
-    <h1 class="logo-text">ALTGRUAS CONTROL</h1>
+    <h1 class="logo-text">TECGRUAS CONTROL</h1>
     <span class="sub-brand">Relatório de Atendimento Técnico de Campo</span>
   </div>
   <div style="text-align:right;">
@@ -338,14 +338,14 @@ ${galeria}
 </div>
 
 <div class="aviso-normativo">
-  <strong>Aviso normativo:</strong> o AltGruas Control oferece apoio à rastreabilidade e à
+  <strong>Aviso normativo:</strong> o tecgruas control oferece apoio à rastreabilidade e à
   organização de controles conforme as diretrizes NR-18 e NR-35. Não emite conformidade nem
   aprova operações: a liberação do equipamento depende de avaliação e responsabilidade de
   profissional legalmente habilitado.
 </div>
 
 <div class="footer">
-  <div>AltGruas Control — Fator 4 Elevação e Movimentação de Cargas</div>
+  <div>tecgruas control — Fator 4 Elevação e Movimentação de Cargas</div>
   <div>Documento gerado eletronicamente em ${emissao}</div>
 </div>
 

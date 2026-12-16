@@ -294,7 +294,7 @@ export default function Alertas() {
               size="sm"
               variant="outline"
               onClick={() => navigate('/documentos-contratos')}
-              className="text-xs font-semibold text-altgruas-blue border-altgruas-blue/30 hover:bg-white"
+              className="text-xs font-semibold text-tecgruas-blue border-tecgruas-blue/30 hover:bg-white"
             >
               Abrir Central de Documentos &rarr;
             </Button>
@@ -329,7 +329,7 @@ export default function Alertas() {
                     </div>
 
                     <div className="text-[11px] text-slate-500 mt-1">
-                      <span className="font-medium text-altgruas-blue">{item.referenciaNome}</span>{' '}
+                      <span className="font-medium text-tecgruas-blue">{item.referenciaNome}</span>{' '}
                       · {item.categoriaOuCurso}
                     </div>
 
@@ -342,7 +342,7 @@ export default function Alertas() {
                     <Button
                       size="sm"
                       variant="ghost"
-                      className="h-7 text-xs text-altgruas-blue px-2"
+                      className="h-7 text-xs text-tecgruas-blue px-2"
                       asChild
                     >
                       <a href={item.arquivoUrl} target="_blank" rel="noopener noreferrer">

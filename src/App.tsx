@@ -68,7 +68,7 @@ import { OnboardingProvider } from '@/context/OnboardingContext'
 import { ShieldCheck, Loader2, RefreshCw } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
-// Guard para rota interna da AltGruas (admin, gestor, tecnico, etc.)
+// Guard para rota interna da tecgruas (admin, gestor, tecnico, etc.)
 // Se for conta sem perfil: bloqueado (ProtectedLayout já intercepta, mas defesa em profundidade)
 // Se for papel do lado cliente ou sem acesso ao módulo, exibe AcessoNegado (ou redireciona ao portal)
 function InternoRoute({ children, modulo }: { children: React.ReactElement; modulo?: string }) {
@@ -127,7 +127,7 @@ function IndexRoute() {
   }
 
   // Gestor = parceiro comercial de outro território. Ele não tem dashboard de
-  // operação: como ele não vê nenhum cadastro da AltGruas, a home ficava vazia e
+  // operação: como ele não vê nenhum cadastro da tecgruas, a home ficava vazia e
   // parecia que o app não abria. A casa dele é a página do território.
   if (perfilReal === 'gestor') {
     return <Navigate to="/gestor" replace />
@@ -215,7 +215,7 @@ function AdminOnlyRoute({ children }: { children: React.ReactElement }) {
     return (
       <AcessoNegado
         moduloNome="Apresentação Comercial"
-        mensagem="Esta apresentação é reservada à administração AltGruas."
+        mensagem="Esta apresentação é reservada à administração tecgruas."
       />
     )
   }
@@ -243,7 +243,7 @@ function AdminGestoresRoute({ children }: { children: React.ReactElement }) {
   return children
 }
 
-// Guard exclusivo para Modelos de Equipamento (Restrito aos 3 perfis AltGruas: Admin, Técnico Manutenção, Técnico Diagnóstico)
+// Guard exclusivo para Modelos de Equipamento (Restrito aos 3 perfis tecgruas: Admin, Técnico Manutenção, Técnico Diagnóstico)
 // Requisito 5: Esconder em vez de falhar — sem item de menu, sem busca, rota responde inexistente (NotFound)
 function ModelosEquipamentoRoute({ children }: { children: React.ReactElement }) {
   const { profile, isLadoCliente, hasProfile, loading } = useAuth()
@@ -269,7 +269,7 @@ function ModelosEquipamentoRoute({ children }: { children: React.ReactElement })
 // É uma rota do lado cliente: quem contrata é a construtora/locadora.
 // Antes a rota estava sem guard nenhum e o cliente era expulso dela pelo
 // Layout, então o checkout existia mas ninguém conseguia usá-lo.
-// A equipe AltGruas (admin/gestor) também entra, para fechar licença
+// A equipe tecgruas (admin/gestor) também entra, para fechar licença
 // assistida quando o cliente contrata pelo comercial.
 function CheckoutLicencaRoute({ children }: { children: React.ReactElement }) {
   const { isAdmin, isGestor, isLadoCliente, hasProfile, loading, canAcessarModulo } = useAuth()
@@ -413,7 +413,7 @@ function ProtectedLayout() {
         ) : (
           <div className="flex items-center gap-2 text-[#142857] font-bold text-sm">
             <Loader2 className="w-4 h-4 animate-spin text-[#FF9742]" />
-            <span>Carregando AltGruas Control...</span>
+            <span>Carregando tecgruas control...</span>
           </div>
         )}
       </div>
@@ -519,7 +519,7 @@ const App = () => (
 
           {/* Rota pública da ferramenta nativa de orçamento (sem login obrigatório, gerador de leads) */}
 
-          {/* Rota pública de leitura de tag QR afixada na máquina: https://app.altgruas.com.br/e/:codigo */}
+          {/* Rota pública de leitura de tag QR afixada na máquina: https://app.tecgruas.com.br/e/:codigo */}
           <Route path="/e/:codigo" element={<EquipamentoTagPublica />} />
 
           {/* Rota da Apresentação Comercial: fora da sidebar/menu do app, acesso direto por link, restrito ao Admin */}
@@ -539,7 +539,7 @@ const App = () => (
               }
             />
 
-            {/* Rotas operacionais internas (AltGruas) */}
+            {/* Rotas operacionais internas (tecgruas) */}
 
             <Route
               path="/documentos-contratos"

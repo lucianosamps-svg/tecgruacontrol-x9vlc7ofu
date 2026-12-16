@@ -191,7 +191,7 @@ export interface ItemManifestoPacote {
   id: string
   titulo: string
   categoriaOuCurso: string
-  referencia: string // 'AltGruas' ou nome do técnico
+  referencia: string // 'tecgruas' ou nome do técnico
   dataValidade?: string | null
   versao?: number
   arquivoUrl: string
@@ -290,7 +290,7 @@ export interface AlertaVencimentoItem {
   id: string
   origem: 'documento_empresa' | 'certificado_tecnico'
   titulo: string
-  referenciaNome: string // ex: 'AltGruas' ou 'Técnico: Marcos'
+  referenciaNome: string // ex: 'tecgruas' ou 'Técnico: Marcos'
   categoriaOuCurso: string
   dataVencimento: string
   diasParaVencer: number

@@ -9,8 +9,8 @@ import {
 } from '@/data/onboardingData'
 import { useAuth } from '@/hooks/use-auth'
 
-const STORAGE_PREFIX_TUTORIAL = 'altgruas_tutorial_visto_'
-const STORAGE_PREFIX_DICA = 'altgruas_dica_vista_'
+const STORAGE_PREFIX_TUTORIAL = 'tecgruas_tutorial_visto_'
+const STORAGE_PREFIX_DICA = 'tecgruas_dica_vista_'
 
 interface OnboardingContextType {
   // Estado do modal de onboarding/tutorial

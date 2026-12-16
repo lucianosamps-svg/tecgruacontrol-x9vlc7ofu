@@ -95,7 +95,7 @@ export default function PortalAlertas() {
         <ShieldCheck className="w-5 h-5 text-[#142857] shrink-0 mt-0.5" />
         <p>
           Os prazos e alertas exibidos aqui são monitorados pela equipe técnica da{' '}
-          <strong>AltGruas</strong> como apoio à rastreabilidade e organização de controles conforme
+          <strong>tecgruas</strong> como apoio à rastreabilidade e organização de controles conforme
           NR-18 e NR-35 em seu canteiro de obras. Todas as intervenções preventivas são planejadas
           antecipadamente.
         </p>

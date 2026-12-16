@@ -1,4 +1,4 @@
-// Registro do Service Worker e gerenciamento de ciclo de vida do PWA AltGruas Control
+// Registro do Service Worker e gerenciamento de ciclo de vida do PWA tecgruas control
 //
 // ── CORREÇÃO 29/10/2026: app instalado não atualizava ─────────────────────────
 // O registro usava uma URL fixa '/sw.js?v=111'. Como o sw.js era sempre idêntico
@@ -102,11 +102,11 @@ export function registerServiceWorker(options: RegisterPWAOptions = {}) {
         // Se a versão ativada é diferente da versão atualmente executada pelo bundle carregado
         if (!versaoAtiva || versaoAtiva === APP_VERSION) return
 
-        const jaRecarregou = sessionStorage.getItem('altgruas_sw_reloaded_for')
+        const jaRecarregou = sessionStorage.getItem('tecgruas_sw_reloaded_for')
         if (jaRecarregou === versaoAtiva) return
 
         try {
-          sessionStorage.setItem('altgruas_sw_reloaded_for', versaoAtiva)
+          sessionStorage.setItem('tecgruas_sw_reloaded_for', versaoAtiva)
         } catch {
           // sessionStorage indisponível: segue para o reload
         }

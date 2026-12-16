@@ -116,7 +116,7 @@ export default function Equipamentos() {
   const [novoResponsavel, setNovoResponsavel] = useState('')
   const [novoHorimetro, setNovoHorimetro] = useState(0)
 
-  // Proprietário do equipamento (AltGruas / Construtora / Locadora)
+  // Proprietário do equipamento (tecgruas / Construtora / Locadora)
   const [listaClientesUnificada, setListaClientesUnificada] = useState<Cliente[]>([])
   const [novoProprietarioTipo, setNovoProprietarioTipo] =
     useState<TipoProprietarioEquipamento>('construtora')
@@ -166,7 +166,7 @@ export default function Equipamentos() {
     setEnderecoNovaObra('')
     // Proprietário
     setNovoProprietarioTipo(
-      eq.proprietarioTipo && eq.proprietarioTipo !== 'altgruas'
+      eq.proprietarioTipo && eq.proprietarioTipo !== 'tecgruas'
         ? eq.proprietarioTipo
         : 'construtora',
     )
@@ -210,9 +210,9 @@ export default function Equipamentos() {
     setConstrutoraNovaObraId('')
     setClienteNovaObra('')
     setEnderecoNovaObra('')
-    setNovoProprietarioTipo('altgruas')
+    setNovoProprietarioTipo('tecgruas')
     setNovoProprietarioClienteId('')
-    setNovoProprietarioNome('AltGruas')
+    setNovoProprietarioNome('tecgruas')
     setModalNovoOpen(true)
   }
 
@@ -551,7 +551,7 @@ export default function Equipamentos() {
               })
               if (eqsObraDestaConstr.length >= 1) {
                 toast.error(
-                  'Modo Demonstração: sua conta permite cadastrar 1 equipamento. Contrate um serviço da Fator 4/AltGruas ou um pacote NeRo para liberar a frota completa — fale com o Plantão de Atendimento AltGruas: (47) 99675-5038 · suporte@altgruas.com.br',
+                  'Modo Demonstração: sua conta permite cadastrar 1 equipamento. Contrate um serviço da Fator 4/tecgruas ou um pacote NeRo para liberar a frota completa — fale com o Plantão de Atendimento tecgruas: (47) 99675-5038 · suporte@tecgruas.com.br',
                   { duration: 8000 },
                 )
                 return
@@ -840,7 +840,7 @@ export default function Equipamentos() {
                       <span className="block text-xs text-slate-600 space-y-1">
                         <span className="block">
                           📍 <strong>Obra:</strong>{' '}
-                          {obra ? `${obra.nome} (${obra.cliente})` : 'Pátio AltGruas'}
+                          {obra ? `${obra.nome} (${obra.cliente})` : 'Pátio tecgruas'}
                         </span>
                         <span className="block text-[11px] text-slate-500">
                           Horímetro:{' '}
@@ -1311,7 +1311,7 @@ export default function Equipamentos() {
                     onChange={(e) => setNovaObraId(e.target.value)}
                     className="w-full h-9 rounded-md border border-slate-300 bg-white px-3 py-1 text-xs shadow-xs focus:border-[#142857] focus:ring-1 focus:ring-[#142857] focus:outline-none"
                   >
-                    <option value="">Sem obra vinculada (Pátio AltGruas / Não alocado)</option>
+                    <option value="">Sem obra vinculada (Pátio tecgruas / Não alocado)</option>
                     {obras
                       .filter((ob) => {
                         if (!buscaObraSelect.trim()) return true
@@ -1594,7 +1594,7 @@ export default function Equipamentos() {
                   Excluir Equipamento Permanentemente
                 </DialogTitle>
                 <DialogDescription className="text-xs text-slate-500">
-                  Esta ação é destrutiva e removerá o equipamento da frota do AltGruas Control.
+                  Esta ação é destrutiva e removerá o equipamento da frota do tecgruas control.
                 </DialogDescription>
               </div>
             </div>

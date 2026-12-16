@@ -10,7 +10,7 @@ export interface RegistroAceiteTermos {
   userAgent?: string | null
 }
 
-const STORAGE_KEY_PREFIX = 'altgruas_termos_aceite_'
+const STORAGE_KEY_PREFIX = 'tecgruas_termos_aceite_'
 
 /**
  * Verifica no Supabase se o usuário logado já aceitou a versão vigente dos termos.
@@ -89,7 +89,7 @@ export async function registrarAceiteTermos(
     return {
       sucesso: false,
       error:
-        'Você está sem conexão com a internet. O aceite dos Termos de Uso precisa ser validado e registrado no servidor da AltGruas antes de acessar o aplicativo.',
+        'Você está sem conexão com a internet. O aceite dos Termos de Uso precisa ser validado e registrado no servidor da tecgruas antes de acessar o aplicativo.',
     }
   }
 

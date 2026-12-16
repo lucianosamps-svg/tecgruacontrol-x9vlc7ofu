@@ -9,18 +9,18 @@ import {
   Building2,
   ExternalLink,
 } from 'lucide-react'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 import { Card, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 
-export function CardContatoFixoAltGruas() {
-  const contato = CONTATO_FIXO_ALTGRUAS
+export function CardContatoFixotecgruas() {
+  const contato = CONTATO_FIXO_TECGRUAS
   const whatsappUrl = `https://wa.me/${contato.whatsappRaw}?text=${encodeURIComponent(
     contato.mensagemPadraoWhatsApp,
   )}`
   const telefoneUrl = `tel:${contato.telefoneRaw}`
   const emailUrl = `mailto:${contato.email}?subject=${encodeURIComponent(
-    '[AltGruas Control] Atendimento / Urgência Canteiro de Obras',
+    '[tecgruas control] Atendimento / Urgência Canteiro de Obras',
   )}`
 
   return (
@@ -42,7 +42,7 @@ export function CardContatoFixoAltGruas() {
           <div className="space-y-1">
             <span className="text-[11px] font-bold tracking-wider text-[#EA7A1E] uppercase flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-[#EA7A1E]" />
-              Responsável Fixo de Atendimento AltGruas
+              Responsável Fixo de Atendimento tecgruas
             </span>
             <h3 className="text-xl md:text-2xl font-black text-white tracking-tight">
               {contato.nome}

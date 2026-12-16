@@ -167,7 +167,7 @@ export function ModalCriarPacoteFechamento({
         })
       }
 
-      // 2. Documentos corporativos da AltGruas
+      // 2. Documentos corporativos da tecgruas
       for (const dId of docsSelecionados) {
         const doc = docsAtuais.find((d) => d.id === dId)
         if (doc) {
@@ -176,7 +176,7 @@ export function ModalCriarPacoteFechamento({
             id: doc.id,
             titulo: doc.nome,
             categoriaOuCurso: doc.categoria,
-            referencia: 'AltGruas Equipamentos',
+            referencia: 'tecgruas Equipamentos',
             dataValidade: doc.dataVencimento,
             versao: doc.versao || 1,
             arquivoUrl: doc.arquivoUrl,
@@ -365,7 +365,7 @@ export function ModalCriarPacoteFechamento({
               <div className="flex items-center gap-2">
                 <FileText className="w-4 h-4 text-[#0E1B3B]" />
                 <span className="font-semibold text-xs text-slate-800">
-                  1. Documentos Corporativos da AltGruas ({docsSelecionados.length} de{' '}
+                  1. Documentos Corporativos da tecgruas ({docsSelecionados.length} de{' '}
                   {docsAtuais.length} selecionados)
                 </span>
               </div>

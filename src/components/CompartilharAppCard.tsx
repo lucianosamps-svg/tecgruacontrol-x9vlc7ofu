@@ -21,13 +21,13 @@ import {
 import { toast } from 'sonner'
 import { QRCodeSVG } from './QRCodeSVG'
 
-// Domínio próprio oficial criado na Hostinger (app.altgruas.com.br)
-// Mantemos compatibilidade com https://prontuario-altgruas-0e7eb.goskip.app
-export const APP_CUSTOM_DOMAIN = 'https://app.altgruas.com.br'
+// Domínio próprio oficial criado na Hostinger (app.tecgruas.com.br)
+// Mantemos compatibilidade com https://prontuario-tecgruas-0e7eb.goskip.app
+export const APP_CUSTOM_DOMAIN = 'https://app.tecgruas.com.br'
 export const APP_PUBLIC_URL =
-  typeof window !== 'undefined' && window.location.hostname.includes('altgruas.com.br')
-    ? 'https://app.altgruas.com.br'
-    : 'https://prontuario-altgruas-0e7eb.goskip.app'
+  typeof window !== 'undefined' && window.location.hostname.includes('tecgruas.com.br')
+    ? 'https://app.tecgruas.com.br'
+    : 'https://prontuario-tecgruas-0e7eb.goskip.app'
 
 export const CompartilharAppCard: React.FC = () => {
   const [copiado, setCopiado] = useState(false)
@@ -50,7 +50,7 @@ export const CompartilharAppCard: React.FC = () => {
       }
       setCopiado(true)
       toast.success('Link copiado!', {
-        description: 'Endereço oficial do AltGruas Control pronto para colar e enviar.',
+        description: 'Endereço oficial do tecgruas control pronto para colar e enviar.',
       })
       setTimeout(() => setCopiado(false), 2500)
     } catch {
@@ -60,8 +60,8 @@ export const CompartilharAppCard: React.FC = () => {
 
   const handleCompartilhar = async () => {
     const dadosCompartilhamento = {
-      title: 'AltGruas Control',
-      text: 'Acesse o AltGruas Control — Gestão de frotas de gruas e elevadores de cremalheira:',
+      title: 'tecgruas control',
+      text: 'Acesse o tecgruas control — Gestão de frotas de gruas e elevadores de cremalheira:',
       url: APP_PUBLIC_URL,
     }
 
@@ -82,7 +82,7 @@ export const CompartilharAppCard: React.FC = () => {
   }
 
   const handleBaixarQrCode = () => {
-    const svgElement = document.getElementById('qr-code-altgruas-svg')
+    const svgElement = document.getElementById('qr-code-tecgruas-svg')
     if (!svgElement) return
 
     try {
@@ -92,7 +92,7 @@ export const CompartilharAppCard: React.FC = () => {
 
       const link = document.createElement('a')
       link.href = image64
-      link.download = 'altgruas-control-qrcode.svg'
+      link.download = 'tecgruas-control-qrcode.svg'
       document.body.appendChild(link)
       link.click()
       document.body.removeChild(link)
@@ -115,7 +115,7 @@ export const CompartilharAppCard: React.FC = () => {
               <div className="space-y-0.5">
                 <div className="flex items-center gap-2 flex-wrap">
                   <h3 className="text-sm font-bold text-[#0E1B3B]">
-                    Compartilhar o AltGruas Control
+                    Compartilhar o tecgruas control
                   </h3>
                   <span className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-2 py-0.5 rounded-full">
                     <ShieldCheck className="w-3 h-3 text-emerald-600" />
@@ -124,7 +124,7 @@ export const CompartilharAppCard: React.FC = () => {
                 </div>
                 <p className="text-xs text-slate-500 max-w-xl">
                   Envie este link para técnicos e construtoras. O acesso é exclusivo por contas
-                  criadas pela AltGruas.
+                  criadas pela tecgruas.
                 </p>
               </div>
             </div>
@@ -200,7 +200,7 @@ export const CompartilharAppCard: React.FC = () => {
           <DialogHeader className="text-center sm:text-center">
             <DialogTitle className="text-lg font-bold text-[#0E1B3B] flex items-center justify-center gap-2">
               <QrCode className="w-5 h-5 text-[#EA7A1E]" />
-              QR Code do AltGruas Control
+              QR Code do tecgruas control
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-500 mt-1">
               Escaneie com a câmera do celular para abrir o app ou imprima para fixar em obras e
@@ -210,7 +210,7 @@ export const CompartilharAppCard: React.FC = () => {
 
           <div className="flex flex-col items-center justify-center py-4 space-y-4">
             <div className="p-4 bg-white border-2 border-slate-200 rounded-2xl shadow-sm flex items-center justify-center">
-              <div id="qr-code-altgruas-svg">
+              <div id="qr-code-tecgruas-svg">
                 <QRCodeSVG
                   value={APP_PUBLIC_URL}
                   size={220}
@@ -226,7 +226,7 @@ export const CompartilharAppCard: React.FC = () => {
                 {APP_PUBLIC_URL}
               </p>
               <p className="text-[11px] text-slate-400">
-                O acesso requer login com credenciais autorizadas pela AltGruas.
+                O acesso requer login com credenciais autorizadas pela tecgruas.
               </p>
             </div>
           </div>

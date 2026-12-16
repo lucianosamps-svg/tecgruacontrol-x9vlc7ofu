@@ -182,7 +182,7 @@ export function ModuloObraPainel({
             <h4 className="text-sm font-bold text-slate-800">Como esta obra é medida</h4>
             <p className="text-[11px] text-slate-500 mt-0.5">
               Estes quatro campos são tudo que o app precisa. Ninguém no canteiro digita nada: a
-              posição da obra vem da ascensão da grua, que a AltGruas já registra.
+              posição da obra vem da ascensão da grua, que a tecgruas já registra.
             </p>
           </div>
 
@@ -444,7 +444,7 @@ export function ModuloObraPainel({
           <Info className="w-3.5 h-3.5 text-slate-400 shrink-0 mt-0.5" />
           <p className="text-[11px] text-slate-500 leading-relaxed">
             O planejado é a data agendada; o realizado é o check-in da equipe no canteiro. A obra
-            não precisa apontar nada — o registro nasce do serviço da AltGruas.
+            não precisa apontar nada — o registro nasce do serviço da tecgruas.
           </p>
         </div>
       </div>

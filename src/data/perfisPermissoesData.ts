@@ -14,7 +14,7 @@ export interface DefinicaoPerfil {
   id: PerfilId
   numero: number
   nome: string
-  lado: 'altgruas' | 'cliente'
+  lado: 'tecgruas' | 'cliente'
   descricao: string
   modulosPermitidos: string[]
 }
@@ -24,7 +24,7 @@ export const PERFIS_SISTEMA: DefinicaoPerfil[] = [
     id: 'admin',
     numero: 1,
     nome: 'Administrador',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     descricao:
       'Acesso global a tudo, incluindo todas as funções ocultas e solicitações de todos os clientes.',
     modulosPermitidos: [
@@ -64,9 +64,9 @@ export const PERFIS_SISTEMA: DefinicaoPerfil[] = [
     id: 'gestor',
     numero: 2,
     nome: 'Parceiro comercial (gestor)',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     descricao:
-      'Gestor da marca em outro território: não é funcionário da AltGruas nem perfil com acesso interno. Vende o Control na região dele e recebe percentual da receita recorrente que gerar (Ivan/SP 50%; demais 40%). No white label a receita da construtora é 100% do parceiro. Vê somente a carteira dele.',
+      'Gestor da marca em outro território: não é funcionário da tecgruas nem perfil com acesso interno. Vende o Control na região dele e recebe percentual da receita recorrente que gerar (Ivan/SP 50%; demais 40%). No white label a receita da construtora é 100% do parceiro. Vê somente a carteira dele.',
     // O QUE FICA FECHADO PARA O GESTOR (decisão do Samps, 19/11/2026):
     // Canais e territórios · Peças e Reposição · POPs NeRo · Matriz POP NeRo ·
     // Marca no Portal · Locações (e o Relatório de Locações, que é o mesmo
@@ -98,7 +98,7 @@ export const PERFIS_SISTEMA: DefinicaoPerfil[] = [
     id: 'tecnico_manutencao',
     numero: 3,
     nome: 'Técnico especialista de manutenção',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     descricao: 'Executa serviços em campo, check-in, check-out e gera relatórios de atendimento.',
     modulosPermitidos: [
       'Dashboard',
@@ -118,7 +118,7 @@ export const PERFIS_SISTEMA: DefinicaoPerfil[] = [
     id: 'tecnico_diagnostico',
     numero: 4,
     nome: 'Técnico de diagnóstico e avaliação de risco',
-    lado: 'altgruas',
+    lado: 'tecgruas',
     descricao: 'Avalia risco, cria e gerencia alertas de manutenção.',
     modulosPermitidos: [
       'Dashboard',
@@ -241,7 +241,7 @@ export const normalizarPerfil = (papel?: string | null): PerfilId => {
     .replace(/[\s-]+/g, '_')
     .replace(/[^a-z_]/g, '')
   if (p === 'admin' || p === 'administrador' || p === 'administrator') return 'admin'
-  if (p === 'gestor' || p === 'gestor_altgruas') return 'gestor'
+  if (p === 'gestor' || p === 'gestor_tecgruas') return 'gestor'
   if (p === 'tecnico_manutencao' || p === 'tecnico') return 'tecnico_manutencao'
   if (p === 'tecnico_diagnostico') return 'tecnico_diagnostico'
   if (

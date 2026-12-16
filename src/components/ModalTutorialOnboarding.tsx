@@ -29,7 +29,7 @@ export function ModalTutorialOnboarding() {
         className="w-[92vw] max-w-md p-0 overflow-hidden bg-white rounded-3xl border border-slate-200 shadow-2xl z-50 text-[#1A1A1A]"
         onPointerDownOutside={(e) => e.preventDefault()}
       >
-        {/* Header Visual com Identidade AltGruas: Azul #1D3A7C e Laranja #F48224 */}
+        {/* Header Visual com Identidade tecgruas: Azul #1D3A7C e Laranja #F48224 */}
         <div className="bg-[#1D3A7C] text-white p-6 relative">
           <div className="flex items-center justify-between pr-8">
             <div className="flex items-center gap-2">

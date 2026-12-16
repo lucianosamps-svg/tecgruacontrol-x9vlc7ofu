@@ -36,7 +36,7 @@ const formatTipoEquipamento = (tipo: string) => {
  * Faz o download da etiqueta em formato PNG 460x560 oficial com padrão NR-18
  */
 export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Obra em andamento') {
-  const url = `https://app.altgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
+  const url = `https://app.tecgruas.com.br/e/${encodeURIComponent(eq.numeroSerie)}`
   const canvas = document.createElement('canvas')
   canvas.width = 460
   canvas.height = 560
@@ -59,7 +59,7 @@ export function downloadEtiquetaPNG(eq: Equipamento, obraNomeTexto: string = 'Ob
   ctx.fillStyle = '#FFFFFF'
   ctx.font = 'bold 22px system-ui, -apple-system, sans-serif'
   ctx.textAlign = 'center'
-  ctx.fillText('▲ ALTGRUAS CONTROL', canvas.width / 2, 48)
+  ctx.fillText('▲ TECGRUAS CONTROL', canvas.width / 2, 48)
 
   ctx.font = '12px system-ui, -apple-system, sans-serif'
   ctx.fillStyle = '#EA7A1E'
@@ -143,7 +143,7 @@ export function ModalEtiquetaRastreabilidade({
 }: ModalEtiquetaRastreabilidadeProps) {
   if (!equipamento) return null
 
-  const urlTag = `https://app.altgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`
+  const urlTag = `https://app.tecgruas.com.br/e/${encodeURIComponent(equipamento.numeroSerie)}`
   const localNome = obraNome || 'Pátio Central de Equipamentos'
 
   return (
@@ -167,7 +167,7 @@ export function ModalEtiquetaRastreabilidade({
         >
           {/* Faixa Superior Azul Marinho */}
           <div className="bg-[#0E1B3B] text-white py-2.5 px-3 text-center">
-            <p className="font-black text-xs tracking-wider">▲ ALTGRUAS CONTROL</p>
+            <p className="font-black text-xs tracking-wider">▲ TECGRUAS CONTROL</p>
             <p className="text-[9px] text-[#EA7A1E] font-bold uppercase tracking-tight">
               RASTREABILIDADE DE EQUIPAMENTO
             </p>
@@ -192,7 +192,7 @@ export function ModalEtiquetaRastreabilidade({
               {localNome}
             </p>
             <p className="font-mono text-[9px] text-slate-500 break-all select-all">
-              https://app.altgruas.com.br/e/{equipamento.numeroSerie}
+              https://app.tecgruas.com.br/e/{equipamento.numeroSerie}
             </p>
           </div>
 

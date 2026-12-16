@@ -34,7 +34,7 @@ import { BannerComercialPortal } from '@/components/portal/BannerComercialPortal
 import { CardInstalacaoApp } from '@/components/CardInstalacaoApp'
 import { BannerModoDemoPortal } from '@/components/portal/BannerModoDemoPortal'
 import { AvisoUpgrade } from '@/components/AvisoUpgrade'
-import { avaliarStatusConstrutora, CONTATO_PLANTAO_ALTGRUAS } from '@/services/politicaUsoService'
+import { avaliarStatusConstrutora, CONTATO_PLANTAO_TECGRUAS } from '@/services/politicaUsoService'
 import { Lock, Sparkles } from 'lucide-react'
 
 export default function PortalDashboard() {
@@ -134,7 +134,7 @@ export default function PortalDashboard() {
             </div>
             <div>
               <h4 className="font-bold text-sm text-slate-900">
-                Documentos da AltGruas, Técnicos & Contrato Vigente
+                Documentos da tecgruas, Técnicos & Contrato Vigente
               </h4>
               <p className="text-xs text-slate-500">
                 Acesse e baixe certidões, ARTs, apólices, contratos sociais e perfis dos técnicos
@@ -225,7 +225,7 @@ export default function PortalDashboard() {
                   Dados da Construtora
                 </CardTitle>
                 <CardDescription className="text-xs text-slate-500">
-                  Ficha cadastral da sua empresa registrada na AltGruas
+                  Ficha cadastral da sua empresa registrada na tecgruas
                 </CardDescription>
               </div>
             </div>
@@ -351,7 +351,7 @@ export default function PortalDashboard() {
                     Status do Vínculo
                   </span>
                   <p className="text-xs font-semibold text-emerald-700">
-                    ✓ Conectado à base AltGruas
+                    ✓ Conectado à base tecgruas
                   </p>
                 </div>
               </div>
@@ -367,7 +367,7 @@ export default function PortalDashboard() {
               </h4>
               <p className="text-xs text-slate-500 max-w-md mx-auto">
                 O seu perfil ainda não foi associado a uma empresa cadastrada. Solicite à equipe de
-                administração da AltGruas a vinculação do seu cadastro.
+                administração da tecgruas a vinculação do seu cadastro.
               </p>
             </div>
           )}
@@ -407,7 +407,7 @@ export default function PortalDashboard() {
           <AvisoUpgrade
             compacto
             titulo="Liberar Indicadores Avançados e Gestão NeRo"
-            descricao="No piloto, a ampliação do plano é combinada diretamente com o Plantão AltGruas — sem checkout automático."
+            descricao="No piloto, a ampliação do plano é combinada diretamente com o Plantão tecgruas — sem checkout automático."
             recurso="Indicadores Avançados e Gestão Integrada NeRo"
           />
         </Card>
@@ -468,7 +468,7 @@ export default function PortalDashboard() {
                 <span className="text-xs font-medium text-slate-500">unidade(s)</span>
               </div>
               <p className="mt-3 text-xs text-slate-500">
-                {parados > 0 ? `${parados} parada(s) preventiva` : 'Revisões da AltGruas'}
+                {parados > 0 ? `${parados} parada(s) preventiva` : 'Revisões da tecgruas'}
               </p>
             </CardContent>
           </Card>
@@ -534,7 +534,7 @@ export default function PortalDashboard() {
               Nossas Obras
             </h3>
             <p className="text-xs text-slate-500">
-              Canteiros ativos com equipamentos sob gestão e acompanhamento da AltGruas
+              Canteiros ativos com equipamentos sob gestão e acompanhamento da tecgruas
             </p>
           </div>
 
@@ -559,7 +559,7 @@ export default function PortalDashboard() {
             <AvisoUpgrade
               compacto
               titulo="Liberar a gestão multiobra"
-              descricao="Fale com o Plantão AltGruas para converter sua conta — todos os dados são preservados."
+              descricao="Fale com o Plantão tecgruas para converter sua conta — todos os dados são preservados."
               recurso="Gestão Multiobra"
             />
           </div>
@@ -574,7 +574,7 @@ export default function PortalDashboard() {
               Nenhuma obra vinculada à sua construtora
             </h4>
             <p className="text-xs text-slate-500 max-w-md mx-auto">
-              Assim que a equipe da AltGruas cadastrar ou associar seus canteiros de obras, eles
+              Assim que a equipe da tecgruas cadastrar ou associar seus canteiros de obras, eles
               aparecerão aqui com o status, endereço, responsáveis e equipamentos alocados.
             </p>
           </div>
@@ -681,7 +681,7 @@ export default function PortalDashboard() {
               Equipamentos Alocados nos Seus Canteiros
             </h3>
             <p className="text-xs text-slate-500">
-              Gruas de torre e elevadores de cremalheira atendidos pela AltGruas
+              Gruas de torre e elevadores de cremalheira atendidos pela tecgruas
             </p>
           </div>
 
@@ -708,7 +708,7 @@ export default function PortalDashboard() {
               Nenhum equipamento alocado no momento
             </h4>
             <p className="text-xs text-slate-500 max-w-md mx-auto">
-              Assim que a equipe técnica da AltGruas alocar uma grua ou elevador de cremalheira para
+              Assim que a equipe técnica da tecgruas alocar uma grua ou elevador de cremalheira para
               as suas obras, a ficha técnica e os laudos aparecerão aqui automaticamente.
             </p>
           </div>
@@ -794,10 +794,10 @@ export default function PortalDashboard() {
       <div className="rounded-2xl bg-amber-50/70 border border-amber-200 p-4 text-xs text-amber-950 space-y-2">
         <div className="font-bold text-amber-900 flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4 text-[#FF9742]" />
-          <span>Política de Uso do AltGruas Control (Versão 1.1 — 18 de outubro de 2026)</span>
+          <span>Política de Uso do tecgruas control (Versão 1.1 — 18 de outubro de 2026)</span>
         </div>
         <p className="text-[11px] leading-relaxed italic text-amber-950">
-          "O AltGruas Control é o prontuário digital da AltGruas para gruas e elevadores de
+          "O tecgruas control é o prontuário digital da tecgruas para gruas e elevadores de
           cremalheira. Clientes da base e clientes NeRo usam gratuitamente, sem limite de
           equipamentos. Não clientes podem testar por 30 dias com 1 equipamento; depois, continuam
           com acesso de consulta e exportação até contratar ou assinar. O app registra e organiza
@@ -806,14 +806,14 @@ export default function PortalDashboard() {
           e podem ser exportados a qualquer momento."
         </p>
         <p className="text-[10px] text-amber-900 font-medium">
-          Dúvidas ou conversão comercial: {CONTATO_PLANTAO_ALTGRUAS.textoContato}
+          Dúvidas ou conversão comercial: {CONTATO_PLANTAO_TECGRUAS.textoContato}
         </p>
       </div>
 
       {/* RODAPÉ DO PORTAL COM LINK PARA OS TERMOS DE USO */}
       <div className="pt-4 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
         <span>
-          © {new Date().getFullYear()} AltGruas Control — Portal da Construtora (AltGruas & Fator 4)
+          © {new Date().getFullYear()} tecgruas control — Portal da Construtora (tecgruas & Fator 4)
         </span>
         <Link
           to="/termos?modo=leitura"

@@ -191,7 +191,7 @@ export async function carregarRelatorio(id: string): Promise<RelatorioAtendiment
  * Relatórios de atendimento visíveis para o usuário logado.
  *
  * Não filtra por empresa aqui de propósito: quem recorta é a RLS
- * (relatorios_select_escopo_v2). O lado AltGruas vê tudo; o cliente vê
+ * (relatorios_select_escopo_v2). O lado tecgruas vê tudo; o cliente vê
  * apenas os atendimentos feitos nas obras da própria empresa. Filtro em
  * memória seria segurança de fachada — um cliente conseguiria puxar
  * relatório de outro trocando o parâmetro.

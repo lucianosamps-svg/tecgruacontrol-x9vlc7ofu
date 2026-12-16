@@ -1,7 +1,7 @@
-// Constantes institucionais da AltGruas Control
+// Constantes institucionais da tecgruas control
 // Responsável Fixo de Contato para Suporte e Urgências (exibido na tela de Solicitação de Serviço)
 
-export interface ContatoFixoAltGruas {
+export interface ContatoFixotecgruas {
   nome: string
   cargo: string
   empresa: string
@@ -15,19 +15,19 @@ export interface ContatoFixoAltGruas {
   avisoUrgencia: string
 }
 
-export const CONTATO_FIXO_ALTGRUAS: ContatoFixoAltGruas = {
-  nome: 'Plantão de Atendimento AltGruas',
+export const CONTATO_FIXO_TECGRUAS: ContatoFixotecgruas = {
+  nome: 'Plantão de Atendimento tecgruas',
   cargo: 'Coordenação Técnica e Atendimento de Frotas',
-  empresa: 'AltGruas Equipamentos e Serviços',
+  empresa: 'tecgruas Equipamentos e Serviços',
   telefoneFormatado: '(47) 99675-5038',
   telefoneRaw: '47996755038',
   whatsappFormatado: '(47) 99675-5038',
   whatsappRaw: '5547996755038',
-  email: 'suporte@altgruas.com.br',
+  email: 'suporte@tecgruas.com.br',
   horarioAtendimento:
     'Segunda a Sexta das 07h30 às 18h00 · Plantão 24h para emergências em canteiro',
   mensagemPadraoWhatsApp:
-    'Olá, equipe AltGruas! Estou em contato através do AltGruas Control sobre uma solicitação de serviço.',
+    'Olá, equipe tecgruas! Estou em contato através do tecgruas control sobre uma solicitação de serviço.',
   avisoUrgencia:
     'Para urgências, quebras imprevistas ou risco operacional em canteiro, ligue imediatamente ou chame no WhatsApp acima. O formulário abaixo é destinado a solicitações normais de programação.',
 }
@@ -77,13 +77,13 @@ export const STATUS_SOLICITACAO_MAP: Record<
     label: 'Recebida',
     ordem: 1,
     cor: 'bg-slate-100 text-slate-800 border-slate-300',
-    descricao: 'Solicitação registrada no sistema, aguardando análise técnica da AltGruas',
+    descricao: 'Solicitação registrada no sistema, aguardando análise técnica da tecgruas',
   },
   agendada: {
     label: 'Agendada',
     ordem: 2,
     cor: 'bg-blue-100 text-blue-800 border-blue-300',
-    descricao: 'Data de atendimento programada pela coordenação técnica da AltGruas',
+    descricao: 'Data de atendimento programada pela coordenação técnica da tecgruas',
   },
   em_execucao: {
     label: 'Em Execução',
@@ -127,11 +127,11 @@ export const PAPEL_PRETENDIDO_ACESSO_MAP: Record<
   string,
   { label: string; papelSistema: string; descricao: string }
 > = {
-  // Lado AltGruas
+  // Lado tecgruas
   admin: {
     label: '1. Administrador',
     papelSistema: 'admin',
-    descricao: 'Gestão administrativa global AltGruas',
+    descricao: 'Gestão administrativa global tecgruas',
   },
   tecnico_manutencao: {
     label: '2. Técnico especialista de manutenção',

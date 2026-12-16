@@ -166,14 +166,14 @@ export function ModalDetalheUsuario({
       )
     }
     switch (papel) {
-      // 1. Administrador (AltGruas)
+      // 1. Administrador (tecgruas)
       case 'admin':
         return (
           <Badge className="bg-purple-100 text-purple-800 border-purple-200 font-bold text-xs gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-purple-600" /> Administrador
           </Badge>
         )
-      // 2. Técnico especialista de manutenção (AltGruas)
+      // 2. Técnico especialista de manutenção (tecgruas)
       case 'tecnico_manutencao':
       case 'tecnico':
         return (
@@ -181,7 +181,7 @@ export function ModalDetalheUsuario({
             <Wrench className="w-3.5 h-3.5 text-emerald-600" /> Técnico especialista de manutenção
           </Badge>
         )
-      // 3. Técnico de diagnóstico e avaliação de risco (AltGruas)
+      // 3. Técnico de diagnóstico e avaliação de risco (tecgruas)
       case 'tecnico_diagnostico':
         return (
           <Badge className="bg-cyan-100 text-cyan-800 border-cyan-200 font-bold text-xs gap-1">
@@ -189,7 +189,7 @@ export function ModalDetalheUsuario({
             risco
           </Badge>
         )
-      // 2. Gestor (AltGruas, legado de papel)
+      // 2. Gestor (tecgruas, legado de papel)
       case 'gestor':
         return (
           <Badge className="bg-sky-100 text-sky-800 border-sky-200 font-bold text-xs gap-1">

@@ -3230,12 +3230,12 @@ export type Database = {
       }
       gestor_carteira_ids: { Args: never; Returns: string[] }
       has_any_user: { Args: never; Returns: boolean }
-      is_altgruas_billing: { Args: never; Returns: boolean }
-      is_altgruas_team: { Args: never; Returns: boolean }
-      is_gestor_altgruas: { Args: never; Returns: boolean }
+      is_tecgruas_billing: { Args: never; Returns: boolean }
+      is_tecgruas_team: { Args: never; Returns: boolean }
+      is_gestor_tecgruas: { Args: never; Returns: boolean }
       is_gestor_parceiro: { Args: never; Returns: boolean }
       is_meu_registro: { Args: { p_criado_por: string }; Returns: boolean }
-      is_modelo_equipe_altgruas: { Args: never; Returns: boolean }
+      is_modelo_equipe_tecgruas: { Args: never; Returns: boolean }
       is_modelo_gestor_tecnico: { Args: never; Returns: boolean }
       is_user_lado_cliente: { Args: never; Returns: boolean }
       licenca_do_usuario: {

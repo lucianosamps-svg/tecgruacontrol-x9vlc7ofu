@@ -48,7 +48,7 @@ export async function carregarPopsNeRo(): Promise<PopNeRoItem[]> {
 
 /**
  * Atualiza a revisão e a data de revisão de um POP NeRo no banco de dados.
- * Restrito para gestores e administradores da AltGruas Control.
+ * Restrito para gestores e administradores da tecgruas control.
  */
 export async function atualizarRevisaoPop(
   id: string,

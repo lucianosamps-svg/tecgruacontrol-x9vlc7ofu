@@ -64,12 +64,12 @@ export function ModalVerPerfilAtual({
 
   const definicaoPerfil = PERFIS_SISTEMA.find((p) => p.id === perfilEfetivoId) || PERFIS_SISTEMA[0]
 
-  const nomeUsuario = profile?.nome || user?.email?.split('@')[0] || 'Usuário AltGruas'
+  const nomeUsuario = profile?.nome || user?.email?.split('@')[0] || 'Usuário tecgruas'
   const emailUsuario = profile?.email || user?.email || '—'
   const empresaVinculada =
     profile?.construtoraNome ||
-    (definicaoPerfil.lado === 'altgruas'
-      ? 'AltGruas Locadora & Equipamentos'
+    (definicaoPerfil.lado === 'tecgruas'
+      ? 'tecgruas Locadora & Equipamentos'
       : 'Construtora / Cliente não vinculada')
 
   // Módulos do menu permitidos conforme a matriz já existente
@@ -170,7 +170,7 @@ export function ModalVerPerfilAtual({
     {
       id: 'gestao_usuarios',
       titulo: 'Administração de Usuários e Perfis',
-      descricao: 'Gestão institucional de contas de acesso ao ecossistema AltGruas Control.',
+      descricao: 'Gestão institucional de contas de acesso ao ecossistema tecgruas control.',
       autorizada: canManageUsers,
       icone: Shield,
     },
@@ -187,7 +187,7 @@ export function ModalVerPerfilAtual({
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-[#F48224]" />
               <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#F48224]">
-                ALTGRUAS CONTROL v2
+                TECGRUAS CONTROL v2
               </span>
             </div>
             <div className="flex items-center gap-2">
@@ -196,7 +196,7 @@ export function ModalVerPerfilAtual({
                 className="text-[10px] uppercase font-black px-2 py-0.5 border-white/30 text-white bg-white/10"
               >
                 Perfil #{definicaoPerfil.numero} ·{' '}
-                {definicaoPerfil.lado === 'altgruas' ? 'AltGruas' : 'Cliente'}
+                {definicaoPerfil.lado === 'tecgruas' ? 'tecgruas' : 'Cliente'}
               </Badge>
               {perfilSimuladoAtivo && (
                 <Badge className="bg-amber-500 text-slate-950 text-[10px] font-black uppercase">
@@ -297,8 +297,8 @@ export function ModalVerPerfilAtual({
                 <span className="text-[10px] text-slate-500 block mt-0.5">
                   Lado:{' '}
                   <strong className="text-slate-700">
-                    {definicaoPerfil.lado === 'altgruas'
-                      ? 'Equipe AltGruas (Interno)'
+                    {definicaoPerfil.lado === 'tecgruas'
+                      ? 'Equipe tecgruas (Interno)'
                       : 'Cliente / Construtora'}
                   </strong>
                 </span>
@@ -391,11 +391,11 @@ export function ModalVerPerfilAtual({
           <div className="rounded-xl bg-amber-500/10 border border-amber-500/30 p-3.5 flex items-start gap-2.5 text-xs text-amber-950">
             <Info className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
             <div className="space-y-0.5">
-              <p className="font-bold">Regra de Segurança e Governança NeRo / AltGruas Control:</p>
+              <p className="font-bold">Regra de Segurança e Governança NeRo / tecgruas control:</p>
               <p className="text-[11px] text-slate-700 leading-relaxed">
                 Esta tela é estritamente somente leitura. Não é permitido alterar o perfil ou trocar
                 de perfil por aqui. Alterações cadastrais e de atribuição de perfil são realizadas
-                exclusivamente pela AltGruas mediante solicitação formal do Representante Legal.
+                exclusivamente pela tecgruas mediante solicitação formal do Representante Legal.
               </p>
             </div>
           </div>

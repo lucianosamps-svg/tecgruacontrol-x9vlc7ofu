@@ -29,7 +29,7 @@ import {
   ExternalLink,
   MessageSquare,
 } from 'lucide-react'
-import { CONTATO_FIXO_ALTGRUAS, PAPEL_PRETENDIDO_ACESSO_MAP } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS, PAPEL_PRETENDIDO_ACESSO_MAP } from '@/data/contatotecgruasData'
 import { criarSolicitacaoAcesso } from '@/services/solicitacoesAcessoService'
 import { PapelPretendidoAcesso } from '@/types/prontuario'
 import { toast } from 'sonner'
@@ -133,7 +133,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
                 Solicitação de Acesso ao App
               </DialogTitle>
               <DialogDescription className="text-xs text-slate-200 mt-0.5">
-                AltGruas Control · Apoio à rastreabilidade técnica NR-18 e NR-35
+                tecgruas control · Apoio à rastreabilidade técnica NR-18 e NR-35
               </DialogDescription>
             </div>
           </div>
@@ -149,7 +149,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
                 Solicitação Registrada na Fila de Aprovação!
               </h3>
               <p className="text-xs text-slate-600 max-w-sm mx-auto leading-relaxed">
-                Seu pedido foi recebido com sucesso pela coordenação da AltGruas.
+                Seu pedido foi recebido com sucesso pela coordenação da tecgruas.
               </p>
             </div>
 
@@ -160,9 +160,9 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
                 <span>Política de Acesso & Verificação Cadastral</span>
               </div>
               <p className="text-[11px] text-amber-900">
-                O cadastro no <strong>AltGruas Control</strong> é realizado exclusivamente pela
-                AltGruas após conferência cadastral da construtora e validação do papel operacional.
-                O retorno será realizado pelo <strong>Plantão de Atendimento AltGruas</strong> pelos
+                O cadastro no <strong>tecgruas control</strong> é realizado exclusivamente pela
+                tecgruas após conferência cadastral da construtora e validação do papel operacional.
+                O retorno será realizado pelo <strong>Plantão de Atendimento tecgruas</strong> pelos
                 contatos informados.
               </p>
             </div>
@@ -192,7 +192,7 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
             {/* Contato Fixo do Plantão para urgências */}
             <div className="p-3.5 bg-slate-900 text-white rounded-xl space-y-2">
               <span className="text-[10px] font-bold uppercase tracking-wider text-[#EA7A1E] block">
-                Plantão de Atendimento AltGruas (Urgências)
+                Plantão de Atendimento tecgruas (Urgências)
               </span>
               <p className="text-[11px] text-slate-300 leading-snug">
                 Caso sua obra necessite de liberação urgente para checklist ou início de turno, fale
@@ -200,21 +200,21 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1 border-t border-slate-800 text-[11px]">
                 <a
-                  href={`https://wa.me/${CONTATO_FIXO_ALTGRUAS.whatsappRaw}`}
+                  href={`https://wa.me/${CONTATO_FIXO_TECGRUAS.whatsappRaw}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-emerald-400 hover:underline font-bold"
                 >
                   <Phone className="w-3.5 h-3.5" />
-                  <span>WhatsApp: {CONTATO_FIXO_ALTGRUAS.telefoneFormatado}</span>
+                  <span>WhatsApp: {CONTATO_FIXO_TECGRUAS.telefoneFormatado}</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
                 <a
-                  href={`mailto:${CONTATO_FIXO_ALTGRUAS.email}`}
+                  href={`mailto:${CONTATO_FIXO_TECGRUAS.email}`}
                   className="inline-flex items-center gap-1.5 text-amber-300 hover:underline"
                 >
                   <Mail className="w-3.5 h-3.5" />
-                  <span>{CONTATO_FIXO_ALTGRUAS.email}</span>
+                  <span>{CONTATO_FIXO_TECGRUAS.email}</span>
                 </a>
               </div>
             </div>
@@ -233,12 +233,12 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/90 text-slate-600 space-y-1.5 leading-relaxed">
               <div className="flex items-center gap-1.5 font-bold text-xs text-[#0E1B3B]">
                 <Info className="w-4 h-4 text-[#EA7A1E] shrink-0" />
-                <span>Cadastro centralizado pela AltGruas</span>
+                <span>Cadastro centralizado pela tecgruas</span>
               </div>
               <p className="text-[11px]">
                 A construtora não realiza auto-cadastro. Este formulário envia seu pedido para a
                 nossa fila de aprovação interna. O retorno e credenciais oficiais são fornecidos
-                pelo <strong>Plantão AltGruas</strong> via e-mail ou WhatsApp após a validação.
+                pelo <strong>Plantão tecgruas</strong> via e-mail ou WhatsApp após a validação.
               </p>
             </div>
 
@@ -357,10 +357,10 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
                       9. Sinaleiro (Inspeções e amarração de carga)
                     </SelectItem>
                     <SelectItem value="tecnico_manutencao">
-                      2. Técnico especialista de manutenção (AltGruas)
+                      2. Técnico especialista de manutenção (tecgruas)
                     </SelectItem>
                     <SelectItem value="tecnico_diagnostico">
-                      3. Técnico de diagnóstico e avaliação de risco (AltGruas)
+                      3. Técnico de diagnóstico e avaliação de risco (tecgruas)
                     </SelectItem>
                   </SelectContent>
                 </Select>
@@ -388,9 +388,9 @@ export function ModalSolicitarAcesso({ open, onOpenChange }: ModalSolicitarAcess
             <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-[11px] text-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span className="flex items-center gap-1">
                 <Building className="w-3.5 h-3.5 text-[#0E1B3B]" />
-                Plantão AltGruas: <strong>{CONTATO_FIXO_ALTGRUAS.telefoneFormatado}</strong>
+                Plantão tecgruas: <strong>{CONTATO_FIXO_TECGRUAS.telefoneFormatado}</strong>
               </span>
-              <span className="font-mono text-slate-500">{CONTATO_FIXO_ALTGRUAS.email}</span>
+              <span className="font-mono text-slate-500">{CONTATO_FIXO_TECGRUAS.email}</span>
             </div>
 
             <div className="flex items-center justify-end gap-2 pt-2 border-t border-slate-100">

@@ -160,7 +160,7 @@ export async function extrairTextoPdf(arquivo: File): Promise<string> {
 }
 
 /**
- * Normaliza e mapeia o tipo de tarefa da OS Auvo para o TipoEvento interno do AltGruas Control
+ * Normaliza e mapeia o tipo de tarefa da OS Auvo para o TipoEvento interno do tecgruas control
  */
 export function mapearTipoTarefaAuvo(tipoTarefaRaw: string): TipoEvento {
   const t = tipoTarefaRaw.toLowerCase().trim()

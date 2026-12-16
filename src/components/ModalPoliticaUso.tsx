@@ -19,7 +19,7 @@ import {
 } from '@/data/politicaUsoData'
 import {
   TEXTO_RESUMO_POLITICA_SECAO_11,
-  CONTATO_PLANTAO_ALTGRUAS,
+  CONTATO_PLANTAO_TECGRUAS,
 } from '@/services/politicaUsoService'
 import {
   Dialog,
@@ -57,7 +57,7 @@ export function ModalPoliticaUso({ open, onOpenChange }: ModalPoliticaUsoProps) 
                   </span>
                 </div>
                 <DialogTitle className="text-xl font-extrabold text-[#0E1B3B] tracking-tight mt-1">
-                  Política de Uso do AltGruas Control
+                  Política de Uso do tecgruas control
                 </DialogTitle>
                 <DialogDescription className="text-xs text-slate-500">
                   Emissor: {EMISSOR_POLITICA} · Vigência: {DATA_EMISSAO_POLITICA}
@@ -80,11 +80,11 @@ export function ModalPoliticaUso({ open, onOpenChange }: ModalPoliticaUsoProps) 
             <div className="pt-1 flex flex-wrap items-center gap-3 text-[11px] text-amber-900 font-semibold">
               <span className="flex items-center gap-1">
                 <Phone className="w-3.5 h-3.5 text-[#EA7A1E]" />
-                {CONTATO_PLANTAO_ALTGRUAS.telefone}
+                {CONTATO_PLANTAO_TECGRUAS.telefone}
               </span>
               <span className="flex items-center gap-1">
                 <Mail className="w-3.5 h-3.5 text-[#EA7A1E]" />
-                {CONTATO_PLANTAO_ALTGRUAS.email}
+                {CONTATO_PLANTAO_TECGRUAS.email}
               </span>
             </div>
           </div>
@@ -121,7 +121,7 @@ export function ModalPoliticaUso({ open, onOpenChange }: ModalPoliticaUsoProps) 
 
         <DialogFooter className="border-t pt-3 flex items-center justify-between">
           <p className="text-[11px] text-slate-500">
-            Versão vigente sempre disponível no aplicativo AltGruas Control.
+            Versão vigente sempre disponível no aplicativo tecgruas control.
           </p>
           <Button
             type="button"

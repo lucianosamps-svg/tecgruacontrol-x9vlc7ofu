@@ -165,7 +165,7 @@ export default function Usuarios() {
   const [modalConviteOpen, setModalConviteOpen] = useState(false)
   const [usuarioParaConvite, setUsuarioParaConvite] = useState<ConviteUsuarioTarget | null>(null)
 
-  // Modal de Redefinição de Senha (exclusivo Admin/Gestor AltGruas)
+  // Modal de Redefinição de Senha (exclusivo Admin/Gestor tecgruas)
   const [modalRedefinirSenhaOpen, setModalRedefinirSenhaOpen] = useState(false)
   const [usuarioParaRedefinirSenha, setUsuarioParaRedefinirSenha] = useState<PerfilUsuario | null>(
     null,
@@ -354,10 +354,10 @@ export default function Usuarios() {
     setModalDetalheUsuarioOpen(true)
   }
 
-  // Abrir modal de redefinição de senha (apenas Admin/Gestor AltGruas)
+  // Abrir modal de redefinição de senha (apenas Admin/Gestor tecgruas)
   const handleAbrirRedefinirSenha = (u: PerfilUsuario) => {
     if (!isAdmin && !isGestor) {
-      toast.error('Apenas Administradores e Gestores da AltGruas podem redefinir senhas.')
+      toast.error('Apenas Administradores e Gestores da tecgruas podem redefinir senhas.')
       return
     }
     if (u.id === profile?.id) {
@@ -672,14 +672,14 @@ export default function Usuarios() {
         }
       }
 
-      const vinculoTipoFinal = cidFinal ? 'construtora' : 'altgruas'
+      const vinculoTipoFinal = cidFinal ? 'construtora' : 'tecgruas'
       const cargoFuncaoFinal = cidFinal
         ? getPapelLabel(novoPapelVal)
         : novoPapelVal === 'admin'
-          ? 'Administrador AltGruas'
+          ? 'Administrador tecgruas'
           : novoPapelVal === 'gestor'
-            ? 'Gestor AltGruas'
-            : 'Técnico AltGruas'
+            ? 'Gestor tecgruas'
+            : 'Técnico tecgruas'
 
       // Usar upsert para garantir que contas criadas sem perfil agora recebam um perfil em public.profiles
       const { error } = await (supabase as any).from('profiles').upsert(
@@ -734,7 +734,7 @@ export default function Usuarios() {
         }
       }
 
-      const vinculoTipoFinal = construtoraIdSelecionada ? 'construtora' : 'altgruas'
+      const vinculoTipoFinal = construtoraIdSelecionada ? 'construtora' : 'tecgruas'
 
       const updatePayload: Record<string, any> = {
         construtora_id: construtoraIdSelecionada,
@@ -856,14 +856,14 @@ export default function Usuarios() {
       )
     }
     switch (papel) {
-      // 1. Administrador (AltGruas)
+      // 1. Administrador (tecgruas)
       case 'admin':
         return (
           <Badge className="bg-purple-100 text-purple-800 border-purple-200 font-bold text-[11px] gap-1">
             <ShieldCheck className="w-3 h-3 text-purple-600" /> Administrador
           </Badge>
         )
-      // 2. Técnico especialista de manutenção (AltGruas)
+      // 2. Técnico especialista de manutenção (tecgruas)
       case 'tecnico_manutencao':
       case 'tecnico':
         return (
@@ -871,14 +871,14 @@ export default function Usuarios() {
             <Wrench className="w-3 h-3 text-emerald-600" /> Técnico especialista de manutenção
           </Badge>
         )
-      // 3. Técnico de diagnóstico e avaliação de risco (AltGruas)
+      // 3. Técnico de diagnóstico e avaliação de risco (tecgruas)
       case 'tecnico_diagnostico':
         return (
           <Badge className="bg-cyan-100 text-cyan-800 border-cyan-200 font-bold text-[11px] gap-1">
             <Layers className="w-3 h-3 text-cyan-600" /> Técnico de diagnóstico e avaliação de risco
           </Badge>
         )
-      // 2. Gestor (AltGruas, legado de papel)
+      // 2. Gestor (tecgruas, legado de papel)
       case 'gestor':
         return (
           <Badge className="bg-sky-100 text-sky-800 border-sky-200 font-bold text-[11px] gap-1">
@@ -979,7 +979,7 @@ export default function Usuarios() {
           </div>
           <p className="text-xs md:text-sm text-slate-500">
             Módulo próprio que concentra cadastro, perfis e aprovação de acessos vinculados à
-            AltGruas ou clientes.
+            tecgruas ou clientes.
           </p>
         </div>
 
@@ -991,7 +991,7 @@ export default function Usuarios() {
                 variant="outline"
                 size="sm"
                 className="text-xs border-[#1D3A7C]/30 text-[#1D3A7C] hover:bg-[#1D3A7C]/10 font-bold"
-                title="Acessar página de Apresentação Comercial do AltGruas Control para reuniões e exportação em PDF"
+                title="Acessar página de Apresentação Comercial do tecgruas control para reuniões e exportação em PDF"
               >
                 <a href="/apresentacao-comercial" target="_blank" rel="noopener noreferrer">
                   <ExternalLink className="w-3.5 h-3.5 mr-1.5 text-[#F48224]" />
@@ -1113,7 +1113,7 @@ export default function Usuarios() {
             </span>
           ) : isGestor ? (
             <span className="text-amber-700 font-semibold block">
-              ℹ Acesso de Gestor (Lado AltGruas): Você pode visualizar e gerenciar apenas os
+              ℹ Acesso de Gestor (Lado tecgruas): Você pode visualizar e gerenciar apenas os
               usuários que você cadastrou. Permissão restrita para cadastrar técnicos de manutenção
               e técnicos de diagnóstico.
             </span>
@@ -1346,7 +1346,7 @@ export default function Usuarios() {
                                 )}
                               </div>
                             ) : (
-                              <span className="text-slate-400">Uso interno AltGruas</span>
+                              <span className="text-slate-400">Uso interno tecgruas</span>
                             )}
                           </td>
 
@@ -1401,7 +1401,7 @@ export default function Usuarios() {
                                   <span>Convidar</span>
                                 </Button>
 
-                                {/* Botão Redefinir Senha (apenas Admin/Gestor AltGruas) */}
+                                {/* Botão Redefinir Senha (apenas Admin/Gestor tecgruas) */}
                                 {(isAdmin || isGestor) && !isCurrent && (
                                   <Button
                                     variant="outline"
@@ -1422,7 +1422,7 @@ export default function Usuarios() {
                                   disabled={isReenviando || isConfirmando}
                                   onClick={() => handleReenviarConfirmacao(u)}
                                   className="h-8 px-2 text-[11px] font-bold border-amber-300 text-amber-800 hover:bg-amber-50 hover:border-amber-400 gap-1"
-                                  title="Reenviar e-mail com link de confirmação/ativação oficial AltGruas"
+                                  title="Reenviar e-mail com link de confirmação/ativação oficial tecgruas"
                                 >
                                   <Send
                                     className={`w-3 h-3 ${isReenviando ? 'animate-pulse' : ''}`}
@@ -1966,7 +1966,7 @@ export default function Usuarios() {
 
               {gestoresDisponiveis.length === 0 ? (
                 <p className="text-[11px] text-slate-400 italic">
-                  Nenhum gestor parceiro cadastrado. Cadastre um usuário com papel "Gestor AltGruas"
+                  Nenhum gestor parceiro cadastrado. Cadastre um usuário com papel "Gestor tecgruas"
                   na aba Usuários.
                 </p>
               ) : (
@@ -2011,7 +2011,7 @@ export default function Usuarios() {
               </div>
               <p className="text-[11px] text-slate-500 leading-snug">
                 A marcação dessas caixas define automaticamente o perfil de acesso da construtora no
-                app. Responsável: administração e gestão comercial da AltGruas.
+                app. Responsável: administração e gestão comercial da tecgruas.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
@@ -2025,7 +2025,7 @@ export default function Usuarios() {
                   <div className="text-[11px]">
                     <span className="font-bold text-slate-900 block">Cliente da base</span>
                     <span className="text-slate-500 text-[10px]">
-                      Relacionamento ativo com AltGruas ou Fator 4. Uso gratuito e ilimitado.
+                      Relacionamento ativo com tecgruas ou Fator 4. Uso gratuito e ilimitado.
                     </span>
                   </div>
                 </label>
@@ -2318,7 +2318,7 @@ export default function Usuarios() {
         }}
       />
 
-      {/* MODAL REDEFINIR SENHA (EXCLUSIVO ADMIN/GESTOR ALTGRUAS) */}
+      {/* MODAL REDEFINIR SENHA (EXCLUSIVO ADMIN/GESTOR TECGRUAS) */}
       <ModalRedefinirSenha
         open={modalRedefinirSenhaOpen}
         onOpenChange={setModalRedefinirSenhaOpen}

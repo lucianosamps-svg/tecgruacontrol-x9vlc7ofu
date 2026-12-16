@@ -34,9 +34,9 @@ export default function AjudaFaq() {
     : FAQ_POR_PERFIL[perfilEfetivoId as keyof typeof FAQ_POR_PERFIL] || [
         {
           numero: 1,
-          pergunta: 'Como obter suporte ou atendimento da AltGruas?',
+          pergunta: 'Como obter suporte ou atendimento da tecgruas?',
           resposta:
-            'Acesse a área de Solicitações ou entre em contato diretamente pelo WhatsApp/telefone do plantão AltGruas disponível na plataforma.',
+            'Acesse a área de Solicitações ou entre em contato diretamente pelo WhatsApp/telefone do plantão tecgruas disponível na plataforma.',
         },
         {
           numero: 2,
@@ -49,11 +49,11 @@ export default function AjudaFaq() {
   const tituloPagina = isAdmin ? 'Ajuda & FAQ do Administrador' : 'Ajuda & FAQ'
   const descricaoPagina = isAdmin
     ? 'Consulte as respostas operacionais mais frequentes sobre gestão de clientes, escopos de perfis, solicitações, modo offline e rastreabilidade QR.'
-    : `Consulte as principais orientações e procedimentos para o seu perfil (${perfilAtual.nome}) no AltGruas Control.`
+    : `Consulte as principais orientações e procedimentos para o seu perfil (${perfilAtual.nome}) no tecgruas control.`
 
   return (
     <div className="space-y-6 max-w-4xl mx-auto">
-      {/* Banner Principal com Identidade AltGruas: Azul #1D3A7C e Laranja #F48224 */}
+      {/* Banner Principal com Identidade tecgruas: Azul #1D3A7C e Laranja #F48224 */}
       <div className="bg-[#1D3A7C] text-white rounded-3xl p-6 md:p-8 shadow-xl relative overflow-hidden">
         <div className="absolute right-0 top-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none" />
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -182,7 +182,7 @@ export default function AjudaFaq() {
                   <div className="space-y-1">
                     <div className="flex items-center justify-between">
                       <span className="text-[10px] font-black uppercase tracking-wider text-slate-400">
-                        #{p.numero} • {p.lado === 'altgruas' ? 'AltGruas' : 'Cliente'}
+                        #{p.numero} • {p.lado === 'tecgruas' ? 'tecgruas' : 'Cliente'}
                       </span>
                       {isAtivo && (
                         <span className="text-[9px] font-extrabold uppercase bg-[#1D3A7C] text-white px-1.5 py-0.2 rounded-full">

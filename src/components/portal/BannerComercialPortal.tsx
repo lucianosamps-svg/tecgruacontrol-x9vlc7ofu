@@ -4,7 +4,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Sparkles, ArrowRight, ShieldCheck, PhoneCall, Layers } from 'lucide-react'
-import { CONTATO_FIXO_ALTGRUAS } from '@/data/contatoAltGruasData'
+import { CONTATO_FIXO_TECGRUAS } from '@/data/contatotecgruasData'
 
 /**
  * Banner comercial do portal da construtora.
@@ -34,7 +34,7 @@ export const BannerComercialPortal: React.FC<BannerComercialPortalProps> = ({ cl
                 className="bg-orange-100/80 text-orange-800 border-orange-300 font-semibold text-[11px] px-2 py-0.5 flex items-center gap-1"
               >
                 <Sparkles className="w-3 h-3 text-orange-600" />
-                Área Comercial AltGruas
+                Área Comercial tecgruas
               </Badge>
               <span className="text-[11px] text-slate-500 hidden sm:inline-flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
@@ -48,7 +48,7 @@ export const BannerComercialPortal: React.FC<BannerComercialPortalProps> = ({ cl
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                 Solicite o orçamento pelo portal: informe as características da obra e receba a
-                proposta técnica-comercial do time AltGruas.
+                proposta técnica-comercial do time tecgruas.
               </p>
             </div>
 
@@ -60,7 +60,7 @@ export const BannerComercialPortal: React.FC<BannerComercialPortalProps> = ({ cl
               <span className="hidden md:inline-flex text-slate-300">•</span>
               <span className="inline-flex items-center gap-1">
                 <PhoneCall className="w-3 h-3 text-[#101F42]" /> Plantão comercial:{' '}
-                {CONTATO_FIXO_ALTGRUAS.telefoneFormatado}
+                {CONTATO_FIXO_TECGRUAS.telefoneFormatado}
               </span>
             </div>
           </div>

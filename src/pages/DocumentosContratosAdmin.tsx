@@ -249,7 +249,7 @@ export function DocumentosContratosAdmin() {
   const handleDownloadDoc = async (doc: DocumentoEmpresa) => {
     await registrarAuditoriaAcesso({
       usuarioId: user?.id,
-      usuarioNome: profile?.nome || 'Usuário AltGruas',
+      usuarioNome: profile?.nome || 'Usuário tecgruas',
       usuarioEmail: user?.email || '',
       usuarioPapel: profile?.papel || '',
       tipoDocumento: 'documento_empresa',
@@ -409,7 +409,7 @@ export function DocumentosContratosAdmin() {
               Central de Documentos & Fechamento de Contrato
             </h1>
             <p className="text-white/85 text-xs sm:text-sm max-w-2xl mt-1 leading-relaxed">
-              Hub unificado para envio de documentos corporativos da AltGruas, pastas de
+              Hub unificado para envio de documentos corporativos da tecgruas, pastas de
               certificados dos técnicos, montagem de pacotes de fechamento para construtoras e
               rastreio de envios.
             </p>
@@ -490,7 +490,7 @@ export function DocumentosContratosAdmin() {
       <div className="p-3 bg-amber-50 border border-amber-200 rounded-lg text-xs text-amber-900 flex items-start gap-2.5">
         <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
         <div>
-          <strong>Regra NeRo e Validade Jurídica:</strong> O AltGruas Control centraliza o envio,
+          <strong>Regra NeRo e Validade Jurídica:</strong> O tecgruas control centraliza o envio,
           organiza o histórico de versões e alerta prazos com antecedência para apoiar o cumprimento
           de NR-18 e NR-35. O app não substitui o ateste legal dos órgãos competentes — a validade
           jurídica corresponde sempre à data expressa nos documentos originais expedidos por CREA,
@@ -588,7 +588,7 @@ export function DocumentosContratosAdmin() {
                     Nenhum pacote de fechamento montado
                   </h3>
                   <p className="text-xs text-slate-500 mt-1 max-w-md mx-auto">
-                    Reúna os documentos corporativos da AltGruas e os certificados dos técnicos que
+                    Reúna os documentos corporativos da tecgruas e os certificados dos técnicos que
                     atuarão na obra em um dossiê único para envio ao cliente.
                   </p>
                 </div>
@@ -792,7 +792,7 @@ export function DocumentosContratosAdmin() {
                     className={`border transition-all ${
                       ehVersaoAnterior
                         ? 'opacity-70 bg-slate-50 border-dashed border-slate-300'
-                        : 'border-slate-200 hover:border-altgruas-blue/50'
+                        : 'border-slate-200 hover:border-tecgruas-blue/50'
                     }`}
                   >
                     <CardHeader className="p-3.5 pb-2">
@@ -1109,7 +1109,7 @@ export function DocumentosContratosAdmin() {
                 </p>
                 <p className="text-xs text-slate-400 mt-1">
                   {isTecnico
-                    ? 'Suas escalações nos canteiros de obras aparecerão aqui assim que cadastradas pela gestão AltGruas.'
+                    ? 'Suas escalações nos canteiros de obras aparecerão aqui assim que cadastradas pela gestão tecgruas.'
                     : 'Vincule técnicos capacitados para liberar o acesso nos canteiros das construtoras parceiras.'}
                 </p>
               </CardContent>
@@ -1335,7 +1335,7 @@ export function DocumentosContratosAdmin() {
                 <p className="text-xs text-emerald-600 mt-1">
                   {isTecnico
                     ? 'Seus certificados e os documentos corporativos vigentes estão dentro do prazo de validade.'
-                    : 'Todos os documentos da AltGruas e dos técnicos habilitados estão em conformidade de prazo.'}
+                    : 'Todos os documentos da tecgruas e dos técnicos habilitados estão em conformidade de prazo.'}
                 </p>
               </CardContent>
             </Card>

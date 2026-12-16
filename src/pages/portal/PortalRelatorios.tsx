@@ -117,7 +117,7 @@ export default function PortalRelatorios() {
         status: item?.status === 'conforme' ? 'cumprido' : 'pendente',
         detalhe:
           item?.status === 'conforme'
-            ? 'Inspecionado conforme norma pelo corpo técnico AltGruas'
+            ? 'Inspecionado conforme norma pelo corpo técnico tecgruas'
             : item?.observacao || 'Não conformidade apontada na inspeção de campo',
       }))
     }
@@ -314,7 +314,7 @@ export default function PortalRelatorios() {
           </div>
           <h3 className="text-base font-bold text-slate-800">Nenhum equipamento alocado</h3>
           <p className="text-xs text-slate-500">
-            Assim que a AltGruas alocar uma grua ou elevador para sua obra, você poderá gerar os
+            Assim que a tecgruas alocar uma grua ou elevador para sua obra, você poderá gerar os
             relatórios e históricos aqui.
           </p>
         </div>
@@ -329,7 +329,7 @@ export default function PortalRelatorios() {
               </div>
               <div>
                 <h1 className="text-2xl font-black text-[#142857] tracking-tight">
-                  AltGruas Control
+                  tecgruas control
                 </h1>
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                   Portal do Cliente · Apoio a Controles e Rastreabilidade NR-18 & NR-35

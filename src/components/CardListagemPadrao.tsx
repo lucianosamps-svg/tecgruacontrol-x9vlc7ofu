@@ -31,7 +31,7 @@ export interface CardListagemPadraoProps {
   botaoIcone?: ReactNode
   /** Clique no botão de ação principal */
   onAcaoPrincipal: () => void
-  /** Variante de cor do botão principal (default: segue varianteCor ou azul AltGruas) */
+  /** Variante de cor do botão principal (default: segue varianteCor ou azul tecgruas) */
   botaoVarianteCor?: CorBadgeCard
   /** Clique no card inteiro */
   onClickCard?: () => void
