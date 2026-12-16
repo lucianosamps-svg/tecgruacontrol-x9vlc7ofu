@@ -26,7 +26,7 @@ interface RequestBody {
 }
 
 // Papéis que pertencem ao LADO CLIENTE (construtora / locatária).
-// IMPORTANTE: 'gestor' NÃO entra aqui. O gestor é ADMIN REGIONAL da AltGruas:
+// IMPORTANTE: 'gestor' NÃO entra aqui. O gestor é ADMIN REGIONAL da TecGrua:
 // vê e opera apenas o que ele mesmo cadastrou, e não pertence a nenhuma
 // construtora. Quando ele estava nesta lista, o cadastro exigia uma construtora
 // e criava o gestor com vinculo_tipo='construtora', mandando-o para o portal
@@ -181,7 +181,7 @@ Deno.serve(async (req: Request) => {
     const redirectTo =
       body.emailRedirectTo ||
       (requestOrigin && requestOrigin.startsWith('http') ? requestOrigin : null) ||
-      'https://app.altgruas.com.br/'
+      'https://app.tecgrua.com.br/'
 
     // ==========================================
     // AÇÃO: RESEND (Reenviar confirmação)
@@ -411,14 +411,14 @@ Deno.serve(async (req: Request) => {
         }
       }
 
-      const vinculoTipo = finalConstrutoraId ? 'construtora' : 'altgruas'
+      const vinculoTipo = finalConstrutoraId ? 'construtora' : 'tecgrua'
       const cargoFuncao = finalConstrutoraId
         ? obterLabelPapelCargo(papel)
         : papel === 'admin'
-          ? 'Administrador AltGruas'
+          ? 'Administrador TecGrua'
           : papel === 'gestor'
-            ? 'Administrador Regional AltGruas'
-            : 'Técnico Especialista AltGruas'
+            ? 'Administrador Regional TecGrua'
+            : 'Técnico Especialista TecGrua'
 
       const profileData: Record<string, any> = {
         id: userId,

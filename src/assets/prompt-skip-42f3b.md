@@ -1,6 +1,6 @@
 # Prompt para entregar na Skip — Atendimento de Campo
 
-> Cole o bloco abaixo no chat do projeto **AltGruas Control** (Skip, projeto 59824).
+> Cole o bloco abaixo no chat do projeto **TecGrua Control** (Skip, projeto 59824).
 > Ele já está adaptado ao schema real do app.
 
 ---
@@ -46,7 +46,7 @@ Faltam **duas melhorias** que já foram desenhadas e validadas:
    — devolve um HTML A4 completo, autocontido, com:
 
    - `@page { size: A4 portrait; margin: 14mm 13mm 18mm 13mm; }` (sem isso o navegador imprime em Letter e corta)
-   - Cabeçalho: "ALTGRUAS CONTROL" + subtítulo "Relatório de Atendimento Técnico de Campo" + badge com o código do relatório + data de emissão
+   - Cabeçalho: "TECGRUA CONTROL" + subtítulo "Relatório de Atendimento Técnico de Campo" + badge com o código do relatório + data de emissão
    - Bloco de identificação com barra laranja à esquerda: tipo de serviço em destaque, obra, data, equipamento, técnico, endereço, contato, responsável
    - **Faixa de tempos em 3 colunas**: Chegada · Saída · Tempo no local (última em azul de destaque)
    - Linha miúda com local e coordenadas do check-in
@@ -81,7 +81,7 @@ Faltam **duas melhorias** que já foram desenhadas e validadas:
 
 - [ ] Técnico abre o atendimento no celular, toca em "Tirar foto", câmera abre, foto sobe e aparece na galeria
 - [ ] Foto de 4 MB chega ao Storage com menos de 500 KB
-- [ ] Relatório abre em nova janela com a marca AltGruas e a faixa de tempos visível
+- [ ] Relatório abre em nova janela com a marca TecGrua e a faixa de tempos visível
 - [ ] "Salvar em PDF" gera A4 sem cortar margem e sem o menu do app
 - [ ] Itens não conformes aparecem em vermelho com a observação
 - [ ] QA verde (setup, análise, build, integrações)

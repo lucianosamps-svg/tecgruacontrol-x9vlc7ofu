@@ -7,7 +7,7 @@ import { corsHeaders } from '../_shared/cors.ts'
  * ---------------------------------------------------------------------------
  * Emite a cobrança de UM ciclo da licença no Asaas (boleto ou PIX).
  *
- * Por que não usamos a "Assinatura" do Asaas: o AltGruas Control já controla o
+ * Por que não usamos a "Assinatura" do Asaas: o TecGrua Control já controla o
  * vencimento do ciclo (data_vencimento + ciclo_dias) e o prazo mínimo de 12
  * meses. Se o Asaas também agendasse, teríamos dois relógios brigando. Aqui o
  * app manda quando cobrar; o Asaas só processa.
@@ -15,7 +15,7 @@ import { corsHeaders } from '../_shared/cors.ts'
  * Body:
  *   { assinatura_id: string, billing_type?: 'BOLETO' | 'PIX' }
  *
- * Quem pode chamar: admin/gestor AltGruas (equipe de cobrança).
+ * Quem pode chamar: admin/gestor TecGrua (equipe de cobrança).
  * ---------------------------------------------------------------------------
  */
 
@@ -87,7 +87,7 @@ Deno.serve(async (req: Request) => {
     return json({ error: 'Backend sem configuração do Supabase.' }, 500)
   }
 
-  // ---- 1. Autorização: só a equipe de cobrança da AltGruas ----
+  // ---- 1. Autorização: só a equipe de cobrança da TecGrua ----
   const authHeader = req.headers.get('Authorization')
   if (!authHeader) return json({ error: 'Token ausente.' }, 401)
 
@@ -105,10 +105,10 @@ Deno.serve(async (req: Request) => {
 
   const admin = createClient(supabaseUrl, serviceKey, { auth: { persistSession: false } })
 
-  // is_altgruas_billing() roda com o contexto do usuário
-  const { data: podeCobrar, error: erroPerm } = await caller.rpc('is_altgruas_billing')
+  // is_tecgrua_billing() roda com o contexto do usuário
+  const { data: podeCobrar, error: erroPerm } = await caller.rpc('is_tecgrua_billing')
   if (erroPerm || podeCobrar !== true) {
-    return json({ error: 'Apenas a equipe de cobrança da AltGruas pode emitir cobranças.' }, 403)
+    return json({ error: 'Apenas a equipe de cobrança da TecGrua pode emitir cobranças.' }, 403)
   }
 
   // ---- 2. Dados da assinatura ----
@@ -211,7 +211,7 @@ Deno.serve(async (req: Request) => {
       billingType,
       value: Number(valor.toFixed(2)),
       dueDate: vencimento,
-      description: `AltGruas Control — licença ${ass.faixa ?? ''} · ${ass.empresa_nome}`.trim(),
+      description: `TecGrua Control — licença ${ass.faixa ?? ''} · ${ass.empresa_nome}`.trim(),
       externalReference: assinaturaId,
     },
   })

@@ -157,7 +157,7 @@ Deno.serve(async (req: Request) => {
           email,
           nome: `[Simulação] ${p.rotulo}`,
           papel: p.perfil,
-          vinculo_tipo: p.cliente_id ? 'construtora' : 'altgruas',
+          vinculo_tipo: p.cliente_id ? 'construtora' : 'tecgrua',
           is_persona: true,
           persona_app: app,
           persona_perfil: p.perfil,

@@ -55,7 +55,7 @@ Deno.serve(async (req: Request) => {
       `[Notificação Solicitação de Acesso] Novo pedido recebido: #${payload.solicitacaoId || 'novo'} - ${solicitanteNome} (${empresaNome}) | Papel pretendido: ${papelFormatado}`,
     )
 
-    // Buscar e-mails da equipe AltGruas (admin e gestor) para quem notificar
+    // Buscar e-mails da equipe TecGrua (admin e gestor) para quem notificar
     const supabaseAdmin = createClient(supabaseUrl, supabaseServiceKey)
     const { data: profiles } = await supabaseAdmin
       .from('profiles')
@@ -66,42 +66,42 @@ Deno.serve(async (req: Request) => {
       .map((p) => p.email)
       .filter((em): em is string => Boolean(em && em.includes('@')))
 
-    // Contato fixo oficial AltGruas de plantão: suporte@altgruas.com.br
-    if (!destinatarios.includes('suporte@altgruas.com.br')) {
-      destinatarios.push('suporte@altgruas.com.br')
+    // Contato fixo oficial TecGrua de plantão: suporte@tecgrua.com.br
+    if (!destinatarios.includes('suporte@tecgrua.com.br')) {
+      destinatarios.push('suporte@tecgrua.com.br')
     }
     if (!destinatarios.includes('carlos@vendogruas.com.br')) {
       destinatarios.push('carlos@vendogruas.com.br')
     }
-    if (!destinatarios.includes('luciano@altgruas.com.br')) {
-      destinatarios.push('luciano@altgruas.com.br')
+    if (!destinatarios.includes('luciano@tecgrua.com.br')) {
+      destinatarios.push('luciano@tecgrua.com.br')
     }
 
-    // Se houver RESEND_API_KEY configurada, envia e-mail formal ao Plantão AltGruas (NUNCA ao solicitante)
+    // Se houver RESEND_API_KEY configurada, envia e-mail formal ao Plantão TecGrua (NUNCA ao solicitante)
     const resendKey = Deno.env.get('RESEND_API_KEY')
     let emailEnviado = false
 
     if (resendKey && destinatarios.length > 0) {
       try {
-        const assunto = `[AltGruas Control] 📋 Nova Solicitação de Acesso ao App - ${solicitanteNome} (${empresaNome})`
+        const assunto = `[TecGrua Control] 📋 Nova Solicitação de Acesso ao App - ${solicitanteNome} (${empresaNome})`
 
         const html = `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
             <div style="background: #0D3B45; padding: 20px; text-align: center; color: #ffffff;">
-              <h2 style="margin: 0; font-size: 20px; font-weight: 800;">AltGruas Control</h2>
+              <h2 style="margin: 0; font-size: 20px; font-weight: 800;">TecGrua Control</h2>
               <p style="margin: 4px 0 0; font-size: 12px; color: #FF8C42; font-weight: 600; text-transform: uppercase;">
                 Fila de Aprovação de Acesso ao App
               </p>
             </div>
             <div style="padding: 24px;">
               <div style="display: inline-block; padding: 4px 12px; border-radius: 9999px; font-size: 11px; font-weight: bold; margin-bottom: 16px; background: #fef3c7; color: #92400e;">
-                PENDENTE DE APROVAÇÃO PELA ALTGRUAS
+                PENDENTE DE APROVAÇÃO PELA TECGRUA
               </div>
               <h3 style="margin: 0 0 12px 0; font-size: 16px; color: #0D3B45;">
                 Novo Pedido de Acesso Recebido na Tela de Login
               </h3>
               <p style="font-size: 13px; color: #475569; margin: 0 0 16px 0; line-height: 1.5;">
-                Um usuário enviou solicitação de acesso ao app. Conforme a política da AltGruas, nenhuma conta é criada automaticamente. O pedido aguarda sua avaliação na fila de aprovação.
+                Um usuário enviou solicitação de acesso ao app. Conforme a política da TecGrua, nenhuma conta é criada automaticamente. O pedido aguarda sua avaliação na fila de aprovação.
               </p>
 
               <table style="width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 16px;">
@@ -122,7 +122,7 @@ Deno.serve(async (req: Request) => {
               </div>
 
               <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 14px; margin-bottom: 20px; font-size: 12px; color: #166534;">
-                <strong>Ações disponíveis no AltGruas Control:</strong>
+                <strong>Ações disponíveis no TecGrua Control:</strong>
                 <ul style="margin: 6px 0 0 0; padding-left: 18px; line-height: 1.5;">
                   <li><strong>Aprovar e criar usuário:</strong> pré-preenche o cadastro com senha padrão 123456.</li>
                   <li><strong>Enviar como convite:</strong> gera mensagem via WhatsApp/cópia/PDF pelo canal existente.</li>
@@ -131,7 +131,7 @@ Deno.serve(async (req: Request) => {
               </div>
 
               <p style="font-size: 12px; color: #64748b; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 12px;">
-                Acesse o app AltGruas Control no menu <strong>Solicitações &rarr; Acessos Pendentes</strong> para avaliar este pedido. Plantão AltGruas: suporte@altgruas.com.br | (47) 99675-5038.
+                Acesse o app TecGrua Control no menu <strong>Solicitações &rarr; Acessos Pendentes</strong> para avaliar este pedido. Plantão TecGrua: suporte@tecgrua.com.br | (47) 99675-5038.
               </p>
             </div>
           </div>
@@ -144,7 +144,7 @@ Deno.serve(async (req: Request) => {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            from: 'AltGruas Control <notificacoes@altgruas.com.br>',
+            from: 'TecGrua Control <notificacoes@tecgrua.com.br>',
             to: destinatarios,
             subject: assunto,
             html,

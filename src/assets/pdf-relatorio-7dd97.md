@@ -1,7 +1,7 @@
 # Solução 2 — PDF do relatório de atendimento
 
-> Relatório de campo em A4 com a identidade AltGruas, gerado do próprio navegador.
-> Validado no AltGruas Control v0.0.118 (Skip projeto 59824).
+> Relatório de campo em A4 com a identidade TecGrua, gerado do próprio navegador.
+> Validado no TecGrua Control v0.0.118 (Skip projeto 59824).
 
 ## O problema
 
@@ -26,7 +26,7 @@ O projeto **já usava esse padrão** em `pacotesExportService.ts` — mantive a 
 
 ## Estrutura do documento
 
-1. **Cabeçalho** — ALTGRUAS CONTROL, subtítulo, código do relatório e data de emissão
+1. **Cabeçalho** — TECGRUA CONTROL, subtítulo, código do relatório e data de emissão
 2. **Bloco de identificação** — tipo de serviço em destaque; obra, data, equipamento, técnico, endereço, contato e responsável
 3. **Faixa de tempos** — chegada · saída · tempo no local (o dado que importa para medir produtividade), com a posição do check-in em letra miúda
 4. **Alertas** — operação interrompida e itens não conformes em blocos vermelhos separados

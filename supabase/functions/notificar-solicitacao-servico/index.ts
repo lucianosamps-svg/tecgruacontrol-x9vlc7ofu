@@ -75,7 +75,7 @@ Deno.serve(async (req: Request) => {
       `[Notificação Solicitação] Nova solicitação recebida: #${payload.solicitacaoId || 'novo'} - ${tipoDescricao} | Urgência: ${urgenciaTexto} | Fluxo: ${fluxoTexto} | Construtora: ${payload.construtoraNome || 'N/A'}`,
     )
 
-    // Buscar e-mails da equipe AltGruas (admin e gestor) para quem notificar
+    // Buscar e-mails da equipe TecGrua (admin e gestor) para quem notificar
     const supabaseAdmin = createClient(supabaseUrl, supabaseServiceKey)
     const { data: profiles, error: pError } = await supabaseAdmin
       .from('profiles')
@@ -86,16 +86,16 @@ Deno.serve(async (req: Request) => {
       .map((p) => p.email)
       .filter((em): em is string => Boolean(em && em.includes('@')))
 
-    // Sempre incluir e-mail operacional de plantão AltGruas atual
-    // Para cotações comerciais e suporte institucional: suporte@altgruas.com.br
-    if (!destinatarios.includes('suporte@altgruas.com.br')) {
-      destinatarios.push('suporte@altgruas.com.br')
+    // Sempre incluir e-mail operacional de plantão TecGrua atual
+    // Para cotações comerciais e suporte institucional: suporte@tecgrua.com.br
+    if (!destinatarios.includes('suporte@tecgrua.com.br')) {
+      destinatarios.push('suporte@tecgrua.com.br')
     }
     if (!destinatarios.includes('carlos@vendogruas.com.br')) {
       destinatarios.push('carlos@vendogruas.com.br')
     }
-    if (!destinatarios.includes('luciano@altgruas.com.br')) {
-      destinatarios.push('luciano@altgruas.com.br')
+    if (!destinatarios.includes('luciano@tecgrua.com.br')) {
+      destinatarios.push('luciano@tecgrua.com.br')
     }
 
     // Se houver um provedor de envio configurado nos secrets (ex.: RESEND_API_KEY ou SENDGRID_API_KEY)
@@ -105,13 +105,13 @@ Deno.serve(async (req: Request) => {
     if (resendKey && destinatarios.length > 0) {
       try {
         const assunto = isCotacaoComercial
-          ? `[AltGruas Comercial] Nova Cotação de Equipamentos - ${payload.construtoraNome || 'Construtora'}`
-          : `[AltGruas Control] ${urgenciaTexto === 'URGENTE' ? '🚨 URGENTE: ' : ''}Nova Solicitação de Serviço (${tipoDescricao}) - ${payload.construtoraNome || 'Construtora'}`
+          ? `[TecGrua Comercial] Nova Cotação de Equipamentos - ${payload.construtoraNome || 'Construtora'}`
+          : `[TecGrua Control] ${urgenciaTexto === 'URGENTE' ? '🚨 URGENTE: ' : ''}Nova Solicitação de Serviço (${tipoDescricao}) - ${payload.construtoraNome || 'Construtora'}`
 
         const html = `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
             <div style="background: #0D3B45; padding: 20px; text-align: center; color: #ffffff;">
-              <h2 style="margin: 0; font-size: 20px; font-weight: 800;">AltGruas Control</h2>
+              <h2 style="margin: 0; font-size: 20px; font-weight: 800;">TecGrua Control</h2>
               <p style="margin: 4px 0 0; font-size: 12px; color: #FF8C42; font-weight: 600; text-transform: uppercase;">
                 ${isCotacaoComercial ? 'Área Comercial &bull; Consulta de Equipamentos' : 'Central de Atendimento & Operações'}
               </p>
@@ -141,7 +141,7 @@ Deno.serve(async (req: Request) => {
               </div>
               ${payload.fotoUrl ? `<p style="font-size: 12px; margin-bottom: 16px;"><a href="${payload.fotoUrl}" target="_blank" style="color: #FF8C42; font-weight: bold; text-decoration: underline;">Visualizar anexo enviado pelo cliente &rarr;</a></p>` : ''}
               <p style="font-size: 12px; color: #64748b; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 12px;">
-                Acesse o AltGruas Control no menu <strong>Solicitações</strong> para visualizar todos os detalhes e responder à construtora. Destino oficial: Plantão de Atendimento AltGruas (suporte@altgruas.com.br / (47) 99675-5038).
+                Acesse o TecGrua Control no menu <strong>Solicitações</strong> para visualizar todos os detalhes e responder à construtora. Destino oficial: Plantão de Atendimento TecGrua (suporte@tecgrua.com.br / (47) 99675-5038).
               </p>
             </div>
           </div>
@@ -154,7 +154,7 @@ Deno.serve(async (req: Request) => {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            from: 'AltGruas Control <notificacoes@altgruas.com.br>',
+            from: 'TecGrua Control <notificacoes@tecgrua.com.br>',
             to: destinatarios,
             subject: assunto,
             html,

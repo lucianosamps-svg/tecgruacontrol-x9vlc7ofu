@@ -1,7 +1,7 @@
 # Solução 1 — Foto pela câmera do celular
 
 > Como o técnico tira foto direto do app, com compressão no aparelho antes do envio.
-> Validado no AltGruas Control v0.0.118 (Skip projeto 59824).
+> Validado no TecGrua Control v0.0.118 (Skip projeto 59824).
 
 ## O problema
 

@@ -1,5 +1,5 @@
 /**
- * Script de renderização vetorial e rasterização para ícones PWA da AltGruas Control.
+ * Script de renderização vetorial e rasterização para ícones PWA da TecGrua Control.
  * Gera imagens PNG nos tamanhos necessários com fundos sólidos, transparência e formatos ICO.
  * Focado em legibilidade técnica nos tamanhos pequenos (16px, 32px, 180px, 192px, 512px).
  */
@@ -104,7 +104,7 @@ function createIcoFromPngs(pngBuffers) {
 
 // -------------------------------------------------------------------------
 // RENDERIZADOR RASTER 2D DE ALTA PERFORMANCE (Software Rasterizer)
-// Renderiza o símbolo técnico da AltGruas (torre de grua + lança + gancho + A)
+// Renderiza o símbolo técnico da TecGrua (torre de grua + lança + gancho + T)
 // Diretamente em buffer RGBA em qualquer resolução (16 a 512 px)
 // -------------------------------------------------------------------------
 
@@ -266,14 +266,14 @@ function drawLetterA(rgba, w, h, cx, cy, size, color) {
 }
 
 /**
- * Gera um canvas RGBA com o ícone oficial AltGruas Control
+ * Gera um canvas RGBA com o ícone oficial TecGrua Control
  * @param {number} size - Largura/altura em pixels
  * @param {boolean} isMaskable - Se true, preenche 100% de fundo e ajusta escala para safe-zone (~72%)
  */
-function renderAltGruasIcon(size, isMaskable = false) {
+function renderTecGruaIcon(size, isMaskable = false) {
   const rgba = new Uint8Array(size * size * 4)
 
-  // Cores institucionais AltGruas
+  // Cores institucionais TecGrua
   // #002B49 (RGB: 0, 43, 73) Azul marinho institucional
   // #EA6A1E (RGB: 234, 106, 30) Laranja institucional
   // #F48024 (RGB: 244, 128, 36) Laranja destaque
@@ -453,7 +453,7 @@ function renderAltGruasIcon(size, isMaskable = false) {
     colorWhite,
   )
 
-  // 11. Moitão e Gancho de Elevação AltGruas
+  // 11. Moitão e Gancho de Elevação TecGrua
   fillCircle(rgba, size, size, S(361), SY(236), 10 * scale, colorLightOrange)
   fillCircle(rgba, size, size, S(361), SY(236), 6 * scale, colorWhite)
 
@@ -476,7 +476,7 @@ function renderAltGruasIcon(size, isMaskable = false) {
     colorWhite,
   )
 
-  // 12. Monograma "A" de AltGruas circular na base (marca registrada)
+  // 12. Monograma "T" de TecGrua circular na base (marca registrada)
   const badgeCx = S(392)
   const badgeCy = SY(392)
   const badgeR = 44 * scale
@@ -498,51 +498,49 @@ function generateAllIcons() {
     fs.mkdirSync(iconesV36Dir, { recursive: true })
   }
 
-  console.log(
-    '[generate-icons] Gerando novo Ícone de Instalação AltGruas Control em icones-v36/...',
-  )
+  console.log('[generate-icons] Gerando novo Ícone de Instalação TecGrua Control em icones-v36/...')
 
   // 1. icon-512.png (512x512) - purpose: any
   console.log(' -> icones-v36/icon-512.png')
-  const rgba512 = renderAltGruasIcon(512, false)
+  const rgba512 = renderTecGruaIcon(512, false)
   const png512 = encodeRgbaToPng(512, 512, rgba512)
   fs.writeFileSync(path.join(iconesV36Dir, 'icon-512.png'), png512)
 
   // 2. icon-192.png (192x192) - purpose: any
   console.log(' -> icones-v36/icon-192.png')
-  const rgba192 = renderAltGruasIcon(192, false)
+  const rgba192 = renderTecGruaIcon(192, false)
   const png192 = encodeRgbaToPng(192, 192, rgba192)
   fs.writeFileSync(path.join(iconesV36Dir, 'icon-192.png'), png192)
 
   // 3. apple-touch-icon.png (180x180)
   console.log(' -> icones-v36/apple-touch-icon.png')
-  const rgba180 = renderAltGruasIcon(180, false)
+  const rgba180 = renderTecGruaIcon(180, false)
   const png180 = encodeRgbaToPng(180, 180, rgba180)
   fs.writeFileSync(path.join(iconesV36Dir, 'apple-touch-icon.png'), png180)
 
   // 4. icon-maskable-512.png (512x512 safe zone)
   console.log(' -> icones-v36/icon-maskable-512.png')
-  const rgbaMaskable512 = renderAltGruasIcon(512, true)
+  const rgbaMaskable512 = renderTecGruaIcon(512, true)
   const pngMaskable512 = encodeRgbaToPng(512, 512, rgbaMaskable512)
   fs.writeFileSync(path.join(iconesV36Dir, 'icon-maskable-512.png'), pngMaskable512)
 
   // 5. icon-maskable-192.png (192x192 safe zone)
   console.log(' -> icones-v36/icon-maskable-192.png')
-  const rgbaMaskable192 = renderAltGruasIcon(192, true)
+  const rgbaMaskable192 = renderTecGruaIcon(192, true)
   const pngMaskable192 = encodeRgbaToPng(192, 192, rgbaMaskable192)
   fs.writeFileSync(path.join(iconesV36Dir, 'icon-maskable-192.png'), pngMaskable192)
 
   // 6. favicons 32x32 e 16x16
   console.log(' -> icones-v36/favicon-32x32.png & favicon-16x16.png')
-  const rgba32 = renderAltGruasIcon(32, false)
+  const rgba32 = renderTecGruaIcon(32, false)
   const png32 = encodeRgbaToPng(32, 32, rgba32)
   fs.writeFileSync(path.join(iconesV36Dir, 'favicon-32x32.png'), png32)
 
-  const rgba16 = renderAltGruasIcon(16, false)
+  const rgba16 = renderTecGruaIcon(16, false)
   const png16 = encodeRgbaToPng(16, 16, rgba16)
   fs.writeFileSync(path.join(iconesV36Dir, 'favicon-16x16.png'), png16)
 
-  const rgba48 = renderAltGruasIcon(48, false)
+  const rgba48 = renderTecGruaIcon(48, false)
   const png48 = encodeRgbaToPng(48, 48, rgba48)
 
   // 7. favicon.ico

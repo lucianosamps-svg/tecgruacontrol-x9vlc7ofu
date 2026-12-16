@@ -72,7 +72,7 @@ Deno.serve(async (req: Request) => {
       auth: { persistSession: false, autoRefreshToken: false },
     })
 
-    // Consultar perfil do chamador para checar se é admin ou gestor (AltGruas)
+    // Consultar perfil do chamador para checar se é admin ou gestor (TecGrua)
     const { data: callerProfile, error: profileErr } = await adminClient
       .from('profiles')
       .select('papel')
@@ -92,7 +92,7 @@ Deno.serve(async (req: Request) => {
       return new Response(
         JSON.stringify({
           error:
-            'Permissão negada: apenas Administradores e Gestores da AltGruas podem redefinir senhas de usuários.',
+            'Permissão negada: apenas Administradores e Gestores da TecGrua podem redefinir senhas de usuários.',
         }),
         { status: 403, headers: { ...corsHeaders, 'Content-Type': 'application/json' } },
       )
