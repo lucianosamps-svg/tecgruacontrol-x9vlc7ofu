@@ -2,7 +2,7 @@
   "name": "skip-react-template",
   "description": "TecGrua Control — gestão de gruas e elevadores de cremalheira",
   "private": true,
-  "version": "0.0.19",
+  "version": "0.0.20",
   "type": "module",
   "scripts": {
     "start": "vite dev",
