@@ -35,7 +35,7 @@ interface AuthContextType {
     papel?: PapelUsuario,
     construtoraId?: string,
   ) => Promise<{ error: any; data?: any }>
-  signIn: (email: string, password: string) => Promise<{ error: any }>
+  signIn: (email: string, password: string) => Promise<{ error: any; data?: any }>
   signOut: () => Promise<{ error: any }>
   resetPasswordForEmail: (email: string) => Promise<{ error: any }>
   resendConfirmationEmail: (email: string) => Promise<{ error: any }>
@@ -465,7 +465,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       ])
       await checkHasAnyUser()
     }
-    return { error }
+    // data segue na resposta para o chamador (ex.: Login marca a capa de
+    // boas-vindas como vista usando data.user.id logo após autenticar).
+    return { error, data }
   }
 
   // Alteração de senha da conta real do usuário logado: valida senha atual via signInWithPassword e atualiza com updateUser

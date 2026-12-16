@@ -54,7 +54,6 @@ import PortalAtendimentos from '@/pages/portal/PortalAtendimentos'
 import PortalRelatorios from '@/pages/portal/PortalRelatorios'
 import PortalObraDetalhe from '@/pages/portal/PortalObraDetalhe'
 import PortalSolicitacoes from '@/pages/portal/PortalSolicitacoes'
-import PortalOrcamento from '@/pages/portal/PortalOrcamento'
 import PortalDocumentos from '@/pages/portal/PortalDocumentos'
 import DocumentosContratosAdmin from '@/pages/DocumentosContratosAdmin'
 import RastreabilidadeQR from '@/pages/RastreabilidadeQR'
@@ -63,8 +62,10 @@ import AjudaFaq from '@/pages/AjudaFaq'
 import Suporte from '@/pages/Suporte'
 import Gestores from '@/pages/Gestores'
 import MinhaGestao from '@/pages/MinhaGestao'
-import AdminLogin from '@/pages/AdminLogin'
+import AdminLogin, { AdminAcessoNegado } from '@/pages/AdminLogin'
 import AdminPainel from '@/pages/AdminPainel'
+import SolicitarAcesso from '@/pages/SolicitarAcesso'
+import ApresentacaoComercial from '@/pages/ApresentacaoComercial'
 
 import { OnboardingProvider } from '@/context/OnboardingContext'
 import { ShieldCheck, Loader2, RefreshCw } from 'lucide-react'
@@ -565,7 +566,13 @@ const App = () => (
           {/* Rota pública de leitura de tag QR afixada na máquina: https://app.tecgruas.com.br/e/:codigo */}
           <Route path="/e/:codigo" element={<EquipamentoTagPublica />} />
 
-          {/* Rota da Apresentação Comercial: fora da sidebar/menu do app, acesso direto por link, restrito ao Admin */}
+          {/* Rotas públicas de acesso e apresentação (fora do Layout, com login opcional):
+              /solicitar-acesso é o wizard nativo de solicitação de acesso/orçamento
+              (destino de /portal/orcamento e /orcamento, e do botão da capa e do login);
+              /apresentacao-comercial é a página institucional compartilhada por link
+              (capa, AjudaFaq e Usuarios apontam para ela). Antes ambas caíam em NotFound. */}
+          <Route path="/solicitar-acesso" element={<SolicitarAcesso />} />
+          <Route path="/apresentacao-comercial" element={<ApresentacaoComercial />} />
 
           {/* Rotas protegidas dentro do Layout */}
           <Route element={<ProtectedLayout />}>
